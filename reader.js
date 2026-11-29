@@ -1,0 +1,32 @@
+(() => {
+  const root = document.documentElement;
+  const key = 'pcb-way-reading-theme';
+  let theme = 'dark';
+  try {
+    if (localStorage.getItem(key) === 'light') theme = 'light';
+  } catch {}
+  root.dataset.theme = theme;
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const host = document.querySelector('main') || document.body;
+    const bar = document.createElement('div');
+    bar.className = 'reader-bar';
+    const route = document.createElement('a');
+    route.href = document.querySelector('script[data-route-home]').dataset.routeHome;
+    route.textContent = 'PCB-Way / 学习路线';
+    const label = document.createElement('label');
+    label.append('阅读主题');
+    const choice = document.createElement('select');
+    choice.id = 'reading-theme';
+    choice.add(new Option('深色', 'dark'));
+    choice.add(new Option('浅色', 'light'));
+    choice.value = theme;
+    choice.addEventListener('change', () => {
+      root.dataset.theme = choice.value;
+      try { localStorage.setItem(key, choice.value); } catch {}
+    });
+    label.append(choice);
+    bar.append(route, label);
+    host.prepend(bar);
+  });
+})();
