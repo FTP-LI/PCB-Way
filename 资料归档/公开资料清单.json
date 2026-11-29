@@ -2842,5 +2842,167 @@
     "kind": "完整原厂PDF",
     "sha256": "28751d3d6c9f49e4b416d06737d7753f1a4f1820d7fd720753397356268100ed",
     "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM/DOCUMENTS/iMX8MP-SOM-4GB-IND-user-manual.pdf",
+    "title": "iMX8MP-SOM-4GB-IND-user-manual.pdf",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM/3cc892d6d7fd9b07d4f73590599c2081f3012c45/DOCUMENTS/iMX8MP-SOM-4GB-IND-user-manual.pdf",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "1c5da4b33a7f8400581ce4636997887737854fda24ea05d3ffd5f25786fdbc3b",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM/HARDWARE/iMX8MP-SOM-xGB-IND/Connectors.sch",
+    "title": "Connectors.sch",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM/3cc892d6d7fd9b07d4f73590599c2081f3012c45/HARDWARE/iMX8MP-SOM-xGB-IND/Connectors.sch",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "f4d69262083a15a70c69a0e5947f15b8985d55fe7032e3beba8bc5ba2f6815c3",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM/HARDWARE/iMX8MP-SOM-xGB-IND/Power Supply.sch",
+    "title": "Power Supply.sch",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM/3cc892d6d7fd9b07d4f73590599c2081f3012c45/HARDWARE/iMX8MP-SOM-xGB-IND/Power%20Supply.sch",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "7bbb1c45d0520df0f55865ee023a40bab9718bbbf734f7522db05278057d1706",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM/HARDWARE/iMX8MP-SOM-xGB-IND/iMX8MPLUS-SOM-2G-IND_Rev_B-BOM.pdf",
+    "title": "iMX8MPLUS-SOM-2G-IND_Rev_B-BOM.pdf",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM/3cc892d6d7fd9b07d4f73590599c2081f3012c45/HARDWARE/iMX8MP-SOM-xGB-IND/iMX8MPLUS-SOM-2G-IND_Rev_B-BOM.pdf",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "04649c7d9c83d1a3cc1f3a05c8b62049e9a48980dd285575761889ed75770886",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM/HARDWARE/iMX8MP-SOM-xGB-IND/iMX8MPLUS-SOM-4G-IND_Rev_B-BOM.pdf",
+    "title": "iMX8MPLUS-SOM-4G-IND_Rev_B-BOM.pdf",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM/3cc892d6d7fd9b07d4f73590599c2081f3012c45/HARDWARE/iMX8MP-SOM-xGB-IND/iMX8MPLUS-SOM-4G-IND_Rev_B-BOM.pdf",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "152a0fc70f6ee3b9a9f0a733ac66ec93ed1e1e600c4ec6d4b2140d9a7a45c8f8",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM/HARDWARE/iMX8MP-SOM-xGB-IND/iMX8MPLUS-SOM_Rev_B.sch",
+    "title": "iMX8MPLUS-SOM_Rev_B.sch",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM/3cc892d6d7fd9b07d4f73590599c2081f3012c45/HARDWARE/iMX8MP-SOM-xGB-IND/iMX8MPLUS-SOM_Rev_B.sch",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "6a866b32cfeaef6d1192339d1703465622983bbf0b090aa328cd7645b0100af8",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM/LICENSE",
+    "title": "LICENSE",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM/3cc892d6d7fd9b07d4f73590599c2081f3012c45/LICENSE",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM/README.md",
+    "title": "README.md",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM/3cc892d6d7fd9b07d4f73590599c2081f3012c45/README.md",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "9176c7057d3faab132c00a795bc1873761f8497c05103ecb0f8392a778d0731d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM-EVB/DOCUMENTS/iMX8MP-SOM-EVB-user-manual.pdf",
+    "title": "iMX8MP-SOM-EVB-user-manual.pdf",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/DOCUMENTS/iMX8MP-SOM-EVB-user-manual.pdf",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "fd56de02c6f49c1431b7ce8df2e4fd89b584609fca7decd66f5c336b74f69136",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM-EVB/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_IND_Rev_B-BOM.pdf",
+    "title": "iMX8MPLUS-SOM-EVB_IND_Rev_B-BOM.pdf",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_IND_Rev_B-BOM.pdf",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "cca5cbd468c74327091b28ea79127e317829fef46a8fa1bb8e4b7af29d48f6df",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM-EVB/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B-BOM.pdf",
+    "title": "iMX8MPLUS-SOM-EVB_Rev_B-BOM.pdf",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B-BOM.pdf",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "fee1e2d1556ad9975dcf320a3151b52098c5de03219dc4b5c1bd259b02d05884",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM-EVB/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B.pdf",
+    "title": "iMX8MPLUS-SOM-EVB_Rev_B.pdf",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B.pdf",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "8623d5676068894ec110430e85adc32ac248669ab6e95238abfc98eab9184123",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM-EVB/LICENSE",
+    "title": "LICENSE",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/LICENSE",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM-EVB/README.md",
+    "title": "README.md",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/README.md",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "2e09df1463b066f8360b1ccb07569279ba52f7f841ab70b890ab1bc426c15833",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM/HARDWARE/iMX8MP-SOM-xGB-IND/iMX8MPLUS-SOM_Rev_B.kicad_pcb",
+    "title": "iMX8MPLUS-SOM_Rev_B.kicad_pcb",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM/3cc892d6d7fd9b07d4f73590599c2081f3012c45/HARDWARE/iMX8MP-SOM-xGB-IND/iMX8MPLUS-SOM_Rev_B.kicad_pcb",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "6bba54905cfd7ff004a2d9cfb05b0c1b9c0586745186f5ff6ce86ddf3a210bb3",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM/HARDWARE/iMX8MP-SOM-xGB-IND/iMX8MPLUS-SOM_Rev_B.pdf",
+    "title": "iMX8MPLUS-SOM_Rev_B.pdf",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM/3cc892d6d7fd9b07d4f73590599c2081f3012c45/HARDWARE/iMX8MP-SOM-xGB-IND/iMX8MPLUS-SOM_Rev_B.pdf",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "1f2002e46123a48249b680cbf16260cf3ae21ea0a079f214b3f9462b5518b5a5",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM-EVB/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B.kicad_pcb",
+    "title": "iMX8MPLUS-SOM-EVB_Rev_B.kicad_pcb",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B.kicad_pcb",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "b8fcba0c00f6d7c344721b3836c01be5d61d5d726cb9b03a53fe1bc341360265",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM-EVB/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B.sch",
+    "title": "iMX8MPLUS-SOM-EVB_Rev_B.sch",
+    "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B.sch",
+    "note": "OLIMEX核心板与底板横向对照，第08、09、11章",
+    "kind": "项目原件",
+    "sha256": "a5c58602fd79fca0791dd40516f21eac0e48dd7e525bd2115835b18a07331c49",
+    "folder": "04-瑞芯微与内存"
   }
 ]
