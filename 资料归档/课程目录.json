@@ -1,0 +1,587 @@
+[
+  {
+    "title": "嘉立创EDA专业版入门教程",
+    "author": "嘉立创EDA · 哔哩哔哩",
+    "url": "https://www.bilibili.com/video/BV1ys4y1C7NP/",
+    "access": "公开系列 · 18集",
+    "exercise": "首次跟练选第6–12集，完成器件创建到PCB收尾；第13–15集学习打板、物料与贴装，第18集看成品。入口同一合集还含其他版本，选这组18集。",
+    "checked": "2026-11-29",
+    "lessons": [
+      {
+        "title": "1.软件安装",
+        "url": "https://www.bilibili.com/video/BV1ys4y1C7NP/"
+      },
+      {
+        "title": "2.软件介绍",
+        "url": "https://www.bilibili.com/video/BV1SV411u77y/"
+      },
+      {
+        "title": "3.工程管理",
+        "url": "https://www.bilibili.com/video/BV1Qm4y1a7cN/"
+      },
+      {
+        "title": "4.快捷工具的使用",
+        "url": "https://www.bilibili.com/video/BV13X4y1v7ni/"
+      },
+      {
+        "title": "5.三种元器件搜索技巧",
+        "url": "https://www.bilibili.com/video/BV1sX4y1p7DK/"
+      },
+      {
+        "title": "6.创建电阻_简易模式",
+        "url": "https://www.bilibili.com/video/BV1Ca4y1c7DB/"
+      },
+      {
+        "title": "7.创建器件_专业模式",
+        "url": "https://www.bilibili.com/video/BV1ok4y1T733/"
+      },
+      {
+        "title": "8.原理图设计（上）",
+        "url": "https://www.bilibili.com/video/BV16s4y1r77N/"
+      },
+      {
+        "title": "9.原理图设计（下）",
+        "url": "https://www.bilibili.com/video/BV11s4y1F7x9/"
+      },
+      {
+        "title": "10.PCB布局",
+        "url": "https://www.bilibili.com/video/BV1dV4y1a7g2/"
+      },
+      {
+        "title": "11.PCB布线教程",
+        "url": "https://www.bilibili.com/video/BV1mW4y1Z7kb/"
+      },
+      {
+        "title": "12.设计收尾工作",
+        "url": "https://www.bilibili.com/video/BV1JX4y1i7BY/"
+      },
+      {
+        "title": "13.免费PCB打板教程",
+        "url": "https://www.bilibili.com/video/BV1Ka4y1F7ZK/"
+      },
+      {
+        "title": "14.一键下单元器件",
+        "url": "https://www.bilibili.com/video/BV1Vm4y1n7n2/"
+      },
+      {
+        "title": "15.SMT贴片教程",
+        "url": "https://www.bilibili.com/video/BV14u411j7zG/"
+      },
+      {
+        "title": "16.3D外壳绘制教程",
+        "url": "https://www.bilibili.com/video/BV1d8411S7kF/"
+      },
+      {
+        "title": "17.面板设计",
+        "url": "https://www.bilibili.com/video/BV1h84y1f72t/"
+      },
+      {
+        "title": "18.成品展示",
+        "url": "https://www.bilibili.com/video/BV1b94y167Dw/"
+      }
+    ]
+  },
+  {
+    "title": "KiCad 6 STM32 PCB Design Full Tutorial",
+    "author": "Phil’s Lab · YouTube",
+    "url": "https://www.youtube.com/watch?v=aVUqaB0IMh4",
+    "access": "公开完整单课 · 英文",
+    "exercise": "顺着USB、供电和晶振从原理图看到布局布线。用自己的H743封装重做供电与引脚核对。",
+    "checked": "2026-11-29"
+  },
+  {
+    "title": "SDRAM Hardware & Firmware Tutorial (STM32)",
+    "author": "Phil’s Lab · YouTube",
+    "url": "https://www.youtube.com/watch?v=h28D4AaPSjg",
+    "access": "公开完整单课 · 英文",
+    "exercise": "一次看完FMC接口原理图、PCB布线、初始化与测试，再用W9825G6KH-6I的时序表重算参数。",
+    "checked": "2026-11-29",
+    "lessons": [
+      {
+        "title": "02:06 原理图",
+        "url": "https://www.youtube.com/watch?v=h28D4AaPSjg&t=126s"
+      },
+      {
+        "title": "08:29 布局布线",
+        "url": "https://www.youtube.com/watch?v=h28D4AaPSjg&t=509s"
+      },
+      {
+        "title": "11:04 固件设置",
+        "url": "https://www.youtube.com/watch?v=h28D4AaPSjg&t=664s"
+      },
+      {
+        "title": "16:59 读写测试",
+        "url": "https://www.youtube.com/watch?v=h28D4AaPSjg&t=1019s"
+      }
+    ]
+  },
+  {
+    "title": "PCB trace as a wave guide",
+    "author": "Texas Instruments · TI官网",
+    "url": "https://www.ti.com/en-us/design-development/educational-resources/video/6307562268112",
+    "access": "公开专题 · 15分50秒 · 英文",
+    "exercise": "在一张叠层剖面图上描出信号与回流。暂停在换层示例，判断回流如何到达新的参考平面。",
+    "checked": "2026-11-29"
+  },
+  {
+    "title": "What Are Match Groups for Relative Delay in Allegro X",
+    "author": "Cadence PCB Design and Analysis · YouTube",
+    "url": "https://www.youtube.com/watch?v=7okpWTDdQ8o",
+    "access": "公开专题 · 英文",
+    "exercise": "跟做匹配组与相对延时设置，记录参与检查的起点、终点与参考成员。",
+    "checked": "2026-11-29"
+  },
+  {
+    "title": "Cadence Allegro 17.4从零开始PCB设计入门",
+    "author": "EDA无忧学堂 · 哔哩哔哩",
+    "url": "https://www.bilibili.com/video/BV1KM411U74H/",
+    "access": "公开选集 · 39个分P",
+    "exercise": "先看网表导入、间距规则，再看末尾布局实例。公开目录覆盖到布局。",
+    "checked": "2026-11-29",
+    "lessons": [
+      {
+        "title": "01.pcbenv与环境变量的设置",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=1",
+        "seconds": 278
+      },
+      {
+        "title": "02.alias和funckey的使用",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=2",
+        "seconds": 464
+      },
+      {
+        "title": "03.stroke Editor的使用",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=3",
+        "seconds": 263
+      },
+      {
+        "title": "04.script脚本文件的录制及快捷键定义",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=4",
+        "seconds": 604
+      },
+      {
+        "title": "05.skill文件的使用方法和技巧",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=5",
+        "seconds": 562
+      },
+      {
+        "title": "06.skill工具的安装与使用",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=6",
+        "seconds": 355
+      },
+      {
+        "title": "07.skill总结及技巧性功能介绍",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=7",
+        "seconds": 187
+      },
+      {
+        "title": "8.orcad第一方网表的导出及报错解决方法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=8",
+        "seconds": 371
+      },
+      {
+        "title": "10.allegro第三地方网表的编辑和导入",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=9",
+        "seconds": 518
+      },
+      {
+        "title": "11.手动绘制板框，ix,iy命令的用法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=10",
+        "seconds": 232
+      },
+      {
+        "title": "12.手动放置板框",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=11",
+        "seconds": 99
+      },
+      {
+        "title": "13.Line的编辑,Vertex命令的用法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=12",
+        "seconds": 174
+      },
+      {
+        "title": "14.倒角处理，Fillet命令的用法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=13",
+        "seconds": 139
+      },
+      {
+        "title": "15.DXF结构图的导入",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=14",
+        "seconds": 289
+      },
+      {
+        "title": "16.shape的打散与闭合，Compose和Decompose命令的用法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=15",
+        "seconds": 225
+      },
+      {
+        "title": "17.设置原点的几种方法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=16",
+        "seconds": 308
+      },
+      {
+        "title": "18.常用显示面板介绍",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=17",
+        "seconds": 346
+      },
+      {
+        "title": "19.显示面板的定制",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=18",
+        "seconds": 229
+      },
+      {
+        "title": "20.各个class、subclass介绍及颜色设置",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=19",
+        "seconds": 713
+      },
+      {
+        "title": "21.设计参数设置",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=20",
+        "seconds": 435
+      },
+      {
+        "title": "22.间距规则设置",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=21",
+        "seconds": 1009
+      },
+      {
+        "title": "22.设计区域大小设置",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=22",
+        "seconds": 410
+      },
+      {
+        "title": "23.格点的设置",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=23",
+        "seconds": 295
+      },
+      {
+        "title": "24.快速换层的几种方法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=24",
+        "seconds": 425
+      },
+      {
+        "title": "25布局图层显示设置",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=25",
+        "seconds": 157
+      },
+      {
+        "title": "26.移动器件，move命令的用法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=26",
+        "seconds": 494
+      },
+      {
+        "title": "27.镜像器件，mirror命令的用法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=27",
+        "seconds": 126
+      },
+      {
+        "title": "28.旋转器件，rotate及spin命令的用法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=28",
+        "seconds": 223
+      },
+      {
+        "title": "29.对齐器件，Align Components命令的用法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=29",
+        "seconds": 227
+      },
+      {
+        "title": "30器件互换位置，swap命令的用法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=30",
+        "seconds": 85
+      },
+      {
+        "title": "31.Temp group及其他选择命令的用法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=31",
+        "seconds": 237
+      },
+      {
+        "title": "32电源地网络飞线的属性设置",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=32",
+        "seconds": 281
+      },
+      {
+        "title": "33.高亮命令的用法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=33",
+        "seconds": 380
+      },
+      {
+        "title": "33.器件网络飞线的开启与关闭",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=34",
+        "seconds": 150
+      },
+      {
+        "title": "34.orcad与Allegro的交互式布局",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=35",
+        "seconds": 323
+      },
+      {
+        "title": "35.结构件定位，snap pcik to命令的用法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=36",
+        "seconds": 344
+      },
+      {
+        "title": "36.器件的锁定与解锁，fix和unfix命令的用法",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=37",
+        "seconds": 150
+      },
+      {
+        "title": "37.模块复用、打散及更新",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=38",
+        "seconds": 517
+      },
+      {
+        "title": "38.布局实例演示",
+        "url": "https://www.bilibili.com/video/BV1KM411U74H/?p=39",
+        "seconds": 1639
+      }
+    ]
+  },
+  {
+    "title": "RK3566主板PCB设计-Allegro17.4",
+    "author": "EDA无忧学院 · 讲师课程目录",
+    "url": "https://www.580eda.net/?a=teacherDetails&id=zB32ehKGYS0%3D&p=teachers",
+    "access": "付费候选 · 页面列价499元",
+    "exercise": "目标09再评估。前五讲公开内容集中于网表与结构定位。若499元含可编辑的同版板文件、完整DDR扇出及约束报告，才值得与免费案例比较。工程授权、答疑及实板验证资料尚待卖方确认。",
+    "checked": "2026-11-29"
+  },
+  {
+    "title": "Cadence Allegro17.4 PCB高阶视频教程-基于RK3566平台",
+    "author": "PCB吉迷哥 · 哔哩哔哩",
+    "url": "https://www.bilibili.com/video/BV1xt4y1h7xT/",
+    "access": "公开试看 · 5个分P",
+    "exercise": "用于决定付费课讲解方式是否合适。公开部分到结构件定位。",
+    "checked": "2026-11-29",
+    "lessons": [
+      {
+        "title": "RK3566-01网表处理",
+        "url": "https://www.bilibili.com/video/BV1xt4y1h7xT/?p=1",
+        "seconds": 543
+      },
+      {
+        "title": "RK3566-02网表错误的定位",
+        "url": "https://www.bilibili.com/video/BV1xt4y1h7xT/?p=2",
+        "seconds": 660
+      },
+      {
+        "title": "RK3566-03结构图的导入",
+        "url": "https://www.bilibili.com/video/BV1xt4y1h7xT/?p=3",
+        "seconds": 391
+      },
+      {
+        "title": "RK3566-04板框的处理",
+        "url": "https://www.bilibili.com/video/BV1xt4y1h7xT/?p=4",
+        "seconds": 274
+      },
+      {
+        "title": "RK3566-05结构件定位",
+        "url": "https://www.bilibili.com/video/BV1xt4y1h7xT/?p=5",
+        "seconds": 714
+      }
+    ]
+  },
+  {
+    "title": "STM32 PCB Design - Complete Walkthrough - Altium Designer & JLCPCB",
+    "author": "Phil’s Lab · YouTube",
+    "url": "https://www.youtube.com/watch?v=PMEpQZ90f34",
+    "access": "公开完整单课 · 英文",
+    "exercise": "逐步跟读STM32原理图、布局布线和制造输出，软件为Altium Designer。",
+    "checked": "2026-11-29"
+  },
+  {
+    "title": "RK3588主板PCB设计-基于Altium Designer 23",
+    "author": "EDA无忧学院 · 林超文 · 哔哩哔哩",
+    "url": "https://www.bilibili.com/video/BV1nP411h7zp/",
+    "access": "公开目录 · 23个分P",
+    "exercise": "第2讲看八层叠层，第12–20讲看扇出、分组、布线与等长；末讲为BUCK原理，全目录未覆盖首板DDR训练。",
+    "checked": "2026-11-29",
+    "lessons": [
+      {
+        "title": "RK3588主板PCB设计01-从原厂design guide找到设计重点",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=1",
+        "seconds": 1188
+      },
+      {
+        "title": "RK3588主板PCB设计02-八层板层叠设置",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=2",
+        "seconds": 450
+      },
+      {
+        "title": "RK3588主板PCB设计03-50ohm线宽规则",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=3",
+        "seconds": 399
+      },
+      {
+        "title": "RK3588主板PCB设计04-40ohm线宽规则",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=4",
+        "seconds": 382
+      },
+      {
+        "title": "RK3588主板PCB设计05-电源和地的类规则",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=5",
+        "seconds": 155
+      },
+      {
+        "title": "RK3588主板PCB设计06-过孔规则",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=6",
+        "seconds": 236
+      },
+      {
+        "title": "RK3588主板PCB设计07-整板间距规则",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=7",
+        "seconds": 723
+      },
+      {
+        "title": "RK3588主板PCB设计08-CPU区域规则",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=8",
+        "seconds": 224
+      },
+      {
+        "title": "RK3588主板PCB设计09-灌铜规则及负片规则",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=9",
+        "seconds": 86
+      },
+      {
+        "title": "RK3588主板PCB设计10-差分对后缀修改及网表更新",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=10",
+        "seconds": 1330
+      },
+      {
+        "title": "RK3588主板PCB设计11-差分对规则设置",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=11",
+        "seconds": 314
+      },
+      {
+        "title": "RK3588主板PCB设计12-BGA Fanout注意事项",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=12",
+        "seconds": 762
+      },
+      {
+        "title": "RK3588主板PCB设计13-LPDDR4信号分组",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=13",
+        "seconds": 688
+      },
+      {
+        "title": "RK3588主板PCB设计14-LPDDR4设计前准备",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=14",
+        "seconds": 306
+      },
+      {
+        "title": "RK3588主板PCB设计15-LPDDR4布线演示01",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=15",
+        "seconds": 1197
+      },
+      {
+        "title": "RK3588主板PCB设计16-LPDDR4布线演示02",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=16",
+        "seconds": 1051
+      },
+      {
+        "title": "RK3588主板PCB设计17-LPDDR4贴线复用",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=17",
+        "seconds": 459
+      },
+      {
+        "title": "RK3588主板PCB设计18-LPDDR4等长规则设置",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=18",
+        "seconds": 611
+      },
+      {
+        "title": "RK3588主板PCB设计19-LPDDR4等长设计",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=19",
+        "seconds": 1718
+      },
+      {
+        "title": "RK3588主板PCB设计20-复用LPDDR4走线",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=20",
+        "seconds": 626
+      },
+      {
+        "title": "RK3588主板PCB设计21-网表更新",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=21",
+        "seconds": 508
+      },
+      {
+        "title": "RK3588主板PCB设计22-作业安排",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=22",
+        "seconds": 92
+      },
+      {
+        "title": "RK3588主板PCB设计23-BUCK电源工作原理",
+        "url": "https://www.bilibili.com/video/BV1nP411h7zp/?p=23",
+        "seconds": 546
+      }
+    ]
+  },
+  {
+    "title": "八层RK3588主板PCB设计直播回放",
+    "author": "Altium中国 · 哔哩哔哩",
+    "url": "https://www.bilibili.com/video/BV1tN4y167Je/",
+    "access": "公开系列 · 6课",
+    "exercise": "看第4、5课，沿SuperPixel字节0对照八层示例；第6课看DFM检查。",
+    "lessons": [
+      {
+        "title": "第一课：主板整体介绍、设计思路及通用布局布线规范",
+        "url": "https://www.bilibili.com/video/BV1tN4y167Je/"
+      },
+      {
+        "title": "第二课：主板电源设计规范及PCB布局布线",
+        "url": "https://www.bilibili.com/video/BV1SN4y1S7yE/"
+      },
+      {
+        "title": "第三课：常用接口模块布局布线要点",
+        "url": "https://www.bilibili.com/video/BV1DC4y1U7YP/"
+      },
+      {
+        "title": "第四课：LPDDR4模块的高速PCB布局布线设计",
+        "url": "https://www.bilibili.com/video/BV1Sj411j7Vu/"
+      },
+      {
+        "title": "第五课：LPDDR4模块的高速PCB等长及差分等长设计",
+        "url": "https://www.bilibili.com/video/BV1kb4y1T7ts/"
+      },
+      {
+        "title": "第六课：PCB的DFM检查必要性及常见检查建议",
+        "url": "https://www.bilibili.com/video/BV1zu4y1c7py/"
+      }
+    ],
+    "checked": "2026-11-29"
+  },
+  {
+    "title": "PCB trace impedance matching",
+    "author": "Texas Instruments",
+    "url": "https://www.ti.com/en-us/design-development/educational-resources/video/6307564100112",
+    "access": "公开专题 · 11分48秒",
+    "exercise": "在RK3566字节组上区分阻抗、反射与组内时延，回到该板指南核对设计目标。",
+    "checked": "2026-11-29"
+  },
+  {
+    "title": "LTspice Basics",
+    "author": "Analog Devices",
+    "url": "https://www.analog.com/cn/resources/media-center/videos/series/ltspice-basics-video-series.html",
+    "access": "公开入门系列 · 4节",
+    "exercise": "第3节看脉冲激励与瞬态电压，第4节看AC扫描。对应H7去耦与上拉的简化模型。",
+    "lessons": [
+      {
+        "title": "瞬态仿真",
+        "url": "https://www.analog.com/en/resources/media-center/videos/6368296727112.html"
+      }
+    ],
+    "checked": "2026-11-29"
+  },
+  {
+    "title": "PCB layout guidelines to optimize power supply performance",
+    "author": "Texas Instruments",
+    "url": "https://www.ti.com/video/6245175641001",
+    "access": "公开专题 · 含讲解文字",
+    "exercise": "对照H7稳压器和RK3588的BUCK6、BUCK9，分别圈出高频电流环路、输出电感及负载去耦。",
+    "checked": "2026-11-29"
+  },
+  {
+    "title": "本科生用六层板手搓RK3588 Linux电脑核心板",
+    "author": "SuperPixel核心板作者 · 哔哩哔哩",
+    "url": "https://www.bilibili.com/video/BV1JvcFzpEEX/",
+    "access": "项目演示 · 1个视频",
+    "exercise": "识别核心板和底板的实物形态；DDR走层、孔与近端去耦需回到同版PCB核对。",
+    "checked": "2026-11-29"
+  }
+]

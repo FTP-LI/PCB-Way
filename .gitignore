@@ -1,0 +1,4 @@
+# Keep local reference archives and private board files off GitHub.
+/资料归档/*
+!/资料归档/课程目录.json
+!/资料归档/公开资料清单.json

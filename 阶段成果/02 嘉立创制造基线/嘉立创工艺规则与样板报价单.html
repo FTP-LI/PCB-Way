@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>嘉立创工艺规则与样板报价单</title><style>*{box-sizing:border-box}body{font:16px/1.65 "Microsoft YaHei",sans-serif;color:#243b33;background:#f6f7f2;margin:0}main{max-width:1100px;margin:auto;padding:30px 4vw}a{color:#12634a}table{border-collapse:collapse;background:white;width:100%}td,th{padding:10px;text-align:left;border:1px solid #c8d6ce;vertical-align:top}th{background:#e1eee7}fieldset{border:1px solid #b8c9bd;margin:18px 0;padding:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:10px}label,input{display:block}input{width:100%;padding:8px;font:inherit}output{font-weight:bold}button{padding:9px 15px}.scroll{overflow:auto}@media print{button,nav{display:none}main{padding:0}tr,fieldset{break-inside:avoid}}</style>
+<main><nav><a href="../../高速PCB设计学习路线.html">返回学习路线</a></nav><h1>嘉立创工艺规则与样板报价单</h1><p>先按下表建立规则，再带着BGA最密区域的局部布线询价。金额以同一方案的整批人民币填写。打印可保存每种配置及报价结果。</p>
+<div class="scroll"><table><tr><th>核对项</th><th>四层常规通孔</th><th>六层常规通孔</th><th>高密度多层或HDI</th></tr>
+<tr><th>叠层与回流</th><td>H743起点：顶层布件、L2连续地。底层高速信号需核对相邻参考层。</td><td>为FMC或扇出留出信号层和连续参考地，先画剖面再布线。</td><td>按封装球排逐层分配出线，列出盲孔起止层和压合阶数。层数由全板扇出决定。</td></tr>
+<tr><th>线宽/线隙</th><td colspan="2">常规1oz多层参考0.09/0.09mm；普通信号建议从0.15/0.15mm起步。供电线按电流与温升选择。阻抗线按最终叠层计算。</td><td>官方HDI能力列出3/3mil，极限2.7/2.7mil。先确认所选铜厚与压合结构。</td></tr>
+<tr><th>钻孔、孔盘与孔间距</th><td colspan="2">制造要求参考内径/外径0.20/0.45mm。练习板优先0.30/0.60mm。机械过孔孔边间距至少0.254mm；插件孔另查。</td><td>激光盲孔直径0.075–0.15mm，逐层核对焊环、叠孔与填平。盘中机械通孔和激光盲孔分别报价。</td></tr>
+<tr><th>BGA与阻焊</th><td colspan="3">按加工能力页，BGA焊盘直径≥0.20mm，焊点≤0.25mm时核对沉金要求；多层BGA焊盘至线边下限0.09mm。1oz绿油保留阻焊桥要求焊盘间距≥0.10mm。阻焊桥成品宽度与焊盘间距分开记录。需在焊盘上打孔时注明填孔材料和电镀盖帽。</td></tr>
+<tr><th>贴装</th><td colspan="3">能力页列出经济型/标准型的BGA间距门槛分别为0.50/0.35mm。经济型单面焊接；如双面贴件或球距更小，按标准型评估。小尺寸核心板需连同拼板、工艺边、Mark点和检测方案一起询价。</td></tr>
+<tr><th>券种与阻抗</th><td colspan="2">四层、六层裸板免费券条件包括1.6mm、绿油、5片、单片出货和长宽各10–100mm；六层须实际使用各层。OSP与沉金匹配对应券种。受控阻抗单列询价。</td><td>按实际层数、表面处理、孔型、阻抗公差、抽测与报告要求报价。</td></tr></table></div>
+<p><a href="https://www.jlc.com/portal/1/serviceGuide" data-local-original="../../资料归档/01-嘉立创制造/嘉立创制造工艺要求.html">嘉立创制造工艺要求</a> · <a href="https://www.jlc.com/portal/vtechnology.html" data-local-original="../../资料归档/01-嘉立创制造/嘉立创PCB及SMT加工能力总览.html">嘉立创PCB及SMT加工能力总览</a> · <a href="https://www.jlc.com/portal/server_guide_65083.html" data-local-original="../../资料归档/01-嘉立创制造/嘉立创PCB免费打样规则及领券使用教程.html">嘉立创PCB免费打样规则及领券使用教程</a></p>
+<h2>方案报价</h2><form id="quote"><fieldset><legend>订单配置</legend><label>板名与版本<input></label><label>询价日期<input type="date"></label><label>层数、板厚与叠层编号<input></label><label>成品铜厚与表面处理<input></label><label>尺寸与裸板数量<input></label><label>装配数量与贴装档位<input></label><label>最小孔、孔盘与线隙<input></label><label>阻抗与检测要求<input></label><label>报价单号或凭据<input></label></fieldset><fieldset id="fees"><legend>整批费用（元）</legend></fieldset><label>合格实物数量（交付后填写）<input id="good" type="number" min="0" step="1"></label><p><output id="result">录入各项费用；无费用的项目填0。</output></p><button type="button" onclick="window.print()">打印或另存为PDF</button></form>
+<script>
+const names=['裸板基础价','盘中孔、HDI等附加工艺','阻抗管控与报告','元件与损耗','钢网','贴装','检测','运费及其他','实际优惠抵扣'];
+const fields=names.map(name=>{const label=document.createElement('label');label.textContent=name;const el=document.createElement('input');el.type='number';el.min='0';el.step='0.01';label.append(el);document.querySelector('#fees').append(label);return el});
+function price(values,good){
+ if(values.some(v=>v===''||!Number.isFinite(Number(v))||Number(v)<0))return '录入各项费用；无费用的项目填0。';
+ const cents=values.map(v=>Math.round(Number(v)*100));
+ const total=cents.slice(0,-1).reduce((a,b)=>a+b,0)-cents.at(-1);
+ if(total<0)return '请复核优惠金额，抵扣超过整批费用。';
+ let result='整批实付　¥'+(total/100).toFixed(2);
+ if(good!==''&&Number.isInteger(Number(good))&&Number(good)>0)result+='　｜　每片合格板　¥'+(total/100/Number(good)).toFixed(2);
+ return result;
+}
+document.querySelector('#quote').oninput=()=>document.querySelector('#result').textContent=price(fields.map(el=>el.validity.valid?el.value:''),document.querySelector('#good').value);
+</script></main><script defer src="../../%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C/%E6%9C%AC%E5%9C%B0%E5%8E%9F%E4%BB%B6%E5%AF%BC%E8%88%AA.js" data-marker="../../%E8%B5%84%E6%96%99%E5%BD%92%E6%A1%A3/04-%E7%91%9E%E8%8A%AF%E5%BE%AE%E4%B8%8E%E5%86%85%E5%AD%98/RK3566%E5%BC%80%E5%8F%91%E5%A5%97%E4%BB%B6/d92ae66afd83ee7c5135d71f062e8163.jpg"></script></html>

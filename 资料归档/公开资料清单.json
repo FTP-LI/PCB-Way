@@ -1,0 +1,2846 @@
+[
+  {
+    "path": "资料归档/01-嘉立创制造/嘉立创PCB免费打样规则及领券使用教程.html",
+    "title": "嘉立创PCB免费打样规则及领券使用教程",
+    "source": "https://www.jlc.com/portal/server_guide_65083.html",
+    "note": "核对券种、板厚、数量、表面处理与阻抗选项",
+    "kind": "网页快照",
+    "sha256": "6a57eb756e91a0fc632b0a175add5f355b19339af2b2c2b0e8c1cf46527dda6e",
+    "folder": "01-嘉立创制造"
+  },
+  {
+    "path": "资料归档/01-嘉立创制造/嘉立创PCB及SMT加工能力总览.html",
+    "title": "嘉立创PCB及SMT加工能力总览",
+    "source": "https://www.jlc.com/portal/vtechnology.html",
+    "note": "查叠层、盘中孔与贴装能力，询价时逐项对应",
+    "kind": "网页快照",
+    "sha256": "51cc2a0f5a2fdf1a8ef213fb5bf6338f5baaadc585220a57aa9029f61ec611b6",
+    "folder": "01-嘉立创制造"
+  },
+  {
+    "path": "资料归档/01-嘉立创制造/嘉立创制造工艺要求.html",
+    "title": "嘉立创制造工艺要求",
+    "source": "https://www.jlc.com/portal/1/serviceGuide",
+    "note": "建立四层和六层板的线宽、孔环、孔间距规则",
+    "kind": "网页快照",
+    "sha256": "ccf0b1b92cf7775457c7a0eeb446458227e096a328953af8e7c2acce46f9ea04",
+    "folder": "01-嘉立创制造"
+  },
+  {
+    "path": "资料归档/02-设计工具/嘉立创EDA专业版完整用户指南.pdf",
+    "title": "嘉立创EDA专业版完整用户指南",
+    "source": "https://image.lceda.cn/files/LCEDA-Pro-Tutorial_v1.8.45.pdf",
+    "note": "按原理图、封装检查、PCB规则、输出顺序练习",
+    "kind": "PDF · 705页",
+    "sha256": "e9d673a11e66006c42024e85a35d7e5a5c87272ee09856fee46bfea17573a0f8",
+    "folder": "02-设计工具"
+  },
+  {
+    "path": "资料归档/02-设计工具/嘉立创EDA专业版差分对等长调节.html",
+    "title": "嘉立创EDA专业版差分对等长调节",
+    "source": "https://prodocs.lceda.cn/cn/pcb/route-differential-pair-equal-length-tuning/",
+    "note": "区分差分对内偏差与多组差分对的路径匹配",
+    "kind": "网页快照",
+    "sha256": "ff8294c17266918aa8f8ff71a94655e20325cbca15fbdacb06133b8ed82c101f",
+    "folder": "02-设计工具"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/ST AN4938 Rev5.pdf",
+    "title": "ST AN4938 Rev5",
+    "source": "https://www.stmcu.jp/wp/wp-content/uploads/2017/08/AN4938_Rev5.pdf",
+    "note": "ST原厂应用笔记，Rev5。用第7页起的供电章节建立检查表。",
+    "kind": "PDF · 47页",
+    "sha256": "33a43c0134c8081890a363efc46d23b47201b5728927520c38d4187e9b709c6c",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Firefly ROC-RK3566-PC完整原理图.pdf",
+    "title": "Firefly ROC-RK3566-PC完整原理图",
+    "source": "https://download.t-firefly.com/product/Board/RK356X/Document/Hardware/ROC-RK3566-PC/SCH/V1.1/ROC-3566-PC-V11-20210601-11.pdf",
+    "note": "与Quartz64交叉读图，核对各自内存配置",
+    "kind": "PDF · 37页",
+    "sha256": "f0077016c3129895bfc8848d32266d2a6922364ddb9fa63e9cd55dadb5838a90",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/PINE64 Quartz64 Model A完整原理图.pdf",
+    "title": "PINE64 Quartz64 Model A完整原理图",
+    "source": "https://files.pine64.org/doc/quartz64/Quartz64_model-A_schematic_v2.0_20210427.pdf",
+    "note": "沿RK3566引脚追踪LPDDR4通道、电源与启动接口",
+    "kind": "PDF · 42页",
+    "sha256": "24999dde05d023fc0da85ce08b8a4661599646e8cf16bfaa7dd2f5e203e3c3d2",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa ROCK 5B硬件资料下载索引.html",
+    "title": "Radxa ROCK 5B硬件资料下载索引",
+    "source": "https://docs.radxa.com/en/rock5/rock5b/download",
+    "note": "核对具体板卡版本。归档的V2.20原理图第4页为LPDDR5。",
+    "kind": "网页快照",
+    "sha256": "6a155eabb8a8e1f934965603990ce628949e53daeb2bf8ac8a6e0f7494a0aa6d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/radxa_rock_5b_components_placement_map_v2.20.pdf",
+    "title": "radxa_rock_5b_components_placement_map_v2.20",
+    "source": "https://dl.radxa.com/rock5/5b/docs/hw/radxa_rock_5b_components_placement_map_v2.20.pdf",
+    "note": "Radxa ROCK 5B同版正反面贴装位置图",
+    "kind": "PDF · 2页",
+    "sha256": "12bb9697744909c93731943f0ccf47858c9cc1b1ed285a9b589adcb754986644",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/radxa_rock_5b_schematic_v2.20.pdf",
+    "title": "radxa_rock_5b_schematic_v2.20",
+    "source": "https://dl.radxa.com/rock5/5b/docs/hw/radxa_rock_5b_schematic_v2.20.pdf",
+    "note": "Radxa ROCK 5B同版完整原理图",
+    "kind": "PDF · 32页",
+    "sha256": "522d4f91b6891e0edb5fa9e8675096c7b6f26d1aeec5d609a1a59e6981eb1871",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566最小系统（四层板）项目说明.html",
+    "title": "RK3566最小系统（四层板）项目说明",
+    "source": "https://oshwhub.com/mizewei/rk3566-zui-xiao-xi-tong",
+    "note": "作者的RK3566＋三星LPDDR4四层板案例。归档内容为项目说明网页，工艺与实测条件按作者记录理解。",
+    "kind": "网页快照",
+    "sha256": "cb55d1615e6b7ff6b327fecddd92283e057adf32d340f8585b51ed8b0036f5d9",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Rockchip PCB模板与DDR初始化配置对照.md",
+    "title": "Rockchip PCB模板与DDR初始化配置对照",
+    "source": "https://raw.githubusercontent.com/rockchip-linux/rkbin/master/specific/Rockchip_Specific_PCB_Template_and_DDR_bin_Configuration_Table.md",
+    "note": "核查模板和DDR初始化配置是否配套，查看具体型号覆盖范围",
+    "kind": "Markdown",
+    "sha256": "a0d9bb3e7975c61831bcd9c73b9e539af3964c4a3e1b12d5ac0ea3c63809519e",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/TI AM62系列LPDDR4板级设计与布局指南.pdf",
+    "title": "TI AM62系列LPDDR4板级设计与布局指南",
+    "source": "https://www.ti.com/lit/an/sprad66b/sprad66b.pdf",
+    "note": "学习按字节组织约束、回流与过孔；数值和换位规则仅适用文中平台",
+    "kind": "PDF · 34页",
+    "sha256": "277d37e9a70619819d926d9201809e6771a90573fc0328e19374c373e4fdc251",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3566.html",
+    "title": "RK3566",
+    "source": "https://www.lcsc.com/product-detail/Microcontrollers-MCU-MPU-SOC_span-style-background-color-ff0-Rockchip-span-RK3566_C2943786.html",
+    "note": "C2943786，原厂封装FCCSP565L",
+    "kind": "网页快照",
+    "sha256": "1b27c6698d95fbcbba965c226ee7d27f389946da0e54cf1dd296b3350870c6d1",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3566规格书.pdf",
+    "title": "RK3566规格书",
+    "source": "https://atta.szlcsc.com/upload/public/pdf/source/20250305/B99ED12D04348788EEE79F4A6AE8C0D4.pdf",
+    "note": "核对封装图、球位、间距和供电域",
+    "kind": "PDF · 61页",
+    "sha256": "6e03a59f6b268631add911ea5245bae6d1382d773bb8647aa70ba53cdfda7e71",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3588.html",
+    "title": "RK3588",
+    "source": "https://item.szlcsc.com/5789598.html",
+    "note": "C5156490，商城封装BGA-1088",
+    "kind": "网页快照",
+    "sha256": "5dfd619330ea1d8d7e5222f27ef0bdc454df465eb60843d6533f8d32ae88a78c",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3588规格书.pdf",
+    "title": "RK3588规格书",
+    "source": "https://atta.szlcsc.com/upload/public/pdf/source/20230904/073C391AB0E7106E056B3401F034E8E7.pdf",
+    "note": "商城提供的原厂数据手册。核对订货型号、封装和电气参数。",
+    "kind": "PDF · 36页",
+    "sha256": "09ad1c7d7c06ace5b1bb4e8eb60443c755693460aacf7cab7ea40d188ea16e6f",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/STM32H743IIT6.html",
+    "title": "STM32H743IIT6",
+    "source": "https://item.szlcsc.com/90777.html",
+    "note": "主控板共用主芯片，C89597，LQFP-176（24×24mm）",
+    "kind": "网页快照",
+    "sha256": "385771b3fa8572e4867d4744074e863393ba7e9ce00260c011e52bc60e41d573",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/STM32H743IIT6规格书.pdf",
+    "title": "STM32H743IIT6规格书",
+    "source": "https://atta.szlcsc.com/upload/public/pdf/source/20240801/032C575B9AAB8514934CF1EBEB30E849.pdf",
+    "note": "商城提供的原厂数据手册。核对订货型号、封装和电气参数。",
+    "kind": "PDF · 357页",
+    "sha256": "9b27d1d993a8bc5b095125c85dd71b61f8d31f4556d0552623841d529b959f21",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/W9825G6KH-6I.html",
+    "title": "W9825G6KH-6I",
+    "source": "https://item.szlcsc.com/98780.html",
+    "note": "FMC练习用32MiB、16位SDRAM，C97572，TSOPII-54-10.2mm",
+    "kind": "网页快照",
+    "sha256": "dddad6b55712392517e38d6ca90dcf3462b24dcaa38e130b71d0e67877f4373f",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/W9825G6KH-6I规格书.pdf",
+    "title": "W9825G6KH-6I规格书",
+    "source": "https://atta.szlcsc.com/upload/public/pdf/source/20170316/1489630415513.pdf",
+    "note": "商城提供的原厂数据手册。核对订货型号、封装和电气参数。",
+    "kind": "PDF · 42页",
+    "sha256": "b7bc2af72fc44a00c2a984434a1b922af52a94df0df54b3fcfa55b2b5aacbe6a",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM3 IO Board V1.360/radxa_cm3_io_board_components_placement_map_v1360.pdf",
+    "title": "Radxa CM3 IO Board V1.360 · radxa_cm3_io_board_components_placement_map_v1360.pdf",
+    "source": "https://raw.githubusercontent.com/radxa/radxa-som-projects/main/cm3/radxa-cm3-io-board-v1360/radxa_cm3_io_board_components_placement_map_v1360.pdf",
+    "note": "OrCAD原理图、PADS布局及配套文档，阅读方式见项目README。",
+    "kind": "PDF · 2页",
+    "sha256": "758e0d5751b533393ffb75ae0f0073ef1ff5f4238f4306d204fceafd719a03d3",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM3 IO Board V1.360/radxa_cm3_io_board_v1360.DSN",
+    "title": "Radxa CM3 IO Board V1.360 · radxa_cm3_io_board_v1360.DSN",
+    "source": "https://raw.githubusercontent.com/radxa/radxa-som-projects/main/cm3/radxa-cm3-io-board-v1360/radxa_cm3_io_board_v1360.DSN",
+    "note": "OrCAD原理图、PADS布局及配套文档，阅读方式见项目README。",
+    "kind": "DSN",
+    "sha256": "f9d3d79d8db50e8fa2062b0cf3e46700de5b56cd61dfa2a8d04be17a0298c918",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM3 IO Board V1.360/radxa_cm3_io_board_v1360.opj",
+    "title": "Radxa CM3 IO Board V1.360 · radxa_cm3_io_board_v1360.opj",
+    "source": "https://raw.githubusercontent.com/radxa/radxa-som-projects/main/cm3/radxa-cm3-io-board-v1360/radxa_cm3_io_board_v1360.opj",
+    "note": "OrCAD原理图、PADS布局及配套文档，阅读方式见项目README。",
+    "kind": "opj",
+    "sha256": "e05e83e128e442e599270920fdcceb1716c2ffd302383a775d206ed1b4801311",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM3 IO Board V1.360/radxa_cm3_io_board_v1360.pcb",
+    "title": "Radxa CM3 IO Board V1.360 · radxa_cm3_io_board_v1360.pcb",
+    "source": "https://raw.githubusercontent.com/radxa/radxa-som-projects/main/cm3/radxa-cm3-io-board-v1360/radxa_cm3_io_board_v1360.pcb",
+    "note": "OrCAD原理图、PADS布局及配套文档，阅读方式见项目README。",
+    "kind": "pcb",
+    "sha256": "e0d7ddaee0d54cad2ed7d504eaa430aaaf79dbfcd1abc0b3f311c86d74398c2d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM3 IO Board V1.360/radxa_cm3_io_board_v1360_schematic.pdf",
+    "title": "Radxa CM3 IO Board V1.360 · radxa_cm3_io_board_v1360_schematic.pdf",
+    "source": "https://raw.githubusercontent.com/radxa/radxa-som-projects/main/cm3/radxa-cm3-io-board-v1360/radxa_cm3_io_board_v1360_schematic.pdf",
+    "note": "OrCAD原理图、PADS布局及配套文档，阅读方式见项目README。",
+    "kind": "PDF · 20页",
+    "sha256": "4b5f5f9f5cc6d86db0cf561aae1e9e79a6c323e8324149c9d10bd1762955be1e",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM3 IO Board V1.360/README.md",
+    "title": "Radxa CM3 IO Board V1.360 · README.md",
+    "source": "https://raw.githubusercontent.com/radxa/radxa-som-projects/main/cm3/radxa-cm3-io-board-v1360/README.md",
+    "note": "OrCAD原理图、PADS布局及配套文档，阅读方式见项目README。",
+    "kind": "md",
+    "sha256": "8b60718745f9772bc43227e48be6e50f0267484c23c73d5ca2ef61d35365d263",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/STM32H743I-EVAL FMC_SDRAM说明.txt",
+    "title": "STM32H743I-EVAL FMC_SDRAM说明.txt",
+    "source": "https://raw.githubusercontent.com/STMicroelectronics/STM32CubeH7/master/Projects/STM32H743I-EVAL/Examples/FMC/FMC_SDRAM/readme.txt",
+    "note": "评估板官方例程节选，全套工程和依赖见ST仓库。",
+    "kind": "txt",
+    "sha256": "cc37b566a376584abf64d5222771a38e5676e9874a63a09227a88efa45c4d26a",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/STM32H743I-EVAL FMC_SDRAM主程序.c",
+    "title": "STM32H743I-EVAL FMC_SDRAM主程序.c",
+    "source": "https://raw.githubusercontent.com/STMicroelectronics/STM32CubeH7/master/Projects/STM32H743I-EVAL/Examples/FMC/FMC_SDRAM/Src/main.c",
+    "note": "评估板官方例程节选，全套工程和依赖见ST仓库。",
+    "kind": "c",
+    "sha256": "8a23ea21038a776edea28983ba111d2ca96080768b20c0c579f0ddacca661dcc",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/05-立创商城/K4F6E3S4HM-MGCJ规格书.pdf",
+    "title": "三星K4F6E3S4HM-MGCJ LPDDR4规格书",
+    "source": "https://atta.szlcsc.com/upload/public/pdf/source/20211010/C2842431_A328B906CB34274324FEAF2767916DBD.pdf",
+    "note": "四层案例实用颗粒，C2842431，FBGA-200，10×15mm。",
+    "kind": "PDF · 104页",
+    "sha256": "ce8a2dc20689c981cf83793453779968185dc9abdead9604db079550c450364d",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/radxa_rock_5b_v1450_schematic.pdf",
+    "title": "Radxa ROCK 5B V1.45完整原理图",
+    "source": "https://dl.radxa.com/rock5/5b/docs/hw/radxa_rock_5b_v1450_schematic.pdf",
+    "note": "第4页为200球LPDDR4/4X相关配置，与V2.20具体电路分别阅读。",
+    "kind": "PDF · 32页",
+    "sha256": "b4d67828ebcae0837a833b19d8791935f38d7246d2591cc99b2da63fbb400c82",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/02-设计工具/Altium Designer/Altium Designer完整设计教程入口.html",
+    "title": "Altium Designer完整设计教程入口",
+    "source": "https://www.altium.com/documentation/altium-designer/tutorial",
+    "note": "Altium官方教学网页快照。在线版提供后续章节和图像。",
+    "kind": "html",
+    "sha256": "1830dec4c1a41b468df167b25e750925aa79a0861c27fbaa2a69ef89bfd22e6e",
+    "folder": "02-设计工具"
+  },
+  {
+    "path": "资料归档/02-设计工具/Altium Designer/Altium Designer生产输出与项目发布.html",
+    "title": "Altium Designer生产输出与项目发布",
+    "source": "https://www.altium.com/documentation/altium-designer/tutorial/output-documentation-project-release",
+    "note": "Altium官方教学网页快照。在线版提供后续章节和图像。",
+    "kind": "html",
+    "sha256": "21de2494626afb4b75be93a5a98cff8e9730da9af62ed9ec85c2086f1ab8e66d",
+    "folder": "02-设计工具"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM3 IO Board V1.360/Altium布局工程/radxa_cm3_io_board_v1360_pcb_layout.PrjPcb",
+    "title": "radxa_cm3_io_board_v1360_pcb_layout.PrjPcb",
+    "source": "https://raw.githubusercontent.com/radxa/radxa-som-projects/main/cm3/radxa-cm3-io-board-v1360/altium/radxa_cm3_io_board_v1360_pcb_layout/radxa_cm3_io_board_v1360_pcb_layout.PrjPcb",
+    "note": "发布者原件。直接打开PcbDoc查看布局，PrjPcb内登记的文件名少了_pcb_layout。",
+    "kind": "PrjPcb",
+    "sha256": "ee9bbe9e0a594c4931b57bec608d4e579f69aa99a2a753d5f32b0e665994748f",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM3 IO Board V1.360/Altium布局工程/radxa_cm3_io_board_v1360_pcb_layout.PcbDoc",
+    "title": "radxa_cm3_io_board_v1360_pcb_layout.PcbDoc",
+    "source": "https://raw.githubusercontent.com/radxa/radxa-som-projects/main/cm3/radxa-cm3-io-board-v1360/altium/radxa_cm3_io_board_v1360_pcb_layout/radxa_cm3_io_board_v1360_pcb_layout.PcbDoc",
+    "note": "发布者原件。直接打开PcbDoc查看布局，PrjPcb内登记的文件名少了_pcb_layout。",
+    "kind": "PcbDoc",
+    "sha256": "1e208ce7f8fa0f74f5517fdbbddd3009b490795089c3cd4a8de7d811abc34581",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/STM32H743IIT6核心板整板原理图.pdf",
+    "title": "STM32H743IIT6核心板整板原理图",
+    "source": "https://github.com/x893/STM32H7-CORE-STM32H743II/blob/main/STM32H743IIT6%20schematic%20diagram.pdf",
+    "note": "公开仓库中的整板原理图。第1页为主控、W9825G6KH、串行Flash、USB、SWD及时钟；封装和器件后缀需按各自来源核对。",
+    "kind": "PDF · 2页",
+    "sha256": "4c6dc2e736726a99c40dacfdd113925f51215145d2783840fbb4049f6d30be2d",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/TI I2C Bus Pullup Resistor Calculation.pdf",
+    "title": "TI I2C Bus Pullup Resistor Calculation",
+    "source": "https://www.ti.com/lit/an/slva689a/slva689a.pdf",
+    "note": "SLVA689A。第3页给出开漏总线的上升时间及上下拉电阻取值范围。",
+    "kind": "PDF · 6页",
+    "sha256": "84da7d3745364e881a72914ca609e93132c356dcc0a0461de483fa27a8669e7b",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/01-嘉立创制造/嘉立创阻抗叠层截面.html",
+    "title": "嘉立创阻抗叠层截面.html",
+    "source": "https://cart.jlcpcb.com/client/template/placeOrder/impedance.html",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "网页归档",
+    "sha256": "c9ad456a0a0d3e67156588bb13c58894dc2306d8ea5750114f93d96682f0275d",
+    "folder": "01-嘉立创制造"
+  },
+  {
+    "path": "资料归档/02-设计工具/LTspice Basics官方视频目录.html",
+    "title": "LTspice Basics官方视频目录.html",
+    "source": "https://www.analog.com/en/resources/media-center/videos/series/ltspice-basics-video-series.html",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "网页归档",
+    "sha256": "971e3fdedc5d96199e963432d06b1086d4cbd501aa8229a5a56446c64165a6cb",
+    "folder": "02-设计工具"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Rockchip_RK3566_Hardware_Design_Guide_V1.1_EN.pdf",
+    "title": "Rockchip_RK3566_Hardware_Design_Guide_V1.1_EN.pdf",
+    "source": "https://dl.xkwy2018.com/downloads/RK3568/RK356X/Hardware/Rockchip_RK3566_Hardware_Design_Guide_V1.1_EN.pdf",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "27063af9183cd9a17f71d9aa66f64eb2514427e490c3cc8f9336e11eacf1d9d1",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Complet_Pour_Assemblage.OutJob",
+    "title": "Complet_Pour_Assemblage.OutJob",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Complet_Pour_Assemblage.OutJob",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "a2f000011367c364d1a530e1cd5b6bb1f8f98718691f102d07a6ee165c0ddbf3",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Components.SchLib",
+    "title": "Components.SchLib",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Components.SchLib",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "b60636bd5d94097797217e6e5cab11c34b17379068a7fc3cf7196c3f2d4d058e",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Ethernet.SchDoc",
+    "title": "Ethernet.SchDoc",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Ethernet.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "71fc09211fefcafaee2e33decf84fab32a478363f1d8ccfccc84f219924b95b9",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/EthernetT1S.SchDoc",
+    "title": "EthernetT1S.SchDoc",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/EthernetT1S.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "3fa55921fa0f44323b52a235d0eff284c736c9526cb1097b9223ce2b9b9b1037",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Flash.Harness",
+    "title": "Flash.Harness",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Flash.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "fc51320283adaa50d67dc8c21f8c1d7a44f7cfad49979870016e32355aa48928",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Flash.SchDoc",
+    "title": "Flash.SchDoc",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Flash.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "014e163e4b74ad90a4e6d3337a0e3c2554c11ea3f8bf514118987a0ae65daf2f",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Footrprints.PcbLib",
+    "title": "Footrprints.PcbLib",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Footrprints.PcbLib",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "27219f9b0d18b19cf8dad33b9ab40be94dca784b678c40bde9b70e2c78bc76f3",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/MCU.Harness",
+    "title": "MCU.Harness",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/MCU.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "81248ced1039bda0338fd9fc7e73efceab9a3b079b1b862a21519b93cc61422e",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/MCU.SchDoc",
+    "title": "MCU.SchDoc",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/MCU.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "bb9074ab30ce66775738403371603bd9d54e8bc37752a770ddabfd7a49c0d2c0",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Pour_Assemblage.OutJob",
+    "title": "Pour_Assemblage.OutJob",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Pour_Assemblage.OutJob",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "76bf9e7f45a7924e7c850bd2222485cade64d8b7c8bfeddf4065016c8ebf6d8b",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Project Outputs for UCL-CPUM-H7-2/BOM/Bill of Materials-UCL-CPUM-H7-2(R 0ohm not fitted).xls",
+    "title": "Bill of Materials-UCL-CPUM-H7-2(R 0ohm not fitted).xls",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Project%20Outputs%20for%20UCL-CPUM-H7-2/BOM/Bill%20of%20Materials-UCL-CPUM-H7-2%28R%200ohm%20not%20fitted%29.xls",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "6a065f80a6502ed3e608ceebda17593bc60fac81d51a8c48a0abd8f97cbbf2c7",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Project Outputs for UCL-CPUM-H7-2/Design Rule Check - UCL-CPUM-H7-2.html",
+    "title": "Design Rule Check - UCL-CPUM-H7-2.html",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Project%20Outputs%20for%20UCL-CPUM-H7-2/Design%20Rule%20Check%20-%20UCL-CPUM-H7-2.html",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "网页归档",
+    "sha256": "2f5a21ebf80af10db6fa56d8ea7146d79ab35c387bfcf28c4f68bc9f1fbd6c02",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Project Outputs for UCL-CPUM-H7-2/Gerber/UCL-CPUM-H7-2.zip",
+    "title": "UCL-CPUM-H7-2.zip",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Project%20Outputs%20for%20UCL-CPUM-H7-2/Gerber/UCL-CPUM-H7-2.zip",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "5bc6e5a56df8e00a3e8cf871f0d7550c21e4626215f2dda04bcec7cd8a5c217b",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Project Outputs for UCL-CPUM-H7-2/NC Drill/__Previews/UCL-CPUM-H7-2.LDPPreview",
+    "title": "UCL-CPUM-H7-2.LDPPreview",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Project%20Outputs%20for%20UCL-CPUM-H7-2/NC%20Drill/__Previews/UCL-CPUM-H7-2.LDPPreview",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "7dbfef1cec652e80567262c2da1e2237ee3667418b3fccfa454129ea4fc5d2a7",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Project Outputs for UCL-CPUM-H7-2/NC Drill/UCL-CPUM-H7-2.DRR",
+    "title": "UCL-CPUM-H7-2.DRR",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Project%20Outputs%20for%20UCL-CPUM-H7-2/NC%20Drill/UCL-CPUM-H7-2.DRR",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "0bfd3819e787aeee193ff554623029913906772c131d36e3e445f6bd315f5423",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Project Outputs for UCL-CPUM-H7-2/NC Drill/UCL-CPUM-H7-2.LDP",
+    "title": "UCL-CPUM-H7-2.LDP",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Project%20Outputs%20for%20UCL-CPUM-H7-2/NC%20Drill/UCL-CPUM-H7-2.LDP",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "4403011fa10ca7866956c700324a88febeb6786c4d877567e8bfdd1c5da38b45",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Project Outputs for UCL-CPUM-H7-2/NC Drill/UCL-CPUM-H7-2.TXT",
+    "title": "UCL-CPUM-H7-2.TXT",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Project%20Outputs%20for%20UCL-CPUM-H7-2/NC%20Drill/UCL-CPUM-H7-2.TXT",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "d6dff0a62db2868e7c29ad6f459cd2223fcc91b33bafa6240523536e03ae42e2",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Project Outputs for UCL-CPUM-H7-2/PCB Print/Assembly Drawings.PDF",
+    "title": "Assembly Drawings.PDF",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Project%20Outputs%20for%20UCL-CPUM-H7-2/PCB%20Print/Assembly%20Drawings.PDF",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "bfd0c79524c2585d48ac0a840cb99ad56716e3c769a0b48dbcb89359388c0779",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Project Outputs for UCL-CPUM-H7-2/Pick Place/__Previews/Pick Place for UCL-CPUM-H7-2(R 0ohm not fitted).csvPreview",
+    "title": "Pick Place for UCL-CPUM-H7-2(R 0ohm not fitted).csvPreview",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Project%20Outputs%20for%20UCL-CPUM-H7-2/Pick%20Place/__Previews/Pick%20Place%20for%20UCL-CPUM-H7-2%28R%200ohm%20not%20fitted%29.csvPreview",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "acf4428f94e322bfc1a32ab384d7f470ce421b3b6c6b4101e7ab6449a6971d36",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Project Outputs for UCL-CPUM-H7-2/Pick Place/__Previews/Pick Place for UCL-CPUM-H7-2(R 0ohm not fitted).txtPreview",
+    "title": "Pick Place for UCL-CPUM-H7-2(R 0ohm not fitted).txtPreview",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Project%20Outputs%20for%20UCL-CPUM-H7-2/Pick%20Place/__Previews/Pick%20Place%20for%20UCL-CPUM-H7-2%28R%200ohm%20not%20fitted%29.txtPreview",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "8425336c75a793f97c012f69ff8711faf629c9cbe65b033750f989374e2f9c6e",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Project Outputs for UCL-CPUM-H7-2/Pick Place/Pick Place for UCL-CPUM-H7-2(R 0ohm not fitted).csv",
+    "title": "Pick Place for UCL-CPUM-H7-2(R 0ohm not fitted).csv",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Project%20Outputs%20for%20UCL-CPUM-H7-2/Pick%20Place/Pick%20Place%20for%20UCL-CPUM-H7-2%28R%200ohm%20not%20fitted%29.csv",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "f4ed240511afa398c8baa644d5a064e8fe14dd44f7f0766db5bfc5926949e19e",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Project Outputs for UCL-CPUM-H7-2/Pick Place/Pick Place for UCL-CPUM-H7-2(R 0ohm not fitted).txt",
+    "title": "Pick Place for UCL-CPUM-H7-2(R 0ohm not fitted).txt",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Project%20Outputs%20for%20UCL-CPUM-H7-2/Pick%20Place/Pick%20Place%20for%20UCL-CPUM-H7-2%28R%200ohm%20not%20fitted%29.txt",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "1a231b53abf32a9b0376be48a4434762070ff54c91d392d537e8ee02266c7344",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Project Outputs for UCL-CPUM-H7-2/Schematic Print/Schematic Prints.PDF",
+    "title": "Schematic Prints.PDF",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Project%20Outputs%20for%20UCL-CPUM-H7-2/Schematic%20Print/Schematic%20Prints.PDF",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "ab37e14e367cfdf026213e7da43dabc17b53737d8b44f8975f166281398e3705",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/README.md",
+    "title": "README.md",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/README.md",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "da86900bfeee571d8a968a678cf472c234c7d62db1132342fd38d4198b1d4bdd",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/SDRAM.Harness",
+    "title": "SDRAM.Harness",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/SDRAM.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "cb77df7f71b74d4252f8aa2652e63bb3d2e042993597352ef3b649192a938584",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/SDRAM.SchDoc",
+    "title": "SDRAM.SchDoc",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/SDRAM.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "ff32b8ffe6f47ef18eae045746a9c717b87a5f1c17692a57a2525c87ab7bbf9a",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Top.Harness",
+    "title": "Top.Harness",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Top.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "43a1f56a11fd3522fbcedb8d2a284f0bb1ea8f4c402bdf184599893e33e8f5a0",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/Top.SchDoc",
+    "title": "Top.SchDoc",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/Top.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "acf58f58699f68bbe8894b87098bfd1b626f80c745b44a958c2b6f9bf565032e",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/UCL-CPUM-H7-1.OutJob",
+    "title": "UCL-CPUM-H7-1.OutJob",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/UCL-CPUM-H7-1.OutJob",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "7fca06eb0de02a89af30fe815a9cfa3b44a32319b3fdca1d8c755e4d63013d37",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/UCL-CPUM-H7-2.PcbDoc",
+    "title": "UCL-CPUM-H7-2.PcbDoc",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/UCL-CPUM-H7-2.PcbDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "d7f7909752302f712e902358eb8d7b8c6e3a09402030e340d66d9121f5861cde",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/UCL-CPUM-H7-2/UCL-CPUM-H7-2.PrjPcb",
+    "title": "UCL-CPUM-H7-2.PrjPcb",
+    "source": "https://github.com/YannCharbon/Low-power-STM32H743-Linux/blob/205a82378309d532d09cee3e4417141f12931bbf/Hardware%20design/UCL-CPUM-H7-2/UCL-CPUM-H7-2.PrjPcb",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "1945c067600253a9c7fb09fe7a08e9d7f6afdf358911bd10bd8e3f37f96dc1a4",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/d92ae66afd83ee7c5135d71f062e8163.jpg",
+    "title": "d92ae66afd83ee7c5135d71f062e8163.jpg",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/d92ae66afd83ee7c5135d71f062e8163.jpg",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "16179347870e0c410bcd2110ba81743848cb1dbe95a6dd6c56ce652646cd01c9",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/f.png",
+    "title": "f.png",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/f.png",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "a27f15da94162ff956ef2f7171ad352a72d97a2ccefba673c19b96f240390507",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/gerber.zip",
+    "title": "gerber.zip",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/gerber.zip",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "48671bb574d97043f8f4d81be40a2d24ece8a049d3661f9f9d0adb502f01bd15",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/l1.png",
+    "title": "l1.png",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/l1.png",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "bd303cd17e584e14d3dad12099a05bccf1e4ee1ab0e148ce93bbe95426fafe91",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/l3.png",
+    "title": "l3.png",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/l3.png",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "eb84efccb3462fb6e85e116d74074fab66dca8c1413552c4f9e4fb0d2fe9b3cd",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/l4.png",
+    "title": "l4.png",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/l4.png",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "566ce0f81a8567c3bc9ebbb5803f50543f455832a9e391ee3a5ad62aafb92311",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/l6.png",
+    "title": "l6.png",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/l6.png",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "fc2d873fb414b92b38fcea742822dc9fdd7fab41b4dc8fbdd29ec2c13d43d3b8",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/pcb/PCB1.PcbDoc",
+    "title": "PCB1.PcbDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/pcb/PCB1.PcbDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "164bc1b43f97e1301b14c3cf32f614411d0beb3b9fd7a34b743625c10fff4a8d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/Project Outputs for RK3566/Design Rule Check - PCB1.html",
+    "title": "Design Rule Check - PCB1.html",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/Project%20Outputs%20for%20RK3566/Design%20Rule%20Check%20-%20PCB1.html",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "网页归档",
+    "sha256": "38db8190f8b508c65af6b447c533e712fd5b0ce025ec54e4f2476bf9bcf45cf9",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/r.png",
+    "title": "r.png",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/r.png",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "dcf2533b6aa3cee19f411460510556877b0582c1712ed56f533c8429a02a7e23",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/README.md",
+    "title": "README.md",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/README.md",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "f81ebdd64ebeed79b5a20b6b11e77f466d2050d75ccb2cebe91e4e079244c998",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/RK3566.OutJob",
+    "title": "RK3566.OutJob",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/RK3566.OutJob",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "5719448260d947d945a7fef7d8cba162248e5a2e68a677e2a7172552a4d4bcbc",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/RK3566.PrjPcb",
+    "title": "RK3566.PrjPcb",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/RK3566.PrjPcb",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "9d0261244ff1c5c1d4b40a1689a7dd3fd32e1fbf8576a6f678bbf2eec709dd9e",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/RK3566_0201_Silk.pdf",
+    "title": "RK3566_0201_Silk.pdf",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/RK3566_0201_Silk.pdf",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "ea3754ad0df2e4bebe528c6bea4d12f0a371b1070b8d73aaf9337f91729a9fd9",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/Audio_AND_HPJ.Harness",
+    "title": "Audio_AND_HPJ.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/Audio_AND_HPJ.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "b665b28521c438ff3ede31b038db022a56b84111c263e7c8d7e136a17152a238",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/Audio_AND_HPJ.SchDoc",
+    "title": "Audio_AND_HPJ.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/Audio_AND_HPJ.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "e9f848d28a6bc826de0f8672235e782691eb9ec57591a5a9a1ccfd17b535943d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/DEBUG_AND_GPIO.Harness",
+    "title": "DEBUG_AND_GPIO.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/DEBUG_AND_GPIO.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "82047c13d91231a120fb87e808ec557788a8c040950be1cd38132598723f3d9e",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/DEBUG_AND_GPIO.SchDoc",
+    "title": "DEBUG_AND_GPIO.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/DEBUG_AND_GPIO.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "52070fd0b1350dcb2b342c81756dca1fe36f0ea119c8f5baafd77cc1f60c34b2",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/EMMC_SD.Harness",
+    "title": "EMMC_SD.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/EMMC_SD.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "a84caa44b13d8f9cdeaface2b7a304a3756910270acfca56efdedb38d6821555",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/EMMC_SD.SchDoc",
+    "title": "EMMC_SD.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/EMMC_SD.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "d817e773b1f626e6b95e61f137e20a4f4c1189fbc8376935386063236d8e425a",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/HDMI.Harness",
+    "title": "HDMI.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/HDMI.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "2c4cc40dff7f212cb538932023ef1f43adcf53bd11f2883d7a64349b02cc8201",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/HDMI.SchDoc",
+    "title": "HDMI.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/HDMI.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "dd07b0240d7dd5e6aeba73c1c59a22a220dceba5e38e8b47a9cd0372a4016f2b",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/LPDDR4.Harness",
+    "title": "LPDDR4.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/LPDDR4.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "5a9ba401f054157c46d3ed97b103c43197c3549e677433ad9441ebcae81536cd",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/LPDDR4.SchDoc",
+    "title": "LPDDR4.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/LPDDR4.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "89d610c6eb974ac78c2622c24f3abd480fae6a55165197457e6fa8159865bf2d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/MIPI_DSI_TP.Harness",
+    "title": "MIPI_DSI_TP.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/MIPI_DSI_TP.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "69f72204664a0eec8aa524078dcaad882429a580bbd758cbfc74fbc02c72bfb4",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/MIPI_DSI_TP.SchDoc",
+    "title": "MIPI_DSI_TP.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/MIPI_DSI_TP.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "792726bae99228db8432177945cb38fdae22ec2b64472f1a673ec9dab62fc0e1",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/Overview.SchDoc",
+    "title": "Overview.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/Overview.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "5ef4a320ec8cdfb57ed4775b7a93fbb832fa0a2c7db777ddb0cb1120f4508fe0",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/POWER.Harness",
+    "title": "POWER.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/POWER.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "99b447875b695d4dfce38b6ae9f93caf983645cd5709e85aa340b7facca01a2d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/POWER.SchDoc",
+    "title": "POWER.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/POWER.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "c4379f8d26e78c647254b11f063957e98844bb9ec8b5a9a60cadb0b045056df2",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/POWER_EXTENSION.Harness",
+    "title": "POWER_EXTENSION.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/POWER_EXTENSION.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "6483438072bea803f0125f5c3fc98472febb5eb6006692ee121c7324eecea5a3",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/POWER_EXTENSION.SchDoc",
+    "title": "POWER_EXTENSION.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/POWER_EXTENSION.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "31b40b798e4d7bc5f4d165aad67df5358d9b4c58e7e064719f37e2ea51735a36",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/POWER_FLASH_POWER_MANAGE.Harness",
+    "title": "POWER_FLASH_POWER_MANAGE.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/POWER_FLASH_POWER_MANAGE.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "6c6798c104ca35b199116efbe358ef0a47a13075f70b077854e051fd2b3d0daa",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/POWER_FLASH_POWER_MANAGE.SchDoc",
+    "title": "POWER_FLASH_POWER_MANAGE.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/POWER_FLASH_POWER_MANAGE.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "197c93a5999ac05be6a68575bec779d0e2a10e35e4517a59d6fb714a00b6f053",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/POWER_PMIC.Harness",
+    "title": "POWER_PMIC.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/POWER_PMIC.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "8f05bd8529ade0620ed9e4f5761021c2d480dc8e69f674a611d4ae805c7daebb",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/POWER_PMIC.SchDoc",
+    "title": "POWER_PMIC.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/POWER_PMIC.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "6af52e12dc597619c35b259c38aa06690c1230a5e6dce1b710d2511d2ae7c150",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/RK3566.SchDoc",
+    "title": "RK3566.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/RK3566.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "e60facf04d4d29e3195bbcaf2402465fee0bb71459387a8258ea19162d524c4c",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/RK3566_DDR_PHY.Harness",
+    "title": "RK3566_DDR_PHY.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/RK3566_DDR_PHY.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "12b55a0366307a4ee9952060b9384e0cd3066cf915e17e04245cbe11feebb6e4",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/RK3566_DDR_PHY.SchDoc",
+    "title": "RK3566_DDR_PHY.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/RK3566_DDR_PHY.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "eec2a42e3e79e8c1ab1982ef27c2276208882f34214d16e75c3bc6810dc7d14d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/RK3566_FLASH_SD_SARADC.Harness",
+    "title": "RK3566_FLASH_SD_SARADC.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/RK3566_FLASH_SD_SARADC.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "2ed95b121a92cd2028973057890b504047ee6c814c6fbed67ff93dbd13b540aa",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/RK3566_FLASH_SD_SARADC.SchDoc",
+    "title": "RK3566_FLASH_SD_SARADC.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/RK3566_FLASH_SD_SARADC.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "109295af9ba49f0ea7c7535040880156153b6e0a9c46ab34d09d63790e4b6f4c",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/RK3566_MIPI_HDMI.Harness",
+    "title": "RK3566_MIPI_HDMI.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/RK3566_MIPI_HDMI.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "b1ca2f441a3c6654ae3dbb3e9a365d5d6d33ed74c13f6d2db6fd3eee71c6014d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/RK3566_MIPI_HDMI.SchDoc",
+    "title": "RK3566_MIPI_HDMI.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/RK3566_MIPI_HDMI.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "0a31fdf2267cc97e78006393408299b45be2de4226e137116d72d59bc6b53e69",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/RK3566_OSC_PLL_PMUO1_2.Harness",
+    "title": "RK3566_OSC_PLL_PMUO1_2.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/RK3566_OSC_PLL_PMUO1_2.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "81587206ea81bf38dd7d5ee4a272d159601296d7176906978706fd1fc413a138",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/RK3566_OSC_PLL_PMUO1_2.SchDoc",
+    "title": "RK3566_OSC_PLL_PMUO1_2.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/RK3566_OSC_PLL_PMUO1_2.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "7d25fc12009a22b1644cfff652ad7f4022e5bded943e1feefe681264d2528f8b",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/RK3566_POWER.Harness",
+    "title": "RK3566_POWER.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/RK3566_POWER.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "6394da6b101a39841307fc170f11307ffe23c0070cb69e34b6caa21975febb52",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/RK3566_POWER.SchDoc",
+    "title": "RK3566_POWER.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/RK3566_POWER.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "f1ff9ee479825e21a250667b9bcc0fcbb6e97217bfc26bb7813b06029698c82f",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/RK3566_USB_GPIO.Harness",
+    "title": "RK3566_USB_GPIO.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/RK3566_USB_GPIO.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "36feedc05802d24e0a5b2848717fe4e0b65a133a02f789cd2414101a22a6cbdd",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/RK3566_USB_GPIO.SchDoc",
+    "title": "RK3566_USB_GPIO.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/RK3566_USB_GPIO.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "927a949737a18513a9ecba249042f4a8e194057b35cc9e361158e2e7409b561d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/USB_OTG_AND_HOST.Harness",
+    "title": "USB_OTG_AND_HOST.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/USB_OTG_AND_HOST.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "7a999026267d543d798591dac4c6a40ebd45a71be5eade0c2c67f87ea40ac41d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/USB_OTG_AND_HOST.SchDoc",
+    "title": "USB_OTG_AND_HOST.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/USB_OTG_AND_HOST.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "d00373768d50177b20d6fdb0c8e95987b09fae162b9721af7784ad7937555e6c",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/Wi-Fi_BT.Harness",
+    "title": "Wi-Fi_BT.Harness",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/Wi-Fi_BT.Harness",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "cfa966732582ea9721008fb1362c0e06cd65ae9f95bfa51a8e9093e36075a52a",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/sch/Wi-Fi_BT.SchDoc",
+    "title": "Wi-Fi_BT.SchDoc",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/sch/Wi-Fi_BT.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "a9620a4fe81a260b99c46969bb53b7ad8b2ecfb0ff1a820aebcce06f38c5a4c3",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/SMT/BOM_for_SMT.xlsx",
+    "title": "BOM_for_SMT.xlsx",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/SMT/BOM_for_SMT.xlsx",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "6a93b55a837410ea48354da6cc406f34dbf6fb916c465892aa67485cfa372cb6",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/SMT/BOM_RK3566.xlsx",
+    "title": "BOM_RK3566.xlsx",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/SMT/BOM_RK3566.xlsx",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "85015763785c16a9cfb6700825b284482b5a0e947a018b618beedd83aa675c01",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566开发套件/SMT/Pick Place for PCB1.csv",
+    "title": "Pick Place for PCB1.csv",
+    "source": "https://github.com/hw-myry/rk3566-devkit/blob/712a72ca02d7951d1c6fd4919698af214996dae5/01.hardware/RK3566/SMT/Pick%20Place%20for%20PCB1.csv",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "ef2effb35c90e68dd76b57f84c4d01095df7929e51d6041d57ca5c0453b70083",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_pcb_layout/radxa_cm5_io_board_v2200.PcbDoc",
+    "title": "radxa_cm5_io_board_v2200.PcbDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_pcb_layout/radxa_cm5_io_board_v2200.PcbDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "c4c307858f30d25f4fa9aa90ddbf82ca9ff10c08f5abdbb8bf239376383507d9",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_pcb_layout/radxa_cm5_io_board_v2200.PrjPcb",
+    "title": "radxa_cm5_io_board_v2200.PrjPcb",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_pcb_layout/radxa_cm5_io_board_v2200.PrjPcb",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "b9277e731a165bc642dfe313d35692a9459afd56e43d220ff0ca7defb9da57a5",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/01_COVER.SchDoc",
+    "title": "01_COVER.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/01_COVER.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "02c482c42ebdb6d70fd925f1903686de9a99bb880f83114233387e29ea672f08",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/02_INDEX.SchDoc",
+    "title": "02_INDEX.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/02_INDEX.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "222649a0a00c49079da955b22664e8c0537ad9d415642d9002b2c044f9dd7ec0",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/03_Block.SchDoc",
+    "title": "03_Block.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/03_Block.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "73cb1576616d1c846d4bc849d0197b4a46b584ba2b14b0b2fc3632a6c6145958",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/04_HDMII_TX.SchDoc",
+    "title": "04_HDMII_TX.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/04_HDMII_TX.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "d5d9572bfe881a03bec6b025c18ed37d8baf1a043c5942d4480d62a6024e8f86",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/05_Ethernet.SchDoc",
+    "title": "05_Ethernet.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/05_Ethernet.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "3141540323db564a598bf1b843c5223d18206534907d7e4248ee31df700e592b",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/06_MicroSD_Card.SchDoc",
+    "title": "06_MicroSD_Card.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/06_MicroSD_Card.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "f8f0d8d1c376ebb7e061a77a3ae624262cfe5858aadcf254f0a871eac29d6fd3",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/07_PCIE_WIFI.SchDoc",
+    "title": "07_PCIE_WIFI.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/07_PCIE_WIFI.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "11cc4fdf1664a0fe315508d5ae12aaea1b28fb20b28915a1015a3a2d2ebb4757",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/08_AUDIO.SchDoc",
+    "title": "08_AUDIO.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/08_AUDIO.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "57845536bf8fc90dbc5383e59fa7e087aa850221be96003d1f1c9163b7b65366",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/09_MIPI_LCD_TX1.SchDoc",
+    "title": "09_MIPI_LCD_TX1.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/09_MIPI_LCD_TX1.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "d64f3c81927e42e2b7801e8fe38a000ea00d8d885c15c2555b27b388da0865b8",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/10_MIPI_LCD_TX2.SchDoc",
+    "title": "10_MIPI_LCD_TX2.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/10_MIPI_LCD_TX2.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "512ad9be47829ffcf22857bf1ef54fd3bfcf531e66fca1537f1fb9d3250c28cb",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/11_MIPI_CAM_RX.SchDoc",
+    "title": "11_MIPI_CAM_RX.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/11_MIPI_CAM_RX.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "3013f18f68005a20c20ca33671908bfecc8b48e30aaa4befe88b41c732cb657a",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/12_USB_HUB.SchDoc",
+    "title": "12_USB_HUB.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/12_USB_HUB.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "af654cdb3c75c7146b47e37fc65b17901fa78467c385948ea951f88e1e1d3436",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/13_USB30_USB20.SchDoc",
+    "title": "13_USB30_USB20.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/13_USB30_USB20.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "75b6ea6d05755dbeee761cdaf75f174e7555c588e4523342658a48cc8f845365",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/14_FAN_RTC.SchDoc",
+    "title": "14_FAN_RTC.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/14_FAN_RTC.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "607e19cbcfa99c9646645c945dc30bd30c7249762b26b4c7f696f8fcf815e82e",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/15_Power_DCIN.SchDoc",
+    "title": "15_Power_DCIN.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/15_Power_DCIN.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "53c08de285f3966b47874973d19fe1ec51c6e01b0dcb8be776513f4b81429863",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/16_40PIN_Connector.SchDoc",
+    "title": "16_40PIN_Connector.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/16_40PIN_Connector.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "d3f5057d262bd800ce0d37e2a380ff8ef7331ef29b4a62a8b1b49172b7f55b73",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/17_Connector.SchDoc",
+    "title": "17_Connector.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/17_Connector.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "7aba9bd90687e9643e25bd1671b635581d5498729ef195d2c4a8f2638d455dde",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/18_Type_C.SchDoc",
+    "title": "18_Type_C.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/18_Type_C.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "adb00a6e7796f2d69520a2fcab6be9e8c109f1a6fa98101526a1133b429e1008",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/19_KEY_LED.SchDoc",
+    "title": "19_KEY_LED.SchDoc",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/19_KEY_LED.SchDoc",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "9c085b4f8a6298b05c3ad7c7dab4c85a1a239fe4b184bf03417053d14db83bed",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/radxa_cm5_io_board_v2200_SCH-1.PrjPcb",
+    "title": "radxa_cm5_io_board_v2200_SCH-1.PrjPcb",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/radxa_cm5_io_board_v2200_SCH-1.PrjPcb",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "93604f0fdac0c66c1cdea3ce6a08402cb2f4b7e63a0ddf8acc9654cd86cdb3ed",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/radxa_cm5_io_board_v2200_SCH-1.PrjPcbStructure",
+    "title": "radxa_cm5_io_board_v2200_SCH-1.PrjPcbStructure",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/radxa_cm5_io_board_v2200_SCH-1.PrjPcbStructure",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "8e9e9e8b1a943ec68298a7f401c4bab8837ba491189b4cd4c12055e7df54f6c5",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/ad_schematic/radxa_cm5_io_board_v2200_SCH-1_Library.SchLib",
+    "title": "radxa_cm5_io_board_v2200_SCH-1_Library.SchLib",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/ad_schematic/radxa_cm5_io_board_v2200_SCH-1_Library.SchLib",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "81c8af9a55503543cdc2b2f49be159bb84c76e41c8ad55eb8ff0e785438e830b",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/altium/README.md",
+    "title": "README.md",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/altium/README.md",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "0d9e153197fdf293d8f6f5e899b45ef69451ecd685b570b47c500770b6f3217a",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/radxa_cm5_io_board.jpg",
+    "title": "radxa_cm5_io_board.jpg",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/radxa_cm5_io_board.jpg",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "4b8d0f72bb4bb97b59ca4658bb4541c12fe782c74d9e894813ac5764d937450a",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/radxa_cm5_io_board_v2200.DSN",
+    "title": "radxa_cm5_io_board_v2200.DSN",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/radxa_cm5_io_board_v2200.DSN",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "e69d6a5955f218134c0028189942c712f7ac10f41a699a7a2a390599684e44af",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/radxa_cm5_io_board_v2200.pcb",
+    "title": "radxa_cm5_io_board_v2200.pcb",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/radxa_cm5_io_board_v2200.pcb",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "114515de1058eed43a37677d7363d95ad95af5a82b85cff704ea4ba8f38faa47",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/radxa_cm5_io_board_v2200_BOM.xlsx",
+    "title": "radxa_cm5_io_board_v2200_BOM.xlsx",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/radxa_cm5_io_board_v2200_BOM.xlsx",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "280d4623228d4add68d69484763cefdbfb8b709307544fb8ad73cae041d8b5b5",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/radxa_cm5_io_board_v2200_components_placement_map.pdf",
+    "title": "radxa_cm5_io_board_v2200_components_placement_map.pdf",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/radxa_cm5_io_board_v2200_components_placement_map.pdf",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "a658893168d2afe624e977d5548c191f012476cb3b6280d6221d6a1cdca9235c",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/radxa_cm5_io_board_v2200_schematic.pdf",
+    "title": "radxa_cm5_io_board_v2200_schematic.pdf",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/radxa_cm5_io_board_v2200_schematic.pdf",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "36c4fcd6e4112e1e9d2334db88a38c19c7cc427ba1ab53f1c78ab431b7433c48",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/README.md",
+    "title": "README.md",
+    "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/README.md",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "48e28c928f6413032a35f01e305c0859010135207dc80d2dab8cc87b8d102f64",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566手持终端/myry-rk3566-handheld-v1.dts",
+    "title": "myry-rk3566-handheld-v1.dts",
+    "source": "https://github.com/hw-myry/rk3566-handy/blob/953412542324baf4f5e2dc432889f182b2d67677/05.kernel/dts/myry-rk3566-handheld-v1.dts",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "ec363944d80ba0ba01c070810648a5d9e849bb9e4cb937337765a1b6408c8476",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566手持终端/README.md",
+    "title": "README.md",
+    "source": "https://github.com/hw-myry/rk3566-handy/blob/953412542324baf4f5e2dc432889f182b2d67677/README.md",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "9ec61b72e8b5a8b5530245dd0c36d79dd92040b0950ce2f1b5be93d7d4e0ad57",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566手持终端/RK3566_handy_V1.0.epro",
+    "title": "RK3566_handy_V1.0.epro",
+    "source": "https://github.com/hw-myry/rk3566-handy/blob/953412542324baf4f5e2dc432889f182b2d67677/01.hardware/RK3566_handy_V1.0.epro",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "7433b99049d3532c13eaff6accd777ce54c4307e76635ced209651f36e69e632",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3566手持终端/top2_overview.jpg",
+    "title": "top2_overview.jpg",
+    "source": "https://github.com/hw-myry/rk3566-handy/blob/953412542324baf4f5e2dc432889f182b2d67677/04.fotos/top2_overview.jpg",
+    "note": "工程原件与教学来源；对应导读见《从原理图到首板验证的参考工程导读》。",
+    "kind": "原始文件",
+    "sha256": "463076f8ffcb5def12e893f599e71412bee76f63d88d4fabeb07862d7f27bb5a",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/LICENSE",
+    "title": "LICENSE",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/LICENSE",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "1dda58bfb1ec3089129a56152b5338aaed4a62754e97f4c251f191a3f411131e",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/picture/cover.png",
+    "title": "cover.png",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/picture/cover.png",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "33aa455860783a97ebfe0a0699f47db93cd96b288845ae4e05feb9952b204a67",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/picture/RK3588_structure.png",
+    "title": "RK3588_structure.png",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/picture/RK3588_structure.png",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "efd863312df6cff8bd80af58827b1a480d9737db4a86eaa0190d1b74aec47530",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/README.md",
+    "title": "README.md",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/README.md",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "2e9ec9ca6a436a2b8b3993538850393067f6e9f95a89f3a606d43db97498b96b",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/0.PCB1.PcbDoc",
+    "title": "0.PCB1.PcbDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/0.PCB1.PcbDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "cec0614b06788a4b186903309e9654d6243ad3ea40245fc6ee9bb265f1a09f98",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/0.PCB1.PcbLib",
+    "title": "0.PCB1.PcbLib",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/0.PCB1.PcbLib",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "a305381e317bbf5af7feab86dfcc1cda362d9b93e8d96461f7cb4f700b729a0d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/1.BTB.SchDoc",
+    "title": "1.BTB.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/1.BTB.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "16f7b17acbc607e035559dd97f7e43c3d7899d978dbfadcc946b99fea0ce12c0",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/10.PCIE2.SchDoc",
+    "title": "10.PCIE2.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/10.PCIE2.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "b11c984a73789d2a8af0b6f59279e046e97dffa2e43f4c8ddd35ab425e0b7e3c",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/11.MIPI DSI_CSI.SchDoc",
+    "title": "11.MIPI DSI_CSI.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/11.MIPI%20DSI_CSI.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "efcc2bb1e6b5e3430b3f4107b6219ba18bcf9fa6483ddb2df645233ffd6ac8d6",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/12.SATA接口.SchDoc",
+    "title": "12.SATA接口.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/12.SATA%E6%8E%A5%E5%8F%A3.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "6ce7005e078322a016089429e6094e47e309db001b49cf94c5891ecabd35dae7",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/13.GPIO扩展接口.SchDoc",
+    "title": "13.GPIO扩展接口.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/13.GPIO%E6%89%A9%E5%B1%95%E6%8E%A5%E5%8F%A3.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "909f0a2b52d89c27e6e6496851759233d6c63a77e51c47987ce97fe50ffc022a",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/2.电源.SchDoc",
+    "title": "2.电源.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/2.%E7%94%B5%E6%BA%90.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "7b22ddaf7259c519b3514484db284b50aba583f09fa607c439616f6b1c9c2f22",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/3.DEBUG_SD卡_RTC_按键.SchDoc",
+    "title": "3.DEBUG_SD卡_RTC_按键.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/3.DEBUG_SD%E5%8D%A1_RTC_%E6%8C%89%E9%94%AE.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "468f06c349d0dd1a0d1a6c9d905b630673f0ec1941e26885306029e667b5cd57",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/4.以太网_eth1.SchDoc",
+    "title": "4.以太网_eth1.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/4.%E4%BB%A5%E5%A4%AA%E7%BD%91_eth1.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "7874f2eff3d6c5b44cae1a48a762ad07678b00da19a7d6d0458667e3df8f1466",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/5.USB3.SchDoc",
+    "title": "5.USB3.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/5.USB3.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "f3521f28c8dd70a5714fba6a483d1ff414c53915d0a9334993f1502e37fba725",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/6.音频_FAN_ADC_LED.SchDoc",
+    "title": "6.音频_FAN_ADC_LED.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/6.%E9%9F%B3%E9%A2%91_FAN_ADC_LED.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "552c4dd7e254e5cf886ad8b2deabd6d02bc39e702febd0492bfbe6cc074fcf58",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/7.HDMI2.SchDoc",
+    "title": "7.HDMI2.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/7.HDMI2.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "6d1f2d2b7c47050ccdc6cb246a93e348b5bae7c58fe4e478092cda4a7a7f1608",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/8.HDMI2.SchDoc",
+    "title": "8.HDMI2.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/8.HDMI2.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "19e8aaa92c425f234ce907ea8e567236167f98b1fc634f88005e6cf569467d88",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/9.PCIE3.SchDoc",
+    "title": "9.PCIE3.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/9.PCIE3.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "4bef880275a7407dcf35d8721a829c5785b733b118b22a584b1d89d24b96cef1",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/Project Outputs for RK3588底板/gerber.zip",
+    "title": "gerber.zip",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/Project%20Outputs%20for%20RK3588%E5%BA%95%E6%9D%BF/gerber.zip",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "a0dbd4346c7c078564b1106156310abc2061ab64818c73f40bcbb268a624b903",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/Project Outputs for RK3588底板/RK3588底板.pdf",
+    "title": "RK3588底板.pdf",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/Project%20Outputs%20for%20RK3588%E5%BA%95%E6%9D%BF/RK3588%E5%BA%95%E6%9D%BF.pdf",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "2427dda1be7957d7b0e56b1cbcee7b9ced62ab3308c57f58203ad9e0ca1bf441",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/RK3588底板.PrjPcb",
+    "title": "RK3588底板.PrjPcb",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/RK3588%E5%BA%95%E6%9D%BF.PrjPcb",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "7e633840a654e2cb17ab708aa1da4d47fb2a5e58a2a9e2d0a90bedccd1bebf9e",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588底板/RK3588底板.SCHLIB",
+    "title": "RK3588底板.SCHLIB",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/RK3588%E5%BA%95%E6%9D%BF.SCHLIB",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "c00f0a597e37d4864c039058380e2cda94b481080f57422d7782d251967ed7f1",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/0.PCB1.PcbDoc",
+    "title": "0.PCB1.PcbDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/0.PCB1.PcbDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "8e781521b7ac368c4c21c2882d138b3f72a9b1ec0be6c545f38e8d49c9181cc8",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/0.PCB1.PcbLib",
+    "title": "0.PCB1.PcbLib",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/0.PCB1.PcbLib",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "a84042a363bd4f35b00a828512f01f901a6a50ede39222f8e1596a24392336aa",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/1.PMIC_1.SchDoc",
+    "title": "1.PMIC_1.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/1.PMIC_1.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "fd106a3cf1cae864b855dff9b078d31d9a9d527d34cc6eecd7834c1a5f001aec",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/10.RK3588_VCCIO1_VCCIO3_SARADC.SchDoc",
+    "title": "10.RK3588_VCCIO1_VCCIO3_SARADC.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/10.RK3588_VCCIO1_VCCIO3_SARADC.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "259b0d0e8477dd7b5b5f914d7be88ba475172fdec4c1ad5a1ee189bea96521f5",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/11.RK3588_MIPI_D_C_PHY0_1.SchDoc",
+    "title": "11.RK3588_MIPI_D_C_PHY0_1.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/11.RK3588_MIPI_D_C_PHY0_1.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "01bf018d5dc92444c608e7cf05524dca61f823a5641b575e439f8706cadcfbe0",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/12.RK3588_MIPI_CSI_HDMI2.1_HDMI.SchDoc",
+    "title": "12.RK3588_MIPI_CSI_HDMI2.1_HDMI.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/12.RK3588_MIPI_CSI_HDMI2.1_HDMI.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "c8242f5518602b61d929c0d2ea1e3b9386e09967e0a1d18e928287d28a5d01f2",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/13.RK3588_PCIE2.0_PCIE3.0.SchDoc",
+    "title": "13.RK3588_PCIE2.0_PCIE3.0.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/13.RK3588_PCIE2.0_PCIE3.0.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "a4b1d19a5bdb5330ac43b32bae46d380cebdf22eecec2bd3cbe11ca07dd52f49",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/14.RK3588_VCCIO4.SchDoc",
+    "title": "14.RK3588_VCCIO4.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/14.RK3588_VCCIO4.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "b46a73c4d4bb3e826fe9fd8e95c94568cc51f8089917567bbf72a55cf4ec94cc",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/15.RK3588_VCCIO5.SchDoc",
+    "title": "15.RK3588_VCCIO5.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/15.RK3588_VCCIO5.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "a71df5073ef3feb663811c32bd5172d3844f83dbd1d803e60c1ab8750af370a3",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/16.RK3588_VCCIO6.SchDoc",
+    "title": "16.RK3588_VCCIO6.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/16.RK3588_VCCIO6.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "5ea1a1e6fca8024e8c997e71145d4eb521205eb342438f8a7246bd483305052e",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/17.LPDDR4_LPDDR4x_1.SchDoc",
+    "title": "17.LPDDR4_LPDDR4x_1.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/17.LPDDR4_LPDDR4x_1.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "9d7eb9351ba7320f2e1b87491b149f0ec0d4258b5efc91bf9047a467ec7ba596",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/18.LPDDR4_LPDDR4x_2.SchDoc",
+    "title": "18.LPDDR4_LPDDR4x_2.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/18.LPDDR4_LPDDR4x_2.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "d7b32d42915e442d1b8ed42312a66c807d6fa738f0ef542ab31e0f6b1d9615a3",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/19.EMMC_FLASH.SchDoc",
+    "title": "19.EMMC_FLASH.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/19.EMMC_FLASH.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "d648d32cbcce13d24c1e4c1f8e28167b48245c586e1a8345c8865cd9fd4a38de",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/2.PMIC_2.SchDoc",
+    "title": "2.PMIC_2.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/2.PMIC_2.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "1f0a0531c95dc3d3fee01741eadf0dd0d1f4da47059e98c244a41c1005d682c9",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/20.BTB.SchDoc",
+    "title": "20.BTB.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/20.BTB.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "26d6aee77396df07eba625e09edda77ad118195f74ac09eb068e63103214951e",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/21.RK3588_CONFIG.SchDoc",
+    "title": "21.RK3588_CONFIG.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/21.RK3588_CONFIG.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "8e630e0d1b2b31423f85f1d310a802429b1fcd483775e1e2757c9e8ce0bde2af",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/3.RK3588_POWER.SchDoc",
+    "title": "3.RK3588_POWER.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/3.RK3588_POWER.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "d7b0fbe4f7a65e11af1278fae71bae022a1017e837269d19c6c1d08a727ebb1e",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/4.RK3588_GND.SchDoc",
+    "title": "4.RK3588_GND.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/4.RK3588_GND.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "c82346e6d870602dc5fd6e8afcc3ca8e79a3c75c337a37395c237dee6532baad",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/5.RK3588_OSC_PLL_PMUIO1.SchDoc",
+    "title": "5.RK3588_OSC_PLL_PMUIO1.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/5.RK3588_OSC_PLL_PMUIO1.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "c9d521ea5b5abac5998351f01fd3681fc5e5abf961af51c40a5cea1aa9b31092",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/6.RK3588_PMUIO2.SchDoc",
+    "title": "6.RK3588_PMUIO2.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/6.RK3588_PMUIO2.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "e4c3f9465799887122ec7dbb8a8cb56d812d2301e124aad7615c2198d04951f9",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/7.RK3588_DDR_Controler.SchDoc",
+    "title": "7.RK3588_DDR_Controler.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/7.RK3588_DDR_Controler.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "dc5c8b82032c26d75f17ef1db66341a797ab0552171ddbd8d0e5995403e40195",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/8.RK3588_EMMCIO_VCCIO2.SchDoc",
+    "title": "8.RK3588_EMMCIO_VCCIO2.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/8.RK3588_EMMCIO_VCCIO2.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "ec91465daf80ec37baa6862133c1510b565396c4b65efd7ecc5cbcbbb0652191",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/9.RK3588_USB_Controler.SchDoc",
+    "title": "9.RK3588_USB_Controler.SchDoc",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/9.RK3588_USB_Controler.SchDoc",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "00452b290cd30a57646965c31d13197a22a1a1ec6ab6500876ced62e966f61b0",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/Project Outputs for RK3588/gerber.zip",
+    "title": "gerber.zip",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/Project%20Outputs%20for%20RK3588/gerber.zip",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "61dddf8cb12d93ed432bf6443b5049421d9a99118a02e4e98cceae7ca5561ab8",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/Project Outputs for RK3588/RK3588.pdf",
+    "title": "RK3588.pdf",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/Project%20Outputs%20for%20RK3588/RK3588.pdf",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "ac9da2caf9cf58c9ed388366827130e3771cacd34d85078b97d778ae8bfa6350",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/RK3588.PrjPcb",
+    "title": "RK3588.PrjPcb",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/RK3588.PrjPcb",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "4587025a3cdb0e70760ac69d3838d35cc23b99b4eab34954f33b670081f8cce0",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/RK3588核心板/RK3588.SCHLIB",
+    "title": "RK3588.SCHLIB",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/RK3588.SCHLIB",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "66b2227fff62bafe456cecb278f860a8c54b466c486ad859146808b92456ab29",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/其他资料/RK3588电源调试.xlsx",
+    "title": "RK3588电源调试.xlsx",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/%E5%85%B6%E4%BB%96%E8%B5%84%E6%96%99/RK3588%E7%94%B5%E6%BA%90%E8%B0%83%E8%AF%95.xlsx",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "17ac2a4d2986d6865643c0a501b7c9257701948c60f6483a1d29d940ee54477a",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/其他资料/RK3588调试笔记1.pdf",
+    "title": "RK3588调试笔记1.pdf",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/%E5%85%B6%E4%BB%96%E8%B5%84%E6%96%99/RK3588%E8%B0%83%E8%AF%95%E7%AC%94%E8%AE%B01.pdf",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "a6cba11c55ed751b6ef708f31b71d9607b55c4d19e4d13e13d596a8ef4b9747d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/其他资料/RK3588调试笔记2.pdf",
+    "title": "RK3588调试笔记2.pdf",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/%E5%85%B6%E4%BB%96%E8%B5%84%E6%96%99/RK3588%E8%B0%83%E8%AF%95%E7%AC%94%E8%AE%B02.pdf",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "951fee06b4b19fa8b2bfc6dffaf951e546a4c3003a4769269d4f134eb1f466a4",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/其他资料/RK3588调试笔记3.pdf",
+    "title": "RK3588调试笔记3.pdf",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/%E5%85%B6%E4%BB%96%E8%B5%84%E6%96%99/RK3588%E8%B0%83%E8%AF%95%E7%AC%94%E8%AE%B03.pdf",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "2776cff357a551ce09a2c9069f4d90e65a31dc37f5587dd7ea32d6d3eac8c76e",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/其他资料/参考的开源项目汇总.xlsx",
+    "title": "参考的开源项目汇总.xlsx",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/%E5%85%B6%E4%BB%96%E8%B5%84%E6%96%99/%E5%8F%82%E8%80%83%E7%9A%84%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE%E6%B1%87%E6%80%BB.xlsx",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "d30deddceb14b3f59f405fef2806d7188e726a364017d3d2f89d2a70b3f15f63",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/底板工程提取BOM.csv",
+    "title": "底板工程提取BOM.csv",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E5%BA%95%E6%9D%BF/0.PCB1.PcbDoc",
+    "note": "按PCB位号与同版原理图交叉提取，一行一个装配位置",
+    "kind": "工程提取BOM",
+    "sha256": "788fd7550a6ca08f8afbfab698b8d45ccb207b3591f50aef7f79b074f8c8939d",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/核心板工程提取BOM.csv",
+    "title": "核心板工程提取BOM.csv",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/0.PCB1.PcbDoc",
+    "note": "按PCB位号与同版原理图交叉提取，一行一个装配位置",
+    "kind": "工程提取BOM",
+    "sha256": "c463894ae88312777e1a03e67ca7e1d7bff135e243d80d51b5445b0483068cb7",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/设备树/LICENSE",
+    "title": "LICENSE",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/%E8%AE%BE%E5%A4%87%E6%A0%91/LICENSE",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/设备树/rk3588-pixelcard-core.dts",
+    "title": "rk3588-pixelcard-core.dts",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/%E8%AE%BE%E5%A4%87%E6%A0%91/rk3588-pixelcard-core.dts",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "360cf81252e827a6694ace1f06e026a519abb60c6d54f47b3b406745af24c732",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/SuperPixel RK3588/设备树/rk3588-pixelcard.dts",
+    "title": "rk3588-pixelcard.dts",
+    "source": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/%E8%AE%BE%E5%A4%87%E6%A0%91/rk3588-pixelcard.dts",
+    "note": "SuperPixel RK3588核心板与底板同版原件",
+    "kind": "工程原件",
+    "sha256": "cb67f954fdcebfe8d3495fb657972d775bae7c584052023fbcd3913c05439841",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed PCB Layout Techniques.pdf",
+    "title": "High Speed PCB Layout Techniques.pdf",
+    "source": "https://www.ti.com/lit/ml/slyp173/slyp173.pdf",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "研讨手册原版章节",
+    "sha256": "261ad1001f8c95e22321760e8441471f67fc486dae0e19ab7b9168317d2faa24",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed Design Techniques/preface.pdf",
+    "title": "preface.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-Design-Techniques/high_speed_design_techniques.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "dd6552157e1623532a1aed1310d8c7139bfeef26e0b17e219c42d626687eb2ac",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed Design Techniques/sect1.pdf",
+    "title": "sect1.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-Design-Techniques/high_speed_design_techniques.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "a88d66e8e22223419587ee3168dbf768df45dc1da40adf772ebd925f09f53da3",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed Design Techniques/sect2.pdf",
+    "title": "sect2.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-Design-Techniques/high_speed_design_techniques.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "b212c4a9df1de76117ca5c9a3384db7211e06bab7dcd135c3ccd8a674f12ff89",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed Design Techniques/sect3.pdf",
+    "title": "sect3.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-Design-Techniques/high_speed_design_techniques.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "e8529010ada44900de8b5cb4bd4f72696496fb57614966a9a9a0ca79eb57ef73",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed Design Techniques/sect4.pdf",
+    "title": "sect4.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-Design-Techniques/high_speed_design_techniques.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "f89c4d0cb7155c966e1175f175d75694d2a456e313b8a2b5abf94e635d5a2fa4",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed Design Techniques/sect5.pdf",
+    "title": "sect5.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-Design-Techniques/high_speed_design_techniques.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "3dcb2f596d73e6d760c9d1c2af9b1f9b6425315a990cba2702e20213b9cc4773",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed Design Techniques/sect6.pdf",
+    "title": "sect6.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-Design-Techniques/high_speed_design_techniques.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "538a4e6efe5c59991d6248299b74bb68e1b636651274ae746cc8be299e14936e",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed Design Techniques/sect7a.pdf",
+    "title": "sect7a.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-Design-Techniques/high_speed_design_techniques.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "79d79cb26914e41cf832a855d344858a8a4f1aa87f5a72aee24dce4fbf0ab42a",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed Design Techniques/sect7b.pdf",
+    "title": "sect7b.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-Design-Techniques/high_speed_design_techniques.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "5f1b064772f11131e1501c8c9ddad7fa73ae6ce22c756cc394b1149be4d191b7",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed System Applications/HS Systems Book Front.pdf",
+    "title": "HS Systems Book Front.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-System-Applications/high-speed-system-applications.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "7ed6d0cd3ad934e48caff3269074c05afb9e948d0e8a62de6a5435c05f623f45",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed System Applications/HS Systems Part 1 for Print_A.pdf",
+    "title": "HS Systems Part 1 for Print_A.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-System-Applications/high-speed-system-applications.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "1eb93d4e69ed4c07a7624e1788df560083ade23272a1f800f35907116cd9049f",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed System Applications/HS Systems Part 2 for Print_A.pdf",
+    "title": "HS Systems Part 2 for Print_A.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-System-Applications/high-speed-system-applications.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "3c4e32cddebd30d41a0ffd9c203c91e8d03cda6579c56f6a661ffd7ab09355f4",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed System Applications/HS Systems Part 3 for Print_A.pdf",
+    "title": "HS Systems Part 3 for Print_A.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-System-Applications/high-speed-system-applications.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "52aca58f49183bccd4e7d362740d4138586aa6c95caef13d18eb7b5905e27a8a",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed System Applications/HS Systems Part 4 for Print_A.pdf",
+    "title": "HS Systems Part 4 for Print_A.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-System-Applications/high-speed-system-applications.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "622e4c4f7c5cd1b6c6418865559096f2df98a06472aa2b897bba66001b3f40cb",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/High Speed System Applications/HS Systems Table of Contents.pdf",
+    "title": "HS Systems Table of Contents.pdf",
+    "source": "https://www.analog.com/media/en/training-seminars/design-handbooks/High-Speed-System-Applications/high-speed-system-applications.zip",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "书籍原版分册",
+    "sha256": "53387256951b67faac55c0e863fd231c8bc745212f19eb91632d068af884fdd8",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3588套件/CH340E.html",
+    "title": "CH340E.html",
+    "source": "https://item.szlcsc.com/100866.html",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "原厂文件或商品页快照",
+    "sha256": "65e5e669793de1459dd29225cec88c14cc8994b9da6da100e7ec3d42fb4e2735",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3588套件/CXDB5CCAM-ML.html",
+    "title": "CXDB5CCAM-ML.html",
+    "source": "https://item.szlcsc.com/21938038.html",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "原厂文件或商品页快照",
+    "sha256": "df5c7afa827b1bfa986336055f212afc913e644e5e5f78897dfe140dd0c2a30f",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3588套件/DF40C-100DP-0.4V(51).html",
+    "title": "DF40C-100DP-0.4V(51).html",
+    "source": "https://item.szlcsc.com/551276.html",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "原厂文件或商品页快照",
+    "sha256": "45f13de5cda238448e5c9ff328e13d9a72609cc44c90d12e781ec3942950f149",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3588套件/DF40C-100DS-0.4V(51).html",
+    "title": "DF40C-100DS-0.4V(51).html",
+    "source": "https://item.szlcsc.com/626547.html",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "原厂文件或商品页快照",
+    "sha256": "493cc3cf2cc4c9798352b8426864ba1e8aceb78a25ae6d1cfc006ccae435aff2",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3588套件/FUSB302BMPX.html",
+    "title": "FUSB302BMPX.html",
+    "source": "https://item.szlcsc.com/143590.html",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "原厂文件或商品页快照",
+    "sha256": "968089ca86cf3c2bd1f3edd051e8b4359f2cff396c8306f13900d280b2e50bb2",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3588套件/KLMBG2JETD-B041商品记录.html",
+    "title": "KLMBG2JETD-B041商品记录.html",
+    "source": "https://www.lcsc.com/product-detail/C5821038.html",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "商品页核验摘录",
+    "sha256": "0c71497f5836264c53d9c3ee13d9c97bd23f21a4c343750a885b1eeb6c9a33ec",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3588套件/MP8759GD-Z.html",
+    "title": "MP8759GD-Z.html",
+    "source": "https://item.szlcsc.com/3749769.html",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "原厂文件或商品页快照",
+    "sha256": "863228159e95515072db688361f30548b80701646a5fef2ae48cb1c93c0bbb8e",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3588套件/RK806-1.html",
+    "title": "RK806-1.html",
+    "source": "https://item.szlcsc.com/5789556.html",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "原厂文件或商品页快照",
+    "sha256": "ab1c9cab1dc64174cc5a664772e1784521f3edc59ca1d9725224b5891c964017",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3588套件/RK860-2.html",
+    "title": "RK860-2.html",
+    "source": "https://item.szlcsc.com/5789597.html",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "原厂文件或商品页快照",
+    "sha256": "95d8c49eebb64c606a421e509f3a13d32a9544c58381791e252e252165dc44a2",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3588套件/RK860-3商品记录.html",
+    "title": "RK860-3商品记录.html",
+    "source": "https://www.lcsc.com/product-detail/C5156487.html",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "商品页核验摘录",
+    "sha256": "80c88424035c1b84916f91b9c463ea7d00ea7559aa1486f1b789bd9384b13823",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/05-立创商城/RK3588套件/野火鲁班猫5BTB开发板硬件规格书.pdf",
+    "title": "野火鲁班猫5BTB开发板硬件规格书.pdf",
+    "source": "https://mall-ebf.oss-cn-shenzhen.aliyuncs.com/product/sync/DEMO_BOARD/LubanCat5_BTB/Datasheet/%5B%E9%87%8E%E7%81%AB%5D%E9%B2%81%E7%8F%AD%E7%8C%AB5BTB%E5%BC%80%E5%8F%91%E6%9D%BF%E7%A1%AC%E4%BB%B6%E8%A7%84%E6%A0%BC%E4%B9%A6_V1.1.2.pdf",
+    "note": "学习手册第11章器件选型或高速PCB设计书籍导读",
+    "kind": "原厂文件或商品页快照",
+    "sha256": "060d34e9688da32c87b680f57470d46cc7469cd1f612b3e531b78caad92f6961",
+    "folder": "05-立创商城"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/中文/高速电路设计进阶（出版社书目）.html",
+    "title": "高速电路设计进阶",
+    "source": "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65190",
+    "note": "DDR分组、DQS与等延时。用于第06、09–11章。",
+    "kind": "出版社书目",
+    "sha256": "9080059ef7c839a2b914346dd794c74ccad852411ffefc5c9259236d635bcb32",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/中文/信号完整性与电源完整性仿真设计（出版社书目）.html",
+    "title": "信号完整性与电源完整性仿真设计",
+    "source": "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=64757",
+    "note": "电源分配网络与去耦。用于第04、10、11章。",
+    "kind": "出版社书目",
+    "sha256": "40e54445b013c559a095a0cbc7a4635f8f29320d5f936369ba686fe43dd37d42",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/中文/Cadence印制电路板设计：Allegro PCB Editor设计指南（第3版）（出版社书目）.html",
+    "title": "Cadence印制电路板设计：Allegro PCB Editor设计指南（第3版）",
+    "source": "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=61145",
+    "note": "Allegro叠层与高速约束。第07章使用Cadence时必读，其余章节按需查阅。",
+    "kind": "出版社书目",
+    "sha256": "ccdf6e61dd79ac0113d5bac56b9ab8ae676b84608a09aa16a7c85a9d648d676d",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/中文/[野火EmbedFire]《STM32 HAL库开发实战指南——基于H743_Pro_V》.pdf",
+    "title": "STM32 HAL库开发实战指南——基于H743_Pro_V",
+    "source": "https://doc.embedfire.com/mcu/stm32/h743prov/hal/pdf/",
+    "note": "完整中文教材。第06章读第25章，先把同步SDRAM的命令、位宽和刷新读通。",
+    "kind": "完整原书",
+    "sha256": "e3e77a89c81b4ec15c8ea7ff1a34f7c14899fdfa288da5a507b1263e702901ad",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/中文/高速接口布局指南.pdf",
+    "title": "高速接口布局指南",
+    "source": "https://www.ti.com.cn/cn/lit/an/zhca059j/zhca059j.pdf",
+    "note": "完整中文应用报告。第05、08章读参考平面和连接器，进入DDR章节后复查换层回流。",
+    "kind": "完整应用报告",
+    "sha256": "da18c0e4235e213582a7b1ebba155c53c108a6b474bb09a94f8a202b5b719779",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/中文/RK3566硬件设计指南（中文V1.1）.pdf",
+    "title": "RK3566硬件设计指南",
+    "source": "https://dl.xkwy2018.com/downloads/RK3568/RK356X/Hardware/Rockchip_RK3566_Hardware_Design_Guide_V1.1_CN.pdf",
+    "note": "第09–10章",
+    "kind": "瑞芯微原厂中文完整设计指南",
+    "sha256": "71a38aeb0056bac442d39b73676c307110f45becfa2ae59b7370ccaae9ebddcb",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/06-高速PCB设计书籍/中文/RK3588硬件设计指南（中文V1.0）.pdf",
+    "title": "RK3588硬件设计指南",
+    "source": "https://dl.xkwy2018.com/downloads/RK3588/01_Official%20Release/01_Common%20Document/RK3588%20Hardware%20Design%20Guide-V1.0.pdf",
+    "note": "第11章",
+    "kind": "瑞芯微原厂中文完整设计指南",
+    "sha256": "dffc1ce6e6cba5f063384727cad79c66b3228800057f7f1789484051dde5cc17",
+    "folder": "06-高速PCB设计书籍"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/瑞芯微原厂模板与评估板/RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229核心板设计重点说明.doc",
+    "title": "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229核心板设计重点说明",
+    "source": "https://dl.xkwy2018.com/downloads/RK3588/01_Official%20Release/02_DDR%20Template/01_H1R6_V10_20211229/RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229%e6%a0%b8%e5%bf%83%e6%9d%bf%e8%ae%be%e8%ae%a1%e9%87%8d%e7%82%b9%e8%af%b4%e6%98%8e.doc",
+    "note": "主线：RK3566与RK3588参考设计",
+    "kind": "工程原件或资料快照",
+    "sha256": "2e7a5684a90ec79845879b7167562f0fe20aea8f0b684495f6428c5bfbcadff5",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/瑞芯微原厂模板与评估板/RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229阻抗叠层.xls",
+    "title": "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229阻抗叠层",
+    "source": "https://dl.xkwy2018.com/downloads/RK3588/01_Official%20Release/02_DDR%20Template/01_H1R6_V10_20211229/RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229%e9%98%bb%e6%8a%97%e5%8f%a0%e5%b1%82.xls",
+    "note": "主线：RK3566与RK3588参考设计",
+    "kind": "工程原件或资料快照",
+    "sha256": "8f80a3ce734efb5398cd481d289a7a5b5b8be625aff608511c6bbc9cdf7d125c",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/瑞芯微原厂模板与评估板/RK3588 DDR Template List.xlsx",
+    "title": "RK3588 DDR Template List",
+    "source": "https://dl.xkwy2018.com/downloads/RK3588/01_Official%20Release/02_DDR%20Template/RK3588%20DDR%20Template%20List.xlsx",
+    "note": "主线：RK3566与RK3588参考设计",
+    "kind": "工程原件或资料快照",
+    "sha256": "015a8bca6e8900b0a31964ce629928871da8ff4b32c9a18805a52ac1849296bb",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/瑞芯微原厂模板与评估板/Rockchip_RK3566_EVB2_User_Guide_V1.1_CN.pdf",
+    "title": "Rockchip_RK3566_EVB2_User_Guide_V1.1_CN",
+    "source": "https://dl.xkwy2018.com/downloads/RK3568/RK356X/Hardware/Rockchip_RK3566_EVB2_User_Guide_V1.1_CN.pdf",
+    "note": "主线：RK3566与RK3588参考设计；PDF共39页",
+    "kind": "完整PDF",
+    "sha256": "91f4d13cfec68a3ac49ff37c75242d3730a8e399ef5dba376d20dad3cd2ea607",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/瑞芯微原厂模板与评估板/RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229.DSN",
+    "title": "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229",
+    "source": "https://dl.xkwy2018.com/downloads/RK3588/01_Official%20Release/02_DDR%20Template/01_H1R6_V10_20211229/RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229.DSN",
+    "note": "主线：RK3566与RK3588参考设计",
+    "kind": "工程原件或资料快照",
+    "sha256": "80bca5f3b7c342cbbc1fc63e3d2264e9af04c76005f09807b7663ddc05108af6",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/瑞芯微原厂模板与评估板/RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229.pcb",
+    "title": "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229",
+    "source": "https://dl.xkwy2018.com/downloads/RK3588/01_Official%20Release/02_DDR%20Template/01_H1R6_V10_20211229/RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229.pcb",
+    "note": "主线：RK3566与RK3588参考设计",
+    "kind": "工程原件或资料快照",
+    "sha256": "aba681156d74f4099f47b2ac7221975e04f51ac78cdb49de4ea27ede4b706a31",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/瑞芯微原厂模板与评估板/Rockchip_RK3588_EVB_User_Guide_V1.0_CN.pdf",
+    "title": "Rockchip_RK3588_EVB_User_Guide_V1.0_CN",
+    "source": "https://dl.xkwy2018.com/downloads/RK3588/01_Official%20Release/01_Common%20Document/Rockchip_RK3588_EVB_User_Guide_V1.0_CN.pdf",
+    "note": "主线：RK3566与RK3588参考设计；PDF共44页",
+    "kind": "完整PDF",
+    "sha256": "1c83541448543ad0228af75c94c1832c0ed14fa207bbe5e5dd0ded6fa16c53a7",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/瑞芯微原厂模板与评估板/RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229.brd",
+    "title": "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229",
+    "source": "https://dl.xkwy2018.com/downloads/RK3588/01_Official%20Release/02_DDR%20Template/01_H1R6_V10_20211229/RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R6_V10_20211229.brd",
+    "note": "主线：RK3566与RK3588参考设计",
+    "kind": "工程原件或资料快照",
+    "sha256": "b13f299de8cf5cd6b39fba9837d52a335500c076867bd25d5fff4e49b08c87e2",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf",
+    "title": "Rockchip_RV1103_Datasheet_V1.5-20251212",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/main/Docs/datasheets/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共26页",
+    "kind": "完整PDF",
+    "sha256": "f8b04ac4d1f8eae552244835c81dd43c7a1e1ea8804be6bb697a23be02bab223",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico.pdf",
+    "title": "Luckfox-Pico",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/main/Hardware/Schematic/Luckfox-Pico.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共4页",
+    "kind": "完整PDF",
+    "sha256": "f38b3a6ec13bc8fc6793494bde3e8cc3004e004802ce7500fbf36aed79f6a254",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-Plus.pdf",
+    "title": "Luckfox-Pico-Plus",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/main/Hardware/Schematic/Luckfox-Pico-Plus.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共4页",
+    "kind": "完整PDF",
+    "sha256": "d8ba5f69360d764fbcc8a6c7d8005ccba2c72ef406ea4ee70683ac728ec573a6",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-Mini.pdf",
+    "title": "Luckfox-Pico-Mini",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/main/Hardware/Schematic/Luckfox-Pico-Mini.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共1页",
+    "kind": "完整PDF",
+    "sha256": "1568b63fed745d8862a664c5f17ef00050481985488f6e1451845af0147f6c45",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-Pro-Max.pdf",
+    "title": "Luckfox-Pico-Pro-Max",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/main/Hardware/Schematic/Luckfox-Pico-Pro-Max.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共1页",
+    "kind": "完整PDF",
+    "sha256": "104607be125d631d426405552a9ed110c10501db6cc997951f0bb4fb151a5717",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-86-Panel.pdf",
+    "title": "Luckfox-Pico-86-Panel",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/main/Hardware/Schematic/Luckfox-Pico-86-Panel.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共1页",
+    "kind": "完整PDF",
+    "sha256": "a002cb2fdb8736567be1ef54bcc5d8355766a578bb08ed748c4d6500bf597cd5",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/86-Panel-Bottom-Board.pdf",
+    "title": "86-Panel-Bottom-Board",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/main/Hardware/Schematic/86-Panel-Bottom-Board.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共1页",
+    "kind": "完整PDF",
+    "sha256": "0914c9bf46a4719a21fee4b3fb90fe3b138bac7a3a8dfbce612c5e5a8d979be8",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Core1106D.pdf",
+    "title": "Core1106D",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/main/Hardware/Schematic/Core1106D.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共1页",
+    "kind": "完整PDF",
+    "sha256": "47e5b95dadb01fd80189971bf9c9acc4686c1f6a87af4cea1e460ba49d38b4e7",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/README.md",
+    "title": "README",
+    "source": "https://raw.githubusercontent.com/OpenIPC/linux/openipc/README.md",
+    "note": "选学支线：RV摄像机与OpenIPC",
+    "kind": "工程原件或资料快照",
+    "sha256": "05e5d27a8b843f9e74fbd265cf887471ae726a26c575dafd441b7bba21656bd3",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/guide-supported-sensors.md",
+    "title": "guide-supported-sensors",
+    "source": "https://raw.githubusercontent.com/OpenIPC/wiki/master/en/guide-supported-sensors.md",
+    "note": "选学支线：RV摄像机与OpenIPC",
+    "kind": "工程原件或资料快照",
+    "sha256": "a686f0b3d6926001530355caac33404b19de12537e8611d8d9f839f19056a009",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_Linux_RKIPC_CN.pdf",
+    "title": "Rockchip_Developer_Guide_Linux_RKIPC_CN",
+    "source": "https://cdn.static.spotpear.cn/uploads/picture/learn/risc-v/luck-fox-pico/Document/Rockchip_Developer_Guide_Linux_RKIPC_CN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共42页",
+    "kind": "完整PDF",
+    "sha256": "af61d0799bdb769986fd876701546bb94a945d6e0c10e8ad2155c7f6d4f533b8",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Quick_Start_Linux_IPC_SDK_EN.pdf",
+    "title": "Rockchip_Quick_Start_Linux_IPC_SDK_EN",
+    "source": "https://github.com/LuckfoxTECH/Luckfox-Pico-docs/blob/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/en/Rockchip_Quick_Start_Linux_IPC_SDK_EN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共85页",
+    "kind": "完整PDF",
+    "sha256": "b91959674866064fcc760ff5bdb28d06f995d638e487b2357342c9d5cb53971a",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_Linux_RV1106_ACodec_EN.pdf",
+    "title": "Rockchip_Developer_Guide_Linux_RV1106_ACodec_EN",
+    "source": "https://github.com/LuckfoxTECH/Luckfox-Pico-docs/blob/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/en/audio/Rockchip_Developer_Guide_Linux_RV1106_ACodec_EN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共10页",
+    "kind": "完整PDF",
+    "sha256": "194da47cf995f560e60c95ffedcc01ef9bc9719ba51e72aed4394770cf1ba999",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Trouble_Shooting_Linux_Audio_EN.pdf",
+    "title": "Rockchip_Trouble_Shooting_Linux_Audio_EN",
+    "source": "https://github.com/LuckfoxTECH/Luckfox-Pico-docs/blob/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/en/audio/Rockchip_Trouble_Shooting_Linux_Audio_EN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共9页",
+    "kind": "完整PDF",
+    "sha256": "8ff3b2119a0b2a3c71541a27bc1fb1d7c73a00d6b91e6d4f9cf1a782ae8dbc91",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_CPUFreq_EN.pdf",
+    "title": "Rockchip_Developer_Guide_CPUFreq_EN",
+    "source": "https://github.com/LuckfoxTECH/Luckfox-Pico-docs/blob/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/en/bsp/Rockchip_Developer_Guide_CPUFreq_EN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共21页",
+    "kind": "完整PDF",
+    "sha256": "905ce68201de0b07fa6d7cec5453c76cd0d4a6e5698b031325bbb66efc5857f1",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_I2C_EN.pdf",
+    "title": "Rockchip_Developer_Guide_I2C_EN",
+    "source": "https://github.com/LuckfoxTECH/Luckfox-Pico-docs/blob/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/en/bsp/Rockchip_Developer_Guide_I2C_EN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共14页",
+    "kind": "完整PDF",
+    "sha256": "a424880fad8b59adbe390a9aec8f266fe3292330c5e4b1b0812a50ded25e0c3f",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_Linux_Flash_Open_Source_Solution_EN.pdf",
+    "title": "Rockchip_Developer_Guide_Linux_Flash_Open_Source_Solution_EN",
+    "source": "https://github.com/LuckfoxTECH/Luckfox-Pico-docs/blob/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/en/bsp/Rockchip_Developer_Guide_Linux_Flash_Open_Source_Solution_EN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共48页",
+    "kind": "完整PDF",
+    "sha256": "4eaadeac72b3b82a6d711af0504911ac59d80b85935a9157efd9767652574b4d",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_Linux_GMAC_RGMII_Delayline_EN.pdf",
+    "title": "Rockchip_Developer_Guide_Linux_GMAC_RGMII_Delayline_EN",
+    "source": "https://github.com/LuckfoxTECH/Luckfox-Pico-docs/blob/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/en/bsp/Rockchip_Developer_Guide_Linux_GMAC_RGMII_Delayline_EN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共11页",
+    "kind": "完整PDF",
+    "sha256": "abcea0bb84f2c44ae848dc2fbd8d1cc4d001040655927f11331fd1cd3c85c0c3",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_Linux_PWM_EN.pdf",
+    "title": "Rockchip_Developer_Guide_Linux_PWM_EN",
+    "source": "https://github.com/LuckfoxTECH/Luckfox-Pico-docs/blob/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/en/bsp/Rockchip_Developer_Guide_Linux_PWM_EN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共13页",
+    "kind": "完整PDF",
+    "sha256": "c6d1ece030494fe7d5c089cb9c23381253a34fba27bf6eb1c362c7ec4d4241f0",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_Linux_Pinctrl_EN.pdf",
+    "title": "Rockchip_Developer_Guide_Linux_Pinctrl_EN",
+    "source": "https://github.com/LuckfoxTECH/Luckfox-Pico-docs/blob/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/en/bsp/Rockchip_Developer_Guide_Linux_Pinctrl_EN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共10页",
+    "kind": "完整PDF",
+    "sha256": "9cd6b86234ba47ccb653e9104d4881038019127a5cfa80b958c1fe227ed5efd4",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_Linux_SARADC_EN.pdf",
+    "title": "Rockchip_Developer_Guide_Linux_SARADC_EN",
+    "source": "https://github.com/LuckfoxTECH/Luckfox-Pico-docs/blob/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/en/bsp/Rockchip_Developer_Guide_Linux_SARADC_EN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共8页",
+    "kind": "完整PDF",
+    "sha256": "7bd3e915b58205a005e5ff6770fcdc3ce9d5445739535d71d0ffb7e62d463293",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_Linux_Sysutil_EN.pdf",
+    "title": "Rockchip_Developer_Guide_Linux_Sysutil_EN",
+    "source": "https://github.com/LuckfoxTECH/Luckfox-Pico-docs/blob/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/en/bsp/Rockchip_Developer_Guide_Linux_Sysutil_EN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共47页",
+    "kind": "完整PDF",
+    "sha256": "4673efe6fbedde20f75672c5b12a1f2571f6d04bbbcbe78f99a56886c7abe5b0",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_Linux_WDT_EN.pdf",
+    "title": "Rockchip_Developer_Guide_Linux_WDT_EN",
+    "source": "https://github.com/LuckfoxTECH/Luckfox-Pico-docs/blob/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/en/bsp/Rockchip_Developer_Guide_Linux_WDT_EN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共8页",
+    "kind": "完整PDF",
+    "sha256": "82f1301c31f21aa064011a3f2cf62b7739ee9b113cd65248bc3402cf531437a3",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_UART_EN.pdf",
+    "title": "Rockchip_Developer_Guide_UART_EN",
+    "source": "https://github.com/LuckfoxTECH/Luckfox-Pico-docs/blob/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/en/bsp/Rockchip_Developer_Guide_UART_EN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共9页",
+    "kind": "完整PDF",
+    "sha256": "70cedaa9326a5ba770156dd0474be0756eef92d75b284ef34fe8ccee82e38da1",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_SDMMC_SDIO_eMMC_CN.pdf",
+    "title": "Rockchip_Developer_Guide_SDMMC_SDIO_eMMC_CN",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/zh/bsp/Rockchip_Developer_Guide_SDMMC_SDIO_eMMC_CN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共13页",
+    "kind": "完整PDF",
+    "sha256": "8b3f69ee1c55502cd015c886d1ea89a425d7813c2e2ca4d40d8ef7fed518d384",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Developer_Guide_UART_CN.pdf",
+    "title": "Rockchip_Developer_Guide_UART_CN",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/zh/bsp/Rockchip_Developer_Guide_UART_CN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共8页",
+    "kind": "完整PDF",
+    "sha256": "8ad737616c67407262c710cc12424f7dd794e6be1c52b6c48a7145bed0d34193",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Driver_Guide_VI_CN_v1.1.5.pdf",
+    "title": "Rockchip_Driver_Guide_VI_CN_v1.1.5",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/zh/isp/Rockchip_Driver_Guide_VI_CN_v1.1.5.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共173页",
+    "kind": "完整PDF",
+    "sha256": "6863669a829abf5630adb3ff59fb0fd8621d37c5365a1f533d02a3b854b5a26c",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_RV1106_RV1103_Developer_Guide_Linux_IPC_Sample_CN.pdf",
+    "title": "Rockchip_RV1106_RV1103_Developer_Guide_Linux_IPC_Sample_CN",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/zh/media/Rockchip_RV1106_RV1103_Developer_Guide_Linux_IPC_Sample_CN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共22页",
+    "kind": "完整PDF",
+    "sha256": "9f235e468645f705389f3518054075794a60bf3391622ff983f9ce2b18203f77",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_Trouble_Shooting_Linux5.10_Camera_CN.pdf",
+    "title": "Rockchip_Trouble_Shooting_Linux5.10_Camera_CN",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Docs/zh/media/Rockchip_Trouble_Shooting_Linux5.10_Camera_CN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共37页",
+    "kind": "完整PDF",
+    "sha256": "3e2f633563987396d9f1132a609103bc2f6e69630d65a50633c8ba02174c56a7",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Core1106-Footprint.zip",
+    "title": "Core1106-Footprint",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Core1106-Footprint.zip",
+    "note": "选学支线：RV摄像机与OpenIPC",
+    "kind": "工程原件或资料快照",
+    "sha256": "eb4bc7a04835e4335b961c1c5b6f8b063861d35bce0b82737ae40a0f379c63ac",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Core1106-PinOut.xls",
+    "title": "Core1106-PinOut",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Core1106-PinOut.xls",
+    "note": "选学支线：RV摄像机与OpenIPC",
+    "kind": "工程原件或资料快照",
+    "sha256": "f294ac14f3c5b19f06dc919a719a4d9a9bf18ec0ac267dd0251221575a708211",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Core1106.pdf",
+    "title": "Core1106",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Core1106.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共3页",
+    "kind": "完整PDF",
+    "sha256": "96c7d4fabfbe92368cfa47adff624070d3965546be90905e5ada968e941fb892",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Core1106D-PinOut.xls",
+    "title": "Core1106D-PinOut",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Core1106D-PinOut.xls",
+    "note": "选学支线：RV摄像机与OpenIPC",
+    "kind": "工程原件或资料快照",
+    "sha256": "61f927fc2468ad990fbee40278303cd53525fa1daf2983e0be948dc8d0d2ca98",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Core1106_Power_Consumption_Reference_V1.0.xlsx",
+    "title": "Core1106_Power_Consumption_Reference_V1.0",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Core1106_Power_Consumption_Reference_V1.0.xlsx",
+    "note": "选学支线：RV摄像机与OpenIPC",
+    "kind": "工程原件或资料快照",
+    "sha256": "d31a8326c360ffc882fe7b81363fcf2f2a15be7175223a802bd4a2c155b5547a",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-Bitmap.rar",
+    "title": "Luckfox-Pico-Bitmap",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Luckfox-Pico-Bitmap.rar",
+    "note": "选学支线：RV摄像机与OpenIPC",
+    "kind": "工程原件或资料快照",
+    "sha256": "00c4b8e17a6d384463dcc078b9dc0d6e62400a27426ce196f4c3ff59ddf65a5e",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-Bitmap.zip",
+    "title": "Luckfox-Pico-Bitmap",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Luckfox-Pico-Bitmap.zip",
+    "note": "选学支线：RV摄像机与OpenIPC",
+    "kind": "工程原件或资料快照",
+    "sha256": "b62522c21ce76003f280c50673d36ab97a954bee79854e23fc3e7c58b6047ac3",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-Ultra-W.pdf",
+    "title": "Luckfox-Pico-Ultra-W",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Luckfox-Pico-Ultra-W.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共1页",
+    "kind": "完整PDF",
+    "sha256": "09f99cec95946c6cccc4397df5f6222b3bf68660016107e9858f8c13e89eff8c",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-Zero.pdf",
+    "title": "Luckfox-Pico-Zero",
+    "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Luckfox-Pico-Zero.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共1页",
+    "kind": "完整PDF",
+    "sha256": "faa5576083a301e233d083c11e47f2946c76b7fe102f9e3b6f07d2e6d2d1926b",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox Core1106D版型介绍.html",
+    "title": "Luckfox Core1106D版型介绍",
+    "source": "https://wiki.luckfox.com/zh/Core1106D/Introduction/",
+    "note": "选学支线：RV摄像机与OpenIPC",
+    "kind": "工程原件或资料快照",
+    "sha256": "71a5dcf2140a0d7ce75c8cf902bfa82a0ce1b94598bf82ccc0c7979c231c2d05",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox Core1106D硬件设计参考.html",
+    "title": "Luckfox Core1106D硬件设计参考",
+    "source": "https://wiki.luckfox.com/zh/Core1106D/Pinout/",
+    "note": "选学支线：RV摄像机与OpenIPC",
+    "kind": "工程原件或资料快照",
+    "sha256": "9e9c11bd1ff6e289818f78b7ff21249b984994d6422e16c14ffcf23cafbe1e11",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_RV1103G_RV1106G_硬件设计指南_V11_20220622.pdf",
+    "title": "Rockchip_RV1103G_RV1106G_硬件设计指南_V11_20220622",
+    "source": "https://raw.githubusercontent.com/DeciHD/rockchip_docs/3d9b6d9cf63c91fa0319f2593dcb11d6928d7d82/rv1103_rv1106/Rockchip_RV1103G_RV1106G_%E7%A1%AC%E4%BB%B6%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97_V11_20220622.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共56页",
+    "kind": "完整PDF",
+    "sha256": "09b8224a0ae877eaa37fbda23c75628931304875ebe0c6407af6dc588734f571",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/RV1126B_Hardware_Design_Guide_V1.0_20250828_CN.pdf",
+    "title": "RV1126B_Hardware_Design_Guide_V1.0_20250828_CN",
+    "source": "https://raw.githubusercontent.com/DeciHD/rockchip_docs/3d9b6d9cf63c91fa0319f2593dcb11d6928d7d82/rv1126b/RV1126B_Hardware_Design_Guide_V1.0_20250828_CN.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共171页",
+    "kind": "完整PDF",
+    "sha256": "e7e389323ddfeaf17ccf1b46f56033707484c277382d1faf614e64c9c1abc99d",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/01-嘉立创制造/嘉立创阻抗控制叠层公开表.html",
+    "title": "嘉立创阻抗控制叠层公开表",
+    "source": "https://jlcpcb.com/impedance",
+    "note": "主线：RK3566与RK3588参考设计",
+    "kind": "工程原件或资料快照",
+    "sha256": "2c427b0181af9a2cfb024e40db699e3e49cc214eb771bc993ebab16f8d8774f7",
+    "folder": "01-嘉立创制造"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip RV1106 Datasheet V1.7-20231218.pdf",
+    "title": "Rockchip RV1106 Datasheet V1.7-20231218",
+    "source": "https://files.luckfox.com/wiki/Luckfox-Pico/PDF/Rockchip%20RV1106%20Datasheet%20V1.7-20231218.pdf",
+    "note": "选学支线：RV摄像机与OpenIPC；PDF共25页",
+    "kind": "完整PDF",
+    "sha256": "d913efa3600ac538571cbf2d2712a6a0328ab65d69d8bd3a3c339a11fb6ab7ce",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/RK3588 Hardware Design Guide-CN-V1.3-20230213.pdf",
+    "title": "RK3588硬件设计指南（中文V1.3）",
+    "source": "https://raw.githubusercontent.com/mfkiwl/RK3588-custom/de3e12d9eb5e38df352f11280c6d92ed4c2ffd0c/RK3588%E7%A1%AC%E4%BB%B6%E8%AE%BE%E8%AE%A1%E8%B5%84%E6%96%99/RK3588%20%26%20RK3588S/RK3588/01_Official%20Release/01_Common%20Document/RK3588%20Hardware%20Design%20Guide-CN-V1.3-20230213.pdf",
+    "note": "八层通孔LPDDR4X与负载侧电源阻抗，276页",
+    "kind": "完整原厂PDF",
+    "sha256": "50c31121c0b08a032dddbea4eed60e24bdc0d3cebc6297ff54646dcb13acc5c0",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/04-瑞芯微与内存/Rockchip_RK3568_High_Speed_PCB_Design_Guide_V10_EN_2021-4-12.pdf",
+    "title": "RK3568高速PCB设计指南（英文V1.0）",
+    "source": "https://raw.githubusercontent.com/hqnicolas/RK3568-hardware-design/ec1832d44c2f4f523ab3135ed0e49ceff333dc6a/01_Common%20Document/Rockchip_RK3568_High_Speed_PCB_Design_Guide_V10_EN_2021-4-12.pdf",
+    "note": "同系列比较，回流与偏斜定义，45页",
+    "kind": "完整原厂PDF",
+    "sha256": "ba3b7aa055b641f59688f2fd0133094b71f06bc928786d4e1444c3c63b5ff513",
+    "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_RV1126_RV1109_EVB_User_Guide_V1.0_CN.pdf",
+    "title": "RV1126/RV1109评估板用户指南（中文V1.0）",
+    "source": "https://raw.githubusercontent.com/airobotnews/rockchip_rv1126_rv1109_docs/60d8dcecaefce536f0080fe86087c7950ee10b4a/RV1126_RV1109/Rockchip_RV1126_RV1109_EVB_User_Guide_V1.0_CN.pdf",
+    "note": "摄像头连接器与供电网络，43页",
+    "kind": "完整原厂PDF",
+    "sha256": "a70940c2368825fafe2fc939b917937e172fb2591382db7188c3edc79c291d5f",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/07-Rockchip RV与OpenIPC/Rockchip_RV1126_RV1109_Hardware_Design_Guide_V11_20200624_CN.pdf",
+    "title": "RV1126/RV1109硬件设计指南（中文V1.1）",
+    "source": "https://gitcode.com/Open-source-documentation-tutorial/4495d/blob/6020dd13c7d96f05e499473674ae755d63d26ec1/Rockchip_RV1126_RV1109_Hardware_Design_Guide_V11_20200624_CN.pdf",
+    "note": "摄像头输入和PCB布线，70页",
+    "kind": "完整原厂PDF",
+    "sha256": "d934bb858d87f9426e2fb5faf106368108c12c33895c4f53c0c216ae33012181",
+    "folder": "07-Rockchip RV与OpenIPC"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/ST AN5419 硬件设计应用笔记.pdf",
+    "title": "STM32H723/733、STM32H725/735与STM32H730硬件开发指南",
+    "source": "https://raw.githubusercontent.com/Anastien/AWG101/main/02_DOCS/an5419-getting-started-with-stm32h723733-stm32h725735-and-stm32h730-value-line-hardware-development-stmicroelectronics.pdf",
+    "note": "H735供电与内置SMPS，50页",
+    "kind": "完整原厂PDF",
+    "sha256": "d0a4c5e1c166089a78c123fc2fee6d682f34734be125278a0aad423b7c26f903",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/AN4879_Rev12.pdf",
+    "title": "STM32微控制器USB硬件与PCB设计指南",
+    "source": "https://www.stmcu.jp/wp/wp-content/uploads/2018/10/AN4879_Rev12.pdf",
+    "note": "USB供电方式、上行端口和差分对，29页",
+    "kind": "完整原厂PDF",
+    "sha256": "7a2e4fae3f1bb6605b1f493b68153a22acb8c8f57b273ea90ee1800a8c052d2c",
+    "folder": "03-STM32H7主控板"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/AN4938_Rev6.pdf",
+    "title": "STM32H74xI/G与STM32H75xI/G硬件开发指南",
+    "source": "https://www.stmcu.jp/wp/wp-content/uploads/2017/08/AN4938_Rev6.pdf",
+    "note": "H743供电、复位与调试，47页",
+    "kind": "完整原厂PDF",
+    "sha256": "28751d3d6c9f49e4b416d06737d7753f1a4f1820d7fd720753397356268100ed",
+    "folder": "03-STM32H7主控板"
+  }
+]
