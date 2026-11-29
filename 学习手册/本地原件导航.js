@@ -1,5 +1,6 @@
 // 本地完整资料库使用随工程归档的文件，公开副本使用页面中的发布方链接。
 (() => {
+  if (location.protocol !== "file:") return;
   const script = document.currentScript;
   const probe = new Image();
   probe.onload = () => {
