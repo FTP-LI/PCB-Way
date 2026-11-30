@@ -3013,5 +3013,23 @@
     "kind": "官方下载入口",
     "sha256": "aa8fd840ee15a1bfa4ff8258d8dd319686ed11aec8ce013635a1e4d05f8c25e7",
     "folder": "04-瑞芯微与内存"
+  },
+  {
+    "path": "资料归档/03-STM32H7主控板/SkyPilot/ProPrj_SkyPilot_.epro2",
+    "title": "SkyPilot STM32H743飞控原生工程",
+    "source": "https://raw.githubusercontent.com/19379353560/skypilot/70e4ff36885da60726ffcb331a8dd7c3c00d86cd/ProPrj_SkyPilot_.epro2",
+    "note": "原生工程及配套教程见资料库的立创EDA参考工程栏目",
+    "kind": "立创EDA工程",
+    "sha256": "d0ac4be2ce014717f4f5eab9bacf222682f2d4d444681bf23e59ee307d285621",
+    "folder": "SkyPilot"
+  },
+  {
+    "path": "资料归档/立创EDA工程与官方教程索引.md",
+    "title": "立创EDA工程与官方教程索引",
+    "source": "https://prodocs.lceda.cn/cn/faq/video-tutorial/",
+    "note": "原生工程及配套教程见资料库的立创EDA参考工程栏目",
+    "kind": "来源索引",
+    "sha256": "17accc3033d29e05de390a52735b2bf57ac2e1d9bf4bb2c19512d00d29ca543b",
+    "folder": "资料归档"
   }
 ]
