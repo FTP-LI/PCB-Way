@@ -60,3 +60,9 @@ html[data-theme] .trace-reading h2{margin:.2em 0;font-size:1.3rem}.trace-reading
 .sp-pcb svg{display:block;width:100%;height:auto;margin:.5rem 0}
 .sp-pcb button{font:inherit;cursor:pointer}.sp-pcb button[aria-pressed=true]{background:var(--link);color:var(--page)}
 @media(max-width:740px){.sp-trace-pair{grid-template-columns:minmax(0,1fr);gap:0}}
+.stage-table{max-width:100%;overflow-x:auto;margin:.8rem 0 1.4rem}
+.stage-table table{border-collapse:collapse;width:100%;font-size:.95em}
+.stage-table th,.stage-table td{border:1px solid var(--line);padding:.5rem .65rem;text-align:left;vertical-align:top}
+.stage-table thead{background:var(--raised)}.stage-table tbody th{font-weight:600}
+#why01 .schematic-detail img{max-height:32rem;object-fit:contain;background:#fff}
+@media(max-width:600px){.stage-table table{min-width:34rem}}
