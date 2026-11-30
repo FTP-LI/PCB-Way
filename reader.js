@@ -26,7 +26,13 @@
       try { localStorage.setItem(key, choice.value); } catch {}
     });
     label.append(choice);
-    bar.append(route, label);
+    const navigation = document.createElement('nav');
+    navigation.setAttribute('aria-label', '站点导航');
+    const library = document.createElement('a');
+    library.href = new URL('工程与资料库.html', route.href).href;
+    library.textContent = '工程与资料库';
+    navigation.append(route, library);
+    bar.append(navigation, label);
     host.prepend(bar);
   });
 })();

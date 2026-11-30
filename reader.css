@@ -26,3 +26,17 @@ html[data-theme] body[data-route] header nav{gap:.45em}html[data-theme] body[dat
 html[data-theme] body[data-route] header nav a:hover{background:var(--raised)}
 @media(max-width:600px){html[data-theme] main{padding-left:14px;padding-right:14px}.reader-bar{margin-bottom:.7rem}.net-length{font-size:.86rem}}
 @media print{.reader-bar,.hw-controls{display:none!important}html[data-theme]{--page:white;--surface:white;--ink:#14251d;--raised:#edf2ef;--muted:#34463c;--link:#174934;--line:#b7c7be;--tint:#edf4ed;color-scheme:light}}
+/* Route overview and chapter navigation */
+.roadmap{box-sizing:border-box;max-width:70rem;margin:auto;padding:0 clamp(16px,4vw,48px) 3rem}
+.roadmap h1{font-size:clamp(2rem,5vw,3rem);margin:.55em 0 .2em}
+.roadmap header{padding-bottom:1.1rem;border-bottom:1px solid var(--line)}
+.roadmap header p,.phase p{color:var(--muted)}
+.phase-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.phase{padding:1rem 1.25rem;border:1px solid var(--line);border-top:3px solid var(--link);border-radius:8px}
+.phase h3{margin:.12em 0;font-size:1.25rem}.phase p{margin:.4em 0}.phase ol{list-style:none;padding:0;margin:.8rem 0 0}
+.phase li{padding:.3em 0;border-top:1px solid var(--line)}.phase a{text-decoration:none}.phase a:hover{text-decoration:underline}
+.outline,.reader-bar nav{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1rem}
+.outline{margin:1rem 0}.chapter-part{margin:2rem 0;padding-top:.4rem;border-top:1px solid var(--line)}
+.chapter-part>h2:first-child{margin:.6em 0}.ref-fold{margin:1.1rem 0}
+html{scroll-padding-top:.7rem}
+@media(max-width:720px){.phase-grid{grid-template-columns:1fr}.reader-bar nav{gap:.25rem .8rem}.outline{gap:.4rem .8rem}}
