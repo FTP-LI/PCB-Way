@@ -55,3 +55,8 @@ html[data-theme] .trace-reading h2{margin:.2em 0;font-size:1.3rem}.trace-reading
 .schematic-detail img{display:block;width:100%;max-width:100%;height:auto;max-height:none;border-radius:.25rem}
 .schematic-detail figcaption{font-weight:650;margin-bottom:.45rem}
 .schematic-tools{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin-top:.45rem;font-size:.9rem}
+.sp-trace-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:1rem}
+.sp-trace-pair figure{margin:1rem 0;min-width:0}.sp-pcb figcaption{font-weight:650}
+.sp-pcb svg{display:block;width:100%;height:auto;margin:.5rem 0}
+.sp-pcb button{font:inherit;cursor:pointer}.sp-pcb button[aria-pressed=true]{background:var(--link);color:var(--page)}
+@media(max-width:740px){.sp-trace-pair{grid-template-columns:minmax(0,1fr);gap:0}}
