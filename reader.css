@@ -49,3 +49,9 @@ html[data-theme] .lesson-entry h2{margin:0 0 .45rem;font-size:1.1rem}
 html[data-theme] .trace-reading h2{margin:.2em 0;font-size:1.3rem}.trace-reading p{max-width:82ch}
 .lesson-fold>summary{font-weight:650;cursor:pointer}.lesson-entry a{overflow-wrap:anywhere}
 @media(max-width:540px){.lesson-entry{padding:.65rem .8rem}.lesson-entry dl>div{grid-template-columns:4.3em minmax(0,1fr);gap:.3rem}.trace-reading{padding:.7rem .9rem}}
+
+.schematic-detail{margin:1.25rem 0 2rem;max-width:54rem}
+.schematic-detail>a{display:block;cursor:zoom-in}
+.schematic-detail img{display:block;width:100%;max-width:100%;height:auto;max-height:none;border-radius:.25rem}
+.schematic-detail figcaption{font-weight:650;margin-bottom:.45rem}
+.schematic-tools{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin-top:.45rem;font-size:.9rem}
