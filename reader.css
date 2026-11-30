@@ -66,3 +66,7 @@ html[data-theme] .trace-reading h2{margin:.2em 0;font-size:1.3rem}.trace-reading
 .stage-table thead{background:var(--raised)}.stage-table tbody th{font-weight:600}
 #why01 .schematic-detail img{max-height:32rem;object-fit:contain;background:#fff}
 @media(max-width:600px){.stage-table table{min-width:34rem}}
+
+.manual-illustration img{max-height:34rem;object-fit:contain;background:#142530}
+.book-plates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));gap:1rem;align-items:start}
+.book-plates figure{min-width:0;margin:.65rem 0}.book-plates img{max-height:32rem;object-fit:contain;background:white}
