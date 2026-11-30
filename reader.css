@@ -40,3 +40,12 @@ html[data-theme] body[data-route] header nav a:hover{background:var(--raised)}
 .chapter-part>h2:first-child{margin:.6em 0}.ref-fold{margin:1.1rem 0}
 html{scroll-padding-top:.7rem}
 @media(max-width:720px){.phase-grid{grid-template-columns:1fr}.reader-bar nav{gap:.25rem .8rem}.outline{gap:.4rem .8rem}}
+
+.lesson-entry{margin:1rem 0;padding:.9rem 1.15rem;border:1px solid var(--line);border-left:4px solid var(--link);border-radius:.5rem;background:var(--surface)}
+html[data-theme] .lesson-entry h2{margin:0 0 .45rem;font-size:1.1rem}
+.lesson-entry dl,.lesson-entry dd{margin:0}.lesson-entry dl>div{display:grid;grid-template-columns:5em minmax(0,1fr);gap:.6rem;padding:.32rem 0}
+.lesson-entry dt{font-weight:650;color:var(--muted)}.lesson-entry dd span{color:var(--muted)}
+.trace-reading{padding:1rem 1.25rem;border:1px solid var(--line);border-radius:.5rem}
+html[data-theme] .trace-reading h2{margin:.2em 0;font-size:1.3rem}.trace-reading p{max-width:82ch}
+.lesson-fold>summary{font-weight:650;cursor:pointer}.lesson-entry a{overflow-wrap:anywhere}
+@media(max-width:540px){.lesson-entry{padding:.65rem .8rem}.lesson-entry dl>div{grid-template-columns:4.3em minmax(0,1fr);gap:.3rem}.trace-reading{padding:.7rem .9rem}}

@@ -36,3 +36,19 @@
     host.prepend(bar);
   });
 })();
+
+function revealReadingSection() {
+  let target;
+  try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch { return; }
+  if (!target) return;
+  let expanded = false;
+  for (let node = target; node; node = node.parentElement) {
+    if (node.matches('details:not([open])')) {
+      node.open = true;
+      expanded = true;
+    }
+  }
+  if (expanded) target.scrollIntoView();
+}
+window.addEventListener('hashchange', revealReadingSection);
+document.addEventListener('DOMContentLoaded', revealReadingSection);
