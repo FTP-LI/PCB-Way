@@ -3031,5 +3031,14 @@
     "kind": "来源索引",
     "sha256": "17accc3033d29e05de390a52735b2bf57ac2e1d9bf4bb2c19512d00d29ca543b",
     "folder": "资料归档"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/SHARK-Encoder/SharkEncoder.epro2",
+    "title": "江南大学SHARK-Encoder磁编码器立创EDA专业版原工程",
+    "source": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/a45971ac09a04bdaac824608d27f10921775624992668/SharkEncoder.epro2",
+    "note": "含Schematic1/P1、PCB、器件库和工程预览；作者附件MD5已核对。",
+    "kind": "可编辑工程",
+    "sha256": "b5f7d796e9fac035c22b02173b13574ce46aed62a7892b877ff5d56d123bc4e2",
+    "folder": "RoboMaster与测量工程"
   }
 ]
