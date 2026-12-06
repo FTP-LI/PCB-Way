@@ -3283,5 +3283,95 @@
     "kind": "源代码",
     "sha256": "5e9916be456831d6a881485961cdb5578bd9663acd090c6a02c8475bb72808dd",
     "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OmniCtrl2Pro/OmniCtrl-Pro-2-Manual-1_0.pdf",
+    "title": "OmniCtrl2Pro｜OmniCtrl-Pro-2-Manual-1_0.pdf",
+    "source": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6f69f0de61864d0e8c3cc84cb3342ac61782722376803/OmniCtrl-Pro-2-Manual-1_0.pdf",
+    "note": "板间接口与同步原件。",
+    "kind": "工程资料",
+    "sha256": "8222ef16fd246ddf063c52cba670074fb12248a4e360dd24751dd7fa31b63554",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OmniCtrl2Pro/SCH_OMX_OmniCtrl_Pro_2_2558.pdf",
+    "title": "OmniCtrl2Pro｜SCH_OMX_OmniCtrl_Pro_2_2558.pdf",
+    "source": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/25b53e855e4c445a865bc0ecb15fc1b41782722375960/SCH_OMX_OmniCtrl_Pro_2_2558.pdf",
+    "note": "板间接口与同步原件。",
+    "kind": "工程资料",
+    "sha256": "656dfc3b6a046c69e943f98bc4a15d848c881d6c598b88aeceab9e82bb1b4a9e",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OmniCtrl2Pro/ProPrj_OmniCtrl_2_Pro_2558.epro2",
+    "title": "OmniCtrl2Pro｜ProPrj_OmniCtrl_2_Pro_2558.epro2",
+    "source": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/0997ba1876c944099eee9dc7105089dc1782722374430/ProPrj_OmniCtrl_2_Pro_2558.epro2",
+    "note": "板间接口与同步原件。",
+    "kind": "工程资料",
+    "sha256": "68a44c25d8276e20a9b28dd2f147677dda615e3ed09b5bf8e1dc2d3b33942550",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OmniCtrl2Pro/Gerber_Generic_Ext.zip",
+    "title": "OmniCtrl2Pro｜Gerber_Generic_Ext.zip",
+    "source": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/0cba5527239049e7ae8888a9367110341782722743484/Gerber_Generic_Ext.zip",
+    "note": "板间接口与同步原件。",
+    "kind": "工程资料",
+    "sha256": "d69d3cf239d321749949c64c7b2283e460b5d3a2ef63f15187bdd2a9022be8c1",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OmniCtrl2Pro/Gerber_OmniCtrl_Pro_2_Main.zip",
+    "title": "OmniCtrl2Pro｜Gerber_OmniCtrl_Pro_2_Main.zip",
+    "source": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/44330a3555f34e148a926dd4390de0521782722742508/Gerber_OmniCtrl_Pro_2_Main.zip",
+    "note": "板间接口与同步原件。",
+    "kind": "工程资料",
+    "sha256": "8167d6f5918e48f4c23685eb9697162d2d17d37945092a01f0dccf607d22be80",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OmniCtrl2Pro/SCH_D_MAIN_2616_2026-11-19.pdf",
+    "title": "OmniCtrl2Pro｜SCH_D_MAIN_2616_2026-11-19.pdf",
+    "source": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/3236aad86e23446086ab68d447766cc01795061398076/SCH_D_MAIN_2616_2026-11-19.pdf",
+    "note": "板间接口与同步原件。",
+    "kind": "工程资料",
+    "sha256": "61bcb0c34c837ff9924a8b54f8bf512127b0b0c578d013a5ef70de454d7f10c3",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OmniCtrl2Pro/Gerber_D_2616_2026-11-19.zip",
+    "title": "OmniCtrl2Pro｜Gerber_D_2616_2026-11-19.zip",
+    "source": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/2a49ed9fe6de42a4ad2438e86a8816cb1795061397034/Gerber_D_2616_2026-11-19.zip",
+    "note": "板间接口与同步原件。",
+    "kind": "工程资料",
+    "sha256": "dfd99c0409f5d770b1cc2f4ad32c727a983e423830a268d28e2736da312bf98e",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OmniCtrl2Pro/ProDoc_D_MAIN_2.5e[OMX2616]_2026-11-19.epro2",
+    "title": "OmniCtrl2Pro｜ProDoc_D_MAIN_2.5e[OMX2616]_2026-11-19.epro2",
+    "source": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/6290aa42182c4ccb8b7217bf02a9704a1795061395202/ProDoc_D_MAIN_2.5e%5BOMX2616%5D_2026-11-19.epro2",
+    "note": "板间接口与同步原件。",
+    "kind": "工程资料",
+    "sha256": "566dd2c56416779dec17ffd30a77ce672d9f108f52cba75370fd76c2f3385e9b",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Luxonis-OAK-FFC/ffc.md",
+    "title": "Luxonis-OAK-FFC｜ffc.md",
+    "source": "https://docs.luxonis.com/hardware/platform/deploy/ffc.md",
+    "note": "板间接口与同步原件。",
+    "kind": "工程资料",
+    "sha256": "7f11f681da043c9d0af75b757540b011ccec677423775b50ac271b920506a745",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Luxonis-OAK-FFC/PSRBS.webp",
+    "title": "Luxonis-OAK-FFC｜PSRBS.webp",
+    "source": "https://docs.luxonis.com/static/images/hardware/deploy/PSRBS.webp",
+    "note": "板间接口与同步原件。",
+    "kind": "工程资料",
+    "sha256": "ac3938a4cc17da572cea11f56dec2dd83d6859b4bd180b33c19da90ea9c35251",
+    "folder": "RoboMaster与测量工程"
   }
 ]
