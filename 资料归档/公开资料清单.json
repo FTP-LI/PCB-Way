@@ -3148,5 +3148,50 @@
     "kind": "固件源文件",
     "sha256": "62d25e8aa018c1690a8cc28b3457778671c421d6b1a2f47a87e15025656b62e9",
     "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OpenMANIPULATOR-X/assembly.html",
+    "title": "ROBOTIS装配零件表",
+    "source": "https://emanual.robotis.com/docs/en/platform/openmanipulator_x/assembly/",
+    "note": "用于执行反馈与夹爪装配拆读。",
+    "kind": "网页快照",
+    "sha256": "e0ee4ea730e518ed261af55635ab81fae76f7ce2e39ab8d7ad21bb297f86897c",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OpenMANIPULATOR-X/specification.html",
+    "title": "ROBOTIS机械规格与坐标定义",
+    "source": "https://emanual.robotis.com/docs/en/platform/openmanipulator_x/specification/",
+    "note": "用于执行反馈与夹爪装配拆读。",
+    "kind": "网页快照",
+    "sha256": "ba0bb9ed3634be2a78e18d5951b18ce82429afa25e05a50904809d7077dfcbca",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OpenMANIPULATOR-X/OpenManipulator_Chain_OnShape.png",
+    "title": "OpenMANIPULATOR-X整机CAD视图",
+    "source": "https://emanual.robotis.com/assets/images/platform/openmanipulator_x/OpenManipulator_Chain_OnShape.png",
+    "note": "用于执行反馈与夹爪装配拆读。",
+    "kind": "作者原图",
+    "sha256": "d591e8eb65cf1e9d3bf3c35c8c13e0e922a7fc9500976908e898ae00214abf92",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OpenMANIPULATOR-X/OpenManipulator_Chain_spec_side.png",
+    "title": "OpenMANIPULATOR-X侧视尺寸图",
+    "source": "https://emanual.robotis.com/assets/images/platform/openmanipulator_x/OpenManipulator_Chain_spec_side.png",
+    "note": "用于执行反馈与夹爪装配拆读。",
+    "kind": "作者原图",
+    "sha256": "588eda679da4d0d29051a387e00124b1479ac75af4d36efdc06597185ef9ff50",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OpenMANIPULATOR-X/RM-X52-assembly.pdf",
+    "title": "ROBOTIS装配手册（Robot Advance镜像）",
+    "source": "https://www.robot-advance.com/pj-openmanipulator-x-robotis-rm-x52-tnm-guide-157.pdf",
+    "note": "用于执行反馈与夹爪装配拆读。",
+    "kind": "完整手册",
+    "sha256": "4c7cf52be243e35e53a07058e2870d8185d594416b7a57bc209dbd655a25ca35",
+    "folder": "RoboMaster与测量工程"
   }
 ]
