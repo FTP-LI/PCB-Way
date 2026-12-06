@@ -3229,5 +3229,59 @@
     "kind": "固件源文件",
     "sha256": "5d9fa881390cbc0c2f88599b83628fc5022bc0fbc5d35b12365f66f052f192c6",
     "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OpenLog_Artemis/Firmware/OpenLog_Artemis/OpenLog_Artemis.ino",
+    "title": "OpenLog Artemis｜OpenLog_Artemis.ino",
+    "source": "https://github.com/sparkfun/OpenLog_Artemis/blob/f9c8e66b7da6f27a4bf9be55016c5b9231b9fb22/Firmware/OpenLog_Artemis/OpenLog_Artemis.ino",
+    "note": "对应采样、记录与时间基准拆读。",
+    "kind": "源代码",
+    "sha256": "3ea5a5bc39652d9a77369f0b43d635800dc61f408e4609066522c28059c3d44d",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OpenLog_Artemis/Firmware/OpenLog_Artemis/Sensors.ino",
+    "title": "OpenLog Artemis｜Sensors.ino",
+    "source": "https://github.com/sparkfun/OpenLog_Artemis/blob/f9c8e66b7da6f27a4bf9be55016c5b9231b9fb22/Firmware/OpenLog_Artemis/Sensors.ino",
+    "note": "对应采样、记录与时间基准拆读。",
+    "kind": "源代码",
+    "sha256": "00be87e64e4c50b23c4671dc3b8352d03f5419b0c474fd27697fd058d351e422",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OpenLog_Artemis/Firmware/OpenLog_Artemis/timeStamp.ino",
+    "title": "OpenLog Artemis｜timeStamp.ino",
+    "source": "https://github.com/sparkfun/OpenLog_Artemis/blob/f9c8e66b7da6f27a4bf9be55016c5b9231b9fb22/Firmware/OpenLog_Artemis/timeStamp.ino",
+    "note": "对应采样、记录与时间基准拆读。",
+    "kind": "源代码",
+    "sha256": "52b2e671f9b8a7cb9be8a0b3b082fbe753b59ab33892927e6fb632366235a2b4",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/serial_plotter/serialEngine.js",
+    "title": "RoboWalker SerialPlotter｜serialEngine.js",
+    "source": "https://github.com/yssickjgd/serial_plotter/blob/48f88229cc11d08d2f9f1f96963dd9fc0a03bbe0/serialEngine.js",
+    "note": "对应采样、记录与时间基准拆读。",
+    "kind": "源代码",
+    "sha256": "e592c9ebfdb323bfbf375fc15dcd9bb75558295cf1394c80d856cfd713015e91",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/serial_plotter/sourceTimebase.js",
+    "title": "RoboWalker SerialPlotter｜sourceTimebase.js",
+    "source": "https://github.com/yssickjgd/serial_plotter/blob/48f88229cc11d08d2f9f1f96963dd9fc0a03bbe0/sourceTimebase.js",
+    "note": "对应采样、记录与时间基准拆读。",
+    "kind": "源代码",
+    "sha256": "b129ca7755d9b8b73987263d5b41f58f29ec0f90dc0efd6c7eaac546564c99eb",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/serial_plotter/plotter.js",
+    "title": "RoboWalker SerialPlotter｜plotter.js",
+    "source": "https://github.com/yssickjgd/serial_plotter/blob/48f88229cc11d08d2f9f1f96963dd9fc0a03bbe0/plotter.js",
+    "note": "对应采样、记录与时间基准拆读。",
+    "kind": "源代码",
+    "sha256": "5e9916be456831d6a881485961cdb5578bd9663acd090c6a02c8475bb72808dd",
+    "folder": "RoboMaster与测量工程"
   }
 ]
