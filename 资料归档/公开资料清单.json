@@ -3058,5 +3058,68 @@
     "kind": "固件源文件",
     "sha256": "f06f8599ddfe4291af39c0232b28efb0aa4353fe781e5ceb098f51afb70231b7",
     "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Multi_Function_Debugger/作者硬件说明.html",
+    "title": "Ze-Hou多功能调试器｜多功能调试器硬件与修订说明",
+    "source": "https://oshwhub.com/zh67888/duo-gong-neng-diao-shi-qi",
+    "note": "硬件发布页与固件提交b05728b对读。",
+    "kind": "网页快照",
+    "sha256": "1520f597abfeff0e86d02566e1abc0e556af1ac24b638f6b2a58ef6ba8813181",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Multi_Function_Debugger/PD.jpg",
+    "title": "Ze-Hou多功能调试器｜CH224K输入电路原图",
+    "source": "https://image.lceda.cn/oshwhub/pullImage/85f7e8664c454feeb24c46d90d2a85d4.jpg",
+    "note": "硬件发布页与固件提交b05728b对读。",
+    "kind": "作者图解",
+    "sha256": "bb6b1ca6ec4d414c597f3dfddf3fcda483690431d37322f39c8187e4b41b195e",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Multi_Function_Debugger/hardware.png",
+    "title": "Ze-Hou多功能调试器｜调试器硬件框图",
+    "source": "https://image.lceda.cn/oshwhub/pullImage/dbdad736c65f47e1a279f6857b66612d.png",
+    "note": "硬件发布页与固件提交b05728b对读。",
+    "kind": "作者图解",
+    "sha256": "715ee39f004a7c18fa1f3c73a1b445aa44a62e36d51a8514380fa2bdb8088e6e",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Multi_Function_Debugger/ch224k.h",
+    "title": "Ze-Hou多功能调试器｜电压档位引脚定义",
+    "source": "https://github.com/Ze-Hou/Multi_Function_Debugger/blob/b05728bfba83d3355cb43a0324b07717bc8b11e0/BSP/CH224K/ch224k.h",
+    "note": "硬件发布页与固件提交b05728b对读。",
+    "kind": "固件源文件",
+    "sha256": "38af8e6f6f3502c36a982288f7750040b7e1ea13cd88812c6bdabcdc411be630",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Multi_Function_Debugger/ch224k.c",
+    "title": "Ze-Hou多功能调试器｜CH224K档位设置",
+    "source": "https://github.com/Ze-Hou/Multi_Function_Debugger/blob/b05728bfba83d3355cb43a0324b07717bc8b11e0/BSP/CH224K/ch224k.c",
+    "note": "硬件发布页与固件提交b05728b对读。",
+    "kind": "固件源文件",
+    "sha256": "f77b925f3a37f3842ad4d03fac098458cfea07b64a2642341f39799aa0531904",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Multi_Function_Debugger/dap_main.c",
+    "title": "Ze-Hou多功能调试器｜USB设备描述符与DAP命令",
+    "source": "https://github.com/Ze-Hou/Multi_Function_Debugger/blob/b05728bfba83d3355cb43a0324b07717bc8b11e0/MIDDLEWARE/DAP/dap_main.c",
+    "note": "硬件发布页与固件提交b05728b对读。",
+    "kind": "固件源文件",
+    "sha256": "194beec9bd2bb71fbc2e9c98525e88135a9798d623f5c6b5b39b74a98f4e0b78",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Multi_Function_Debugger/DAP_config.h",
+    "title": "Ze-Hou多功能调试器｜SWD端口映射",
+    "source": "https://github.com/Ze-Hou/Multi_Function_Debugger/blob/b05728bfba83d3355cb43a0324b07717bc8b11e0/MIDDLEWARE/DAP/Config/DAP_config.h",
+    "note": "硬件发布页与固件提交b05728b对读。",
+    "kind": "固件源文件",
+    "sha256": "9f1bf10c399efac71016fea18c4778bc0df16b836ad8202aa067231880e27b6f",
+    "folder": "RoboMaster与测量工程"
   }
 ]
