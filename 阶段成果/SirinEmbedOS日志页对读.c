@@ -1,0 +1,53 @@
+/* Compile with the upstream blackbox_ring.c and CRC32.c at 7458c3af.
+   This example replaces only NOR access with a byte array; no USB device is used. */
+#include "blackbox_ring.h"
+#include <assert.h>
+#include <stdio.h>
+#include <string.h>
+static unsigned char flash[3 * 4096];
+static size_t offset(uint32_t address, size_t bytes) {
+    assert(address >= SRNOS_BLACKBOX_PARTITION_BASE);
+    size_t start = address - SRNOS_BLACKBOX_PARTITION_BASE;
+    assert(start <= sizeof flash && bytes <= sizeof flash - start);
+    return start;
+}
+static bool read_page(void *ctx, uint32_t address, void *dst, size_t n) {
+    memcpy(dst, flash + offset(address,n), n);
+    return true;
+}
+static bool program(void *ctx, uint32_t address, const void *src, size_t n) {
+    unsigned char *dst = flash + offset(address,n);
+    const unsigned char *data = src;
+    assert(n && (address >> 8) == ((address+n-1) >> 8));
+    for (size_t i=0; i<n; i++) dst[i] &= data[i];
+    return true;
+}
+static bool erase(void *ctx, uint32_t address) {
+    assert(address % 4096 == 0);
+    memset(flash + offset(address,4096), 255, 4096);
+    return true;
+}
+int main(void) {
+    SRNOS_BlackboxRing ring = {0};
+    SRNOS_BlackboxRingIO io = {NULL, read_page, program, erase, NULL};
+    SRNOS_BlackboxRingConfig cfg = {SRNOS_BLACKBOX_PARTITION_BASE, sizeof flash};
+    SRNOS_BlackboxRecord record = {0};
+    uint64_t sequence = 0;
+    const unsigned char data[] = {0x12,0x34,0xab};
+    memset(flash,255,sizeof flash);
+    assert(SRNOS_BlackboxRingMount(&ring,&io,&cfg)==SRNOS_BLACKBOX_OK);
+    for (unsigned i=1; i<=16; i++) {
+        assert(SRNOS_BlackboxRingAppend(&ring,7,1000+i,data,sizeof data,&sequence)==SRNOS_BLACKBOX_OK);
+        assert(sequence==i);
+    }
+    assert(SRNOS_BlackboxRingReadAfter(&ring,15,&record)==SRNOS_BLACKBOX_OK);
+    assert(record.sequence==16 && record.timestamp_us==1016 && record.type==7);
+    assert(record.length==sizeof data && !memcmp(record.data,data,sizeof data));
+    unsigned char *page = flash + offset(0x102100,256);
+    assert(!memcmp(page,"SBR1",4) && !memcmp(page+32,record.data,record.length));
+    for (unsigned i=0;i<35;i++) printf("%02X%s",page[i],i==34?"\n":" ");
+    page[32] ^= 1;
+    assert(SRNOS_BlackboxRingReadAfter(&ring,15,&record)==SRNOS_BLACKBOX_EMPTY);
+    puts("cursor=15 sequence=16 timestamp_us=1016 type=7 length=3; changed payload rejected");
+    return 0;
+}

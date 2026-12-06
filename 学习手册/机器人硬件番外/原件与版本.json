@@ -1060,5 +1060,50 @@
     "SHA256": "1d183f3f5f4247d776be014385fbd218b7797a21c1c8aeacb5e0e65219d71ed1",
     "来源": "https://cdck-file-uploads-global.s3.dualstack.us-west-2.amazonaws.com/nvidia/original/4X/8/9/0/890d3371f62c86c5cebab090387c784ef83b98a2.pdf",
     "许可与下载": "原厂模块参考；晚于作者发布，不能视为作者附件的同一版。"
+  },
+  {
+    "作者": "Seeed Studio",
+    "版本": "c982ee71b305aabd0c1c7c1caac38122e63cd9e1",
+    "本地归档": "全书核对/J202.pdf",
+    "字节": 1221878,
+    "SHA256": "42e40ad2bfd7af752378e4ad9924779565d4f9c4dec007992db66ebdfff8f895",
+    "来源": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-Jetson-Series/c982ee71b305aabd0c1c7c1caac38122e63cd9e1/reComputer%20Jetson%20carrier%20board/reComputer%20J202/Schematic/reComputer%20J202_V1.0_SCH_PDF_240822.pdf",
+    "许可与下载": "上游公开图纸，本文仅链接原图。"
+  },
+  {
+    "作者": "STMicroelectronics",
+    "版本": "afaead09f394f29b4063571892ccd5c8d7da5daa",
+    "本地归档": "全书核对/DCMI_CaptureMode_main.c",
+    "字节": 32584,
+    "SHA256": "b1c55cb74d52f14cd3c2dc2ba534f38c3bec83680aad3fe4321300d13f5a7ac4",
+    "来源": "https://github.com/STMicroelectronics/STM32CubeH7/blob/afaead09f394f29b4063571892ccd5c8d7da5daa/Projects/STM32H747I-DISCO/Examples/DCMI/DCMI_CaptureMode/CM7/Src/main.c",
+    "许可与下载": "固定STM32CubeH7提交，许可见原文件头。仅链接。"
+  },
+  {
+    "作者": "STMicroelectronics",
+    "版本": "afaead09f394f29b4063571892ccd5c8d7da5daa",
+    "本地归档": "全书核对/DCMI_CaptureMode_main.h",
+    "字节": 1699,
+    "SHA256": "a11c013046b9726a3becf76cd95bb39583385cf6b0da6ccaa1215cbc44a19de9",
+    "来源": "https://github.com/STMicroelectronics/STM32CubeH7/blob/afaead09f394f29b4063571892ccd5c8d7da5daa/Projects/STM32H747I-DISCO/Examples/DCMI/DCMI_CaptureMode/CM7/Inc/main.h",
+    "许可与下载": "固定STM32CubeH7提交，许可见原文件头。仅链接。"
+  },
+  {
+    "作者": "STMicroelectronics",
+    "版本": "c61d8f01d3fa9a03b81c21ce83c0d334150ea3d4",
+    "本地归档": "全书核对/h747_camera_bsp.c",
+    "字节": 48054,
+    "SHA256": "86e0014bf85f64b20458a4064185eee4ebb501de498c7db442ef78cc3f6cdb67",
+    "来源": "https://github.com/STMicroelectronics/stm32h747i-disco-bsp/blob/c61d8f01d3fa9a03b81c21ce83c0d334150ea3d4/stm32h747i_discovery_camera.c",
+    "许可与下载": "STM32CubeH7工程指定的BSP子模块提交，仅链接。"
+  },
+  {
+    "作者": "ChenJun",
+    "版本": "7c0aab2e72662ea66b9c41dac91a6d82cb04a127",
+    "本地归档": "全书核对/rm_camera/src/mv_camera_node.cpp",
+    "字节": 13026,
+    "SHA256": "6d5eb7b4188bad4363bdb1fdd61fbeb2507d0d1c8d8af22b3c9dd1c564f7982d",
+    "来源": "https://github.com/chenjunnn/ros2_mindvision_camera/blob/7c0aab2e72662ea66b9c41dac91a6d82cb04a127/src/mv_camera_node.cpp",
+    "许可与下载": "相机节点为MIT许可；本章只链接作者代码。"
   }
 ]
