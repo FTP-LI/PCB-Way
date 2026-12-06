@@ -3373,5 +3373,77 @@
     "kind": "工程资料",
     "sha256": "ac3938a4cc17da572cea11f56dec2dd83d6859b4bd180b33c19da90ea9c35251",
     "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Espressif-ESP32/pcb-layout-design.html",
+    "title": "Espressif-ESP32｜pcb-layout-design.html",
+    "source": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32/pcb-layout-design.html",
+    "note": "无线、驱动关断与装配原件。",
+    "kind": "工程资料",
+    "sha256": "b85f481f02bd97cb446fd647bee900360d881bafcf8ce39b8c50251291e1f7bf",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/TI-TIDA-01599/TIDRVA2A.pdf",
+    "title": "TI-TIDA-01599｜TIDRVA2A.pdf",
+    "source": "https://www.ti.com/lit/df/tidrva2a/tidrva2a.pdf",
+    "note": "无线、驱动关断与装配原件。",
+    "kind": "工程资料",
+    "sha256": "a78941c568f28aae7dd44d109f65bbcaf4fb1221104f2b60d62ca634edc6795b",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/TI-TIDA-01599/TIDUDS9B.pdf",
+    "title": "TI-TIDA-01599｜TIDUDS9B.pdf",
+    "source": "https://www.ti.com/lit/ug/tiduds9b/tiduds9b.pdf",
+    "note": "无线、驱动关断与装配原件。",
+    "kind": "工程资料",
+    "sha256": "c011fa2afdbfa5a6466b1c24e91435d34250ce935a11734cc107a1dd1a197ea3",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Espressif-ESP32/esp32-module-place-on-base-board-right.png",
+    "title": "Espressif-ESP32｜esp32-module-place-on-base-board-right.png",
+    "source": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32/_images/esp32-module-place-on-base-board-right.png",
+    "note": "无线、驱动关断与装配原件。",
+    "kind": "工程资料",
+    "sha256": "72d4f296bb1717933b6104b66c17728edfb5d8323faf369971037b22975563f4",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Espressif-ESP32/esp32-module-place-on-base-board-left.png",
+    "title": "Espressif-ESP32｜esp32-module-place-on-base-board-left.png",
+    "source": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32/_images/esp32-module-place-on-base-board-left.png",
+    "note": "无线、驱动关断与装配原件。",
+    "kind": "工程资料",
+    "sha256": "ca7ffebbe780e4d4048489ac2b4da28e0d399500892c43f9bbb04538329d8ee1",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Espressif-ESP32/esp32-module-clearance.png",
+    "title": "Espressif-ESP32｜esp32-module-clearance.png",
+    "source": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32/_images/esp32-module-clearance.png",
+    "note": "无线、驱动关断与装配原件。",
+    "kind": "工程资料",
+    "sha256": "1898194dbf5f13a4a1646f7b89697357b68e14170101cc014a833d1b04b41afc",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/TI-TIDA-01599/SFFS422.pdf",
+    "title": "TI-TIDA-01599｜SFFS422.pdf",
+    "source": "https://www.ti.com/lit/fs/sffs422/sffs422.pdf",
+    "note": "无线、驱动关断与装配原件。",
+    "kind": "工程资料",
+    "sha256": "62a07999c946eaab934a0e01d09328a5a8d2fe77f9d113c746b2a0648a5145d6",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OpenCR-Hardware/Layout/OpenCR_REVH.step",
+    "title": "Layout｜OpenCR_REVH.step",
+    "source": "https://github.com/ROBOTIS-GIT/OpenCR-Hardware/blob/4c56093c5aaedbcb98b374f94a8046187834022c/Layout/OpenCR_REVH.step",
+    "note": "无线、驱动关断与装配原件。",
+    "kind": "工程资料",
+    "sha256": "26ca0cf8d038f2a3bf432585e654c0a14bba2caec722444f63e7b15deb033d3f",
+    "folder": "RoboMaster与测量工程"
   }
 ]
