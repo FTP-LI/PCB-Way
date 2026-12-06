@@ -1,6 +1,6 @@
 # PCB-Way
 
-从STM32H7的供电与FMC外存，到RK3566、RK3588的LPDDR4/4X布线和首板验证。主线分11章，RV摄像机与OpenIPC单列为选学支线。
+从STM32H7的供电与FMC外存，到RK3566、RK3588的LPDDR4/4X布线和首板验证。主线分11章，RV摄像机与OpenIPC单列为选学支线。另设[机器人硬件番外分类与参考工程](学习手册/机器人硬件番外/RM分类.html)，可从9类硬件功能进入原图与配套固件。
 
 **[在线阅读高速PCB设计学习路线](https://ftp-li.github.io/PCB-Way/)**
 
