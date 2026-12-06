@@ -3193,5 +3193,41 @@
     "kind": "完整手册",
     "sha256": "4c7cf52be243e35e53a07058e2870d8185d594416b7a57bc209dbd655a25ca35",
     "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/bms-c1/BQ76952-TRM.pdf",
+    "title": "Texas Instruments《BQ76952 Technical Reference Manual》Rev.B",
+    "source": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf",
+    "note": "对应BMS C1电芯、温度与保护拆读。",
+    "kind": "完整手册",
+    "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/bms-c1/bms_c1.dts",
+    "title": "BMS C1设备树",
+    "source": "https://github.com/LibreSolar/bms-firmware/blob/beba3d32eaa007a2e5165d5ae236133312946208/boards/libresolar/bms_c1/bms_c1.dts",
+    "note": "对应BMS C1电芯、温度与保护拆读。",
+    "kind": "固件源文件",
+    "sha256": "d1d40b74b9a0f7bcd8f4b6f2fc1ffaa15ff36b2603e3de5fe683e9168f7e5d33",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/bms-c1/bms_c1_0_4_0.overlay",
+    "title": "BMS C1板级0.4配置",
+    "source": "https://github.com/LibreSolar/bms-firmware/blob/beba3d32eaa007a2e5165d5ae236133312946208/boards/libresolar/bms_c1/bms_c1_0_4_0.overlay",
+    "note": "对应BMS C1电芯、温度与保护拆读。",
+    "kind": "固件源文件",
+    "sha256": "dfea6a1384a04b2dc21b0e850312f1a42f7c22f7dd85f3da9bb86f039c751c80",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/bms-c1/bq769x2.c",
+    "title": "Libre Solar BQ769x2驱动",
+    "source": "https://github.com/LibreSolar/bms-firmware/blob/beba3d32eaa007a2e5165d5ae236133312946208/drivers/bms_ic/bq769x2/bq769x2.c",
+    "note": "对应BMS C1电芯、温度与保护拆读。",
+    "kind": "固件源文件",
+    "sha256": "5d9fa881390cbc0c2f88599b83628fc5022bc0fbc5d35b12365f66f052f192c6",
+    "folder": "RoboMaster与测量工程"
   }
 ]
