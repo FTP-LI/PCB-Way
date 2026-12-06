@@ -592,5 +592,221 @@
     "SHA256": "4e04958c0b2b19e7b9ac339de51222ffa11bac660fd0327e53d571ed57f51dc0",
     "来源": "https://datasheet.lcsc.com/datasheet/pdf/e258adf1ce44622bb05a5787d35fc0fa.pdf",
     "许可与下载": "原厂图纸保留版权，公开页面链接立创商城提供的PDF。"
+  },
+  {
+    "作者": "STMicroelectronics",
+    "版本": "a6001282dfacfff57e9710250f15e4333b578865",
+    "字节": 123236,
+    "SHA256": "6afb671e30ffa9aae84ebcc560f27831ba5158977776108790499abe42f794cb",
+    "来源": "https://github.com/STMicroelectronics/stm32g4xx-hal-driver/blob/a6001282dfacfff57e9710250f15e4333b578865/Src/stm32g4xx_hal_fdcan.c",
+    "许可与下载": "原厂STM32G4 HAL参考驱动，保留原文件许可；在线链接。",
+    "本地归档": "STMicroelectronics/G4-HAL/stm32g4xx_hal_fdcan.c"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE战队",
+    "版本": "G4主控板V2；作者ZIP",
+    "字节": 524084,
+    "SHA256": "13eb2559104f64322cb511e26c55f41054467acaa810e1c2a220f71692f05718",
+    "来源": "https://bbs.robomaster.com/article/760965",
+    "许可与下载": "作者原始InteractiveHtmlBom页面，GPL-3.0，KiCad源见固定提交。",
+    "公开图件": "原图/G4核心板交互装配图.html"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE战队",
+    "版本": "G4主控板V2；作者ZIP",
+    "字节": 714932,
+    "SHA256": "867a86716bb3f57d9bf99f199043674772e5f790834857c2e1d11ed4384c9aeb",
+    "来源": "https://bbs.robomaster.com/article/760965",
+    "许可与下载": "作者原始InteractiveHtmlBom页面，GPL-3.0，KiCad源见固定提交。",
+    "公开图件": "原图/G4扩展板交互装配图.html"
+  },
+  {
+    "作者": "VESC Project",
+    "版本": "release_6_05 · a0d40e2c5a42c810888d8c379307e6b0a118a125",
+    "字节": 13323,
+    "SHA256": "1303a9df97e953fe263f77ca8de40e589d8056ddf109dc84b3aee85ec275c41a",
+    "来源": "https://github.com/vedderb/bldc/blob/a0d40e2c5a42c810888d8c379307e6b0a118a125/hwconf/trampa/vesc6/hw_60_core.h",
+    "许可与下载": "上游参考源码，按上游许可证使用；作者板端发布物为BIN。",
+    "本地归档": "VESC/6.05/hwconf/trampa/vesc6/hw_60_core.h"
+  },
+  {
+    "作者": "VESC Project",
+    "版本": "release_6_05 · a0d40e2c5a42c810888d8c379307e6b0a118a125",
+    "字节": 17169,
+    "SHA256": "89e334db7172152a704e614ceded58846dc4289af7c88d86ec34375b0fbf4c05",
+    "来源": "https://github.com/vedderb/bldc/blob/a0d40e2c5a42c810888d8c379307e6b0a118a125/hwconf/hw.h",
+    "许可与下载": "上游参考源码，按上游许可证使用；作者板端发布物为BIN。",
+    "本地归档": "VESC/6.05/hwconf/hw.h"
+  },
+  {
+    "作者": "VESC Project",
+    "版本": "release_6_05 · a0d40e2c5a42c810888d8c379307e6b0a118a125",
+    "字节": 166506,
+    "SHA256": "ea9198111fdfb2acacfb363ac1b8bf9d17471c150c78abf9362f25b37fd1db84",
+    "来源": "https://github.com/vedderb/bldc/blob/a0d40e2c5a42c810888d8c379307e6b0a118a125/motor/mcpwm_foc.c",
+    "许可与下载": "上游参考源码，按上游许可证使用；作者板端发布物为BIN。",
+    "本地归档": "VESC/6.05/motor/mcpwm_foc.c"
+  },
+  {
+    "作者": "Bosch Sensortec",
+    "版本": "c1ed227e7bb7da1fa600bbd4e5c82d0da1eb416a",
+    "字节": 72077,
+    "SHA256": "969be7f8c4e1f3abffd31a11ea6c360d84fc58e1c7d4690b18c123d359271db5",
+    "来源": "https://github.com/boschsensortec/BMI08x_SensorAPI/blob/c1ed227e7bb7da1fa600bbd4e5c82d0da1eb416a/bmi08a.c",
+    "许可与下载": "Bosch官方参考驱动，源码保留原许可。",
+    "本地归档": "Bosch/BMI08x/bmi08a.c"
+  },
+  {
+    "作者": "Bosch Sensortec",
+    "版本": "c1ed227e7bb7da1fa600bbd4e5c82d0da1eb416a",
+    "字节": 42306,
+    "SHA256": "ba148d9c73c5750780323329e0b2561475cafb3f3b425ee0a3f77c0a5098d31a",
+    "来源": "https://github.com/boschsensortec/BMI08x_SensorAPI/blob/c1ed227e7bb7da1fa600bbd4e5c82d0da1eb416a/bmi08g.c",
+    "许可与下载": "Bosch官方参考驱动，源码保留原许可。",
+    "本地归档": "Bosch/BMI08x/bmi08g.c"
+  },
+  {
+    "作者": "Bosch Sensortec",
+    "版本": "c1ed227e7bb7da1fa600bbd4e5c82d0da1eb416a",
+    "字节": 44167,
+    "SHA256": "7176c7d6e4979901f0d2ef35ba83f5186c4a0d4e29abc081aece057fa478264b",
+    "来源": "https://github.com/boschsensortec/BMI08x_SensorAPI/blob/c1ed227e7bb7da1fa600bbd4e5c82d0da1eb416a/bmi08_defs.h",
+    "许可与下载": "Bosch官方参考驱动，源码保留原许可。",
+    "本地归档": "Bosch/BMI08x/bmi08_defs.h"
+  },
+  {
+    "作者": "Sirin／西浦太仓OmniX",
+    "版本": "OmniSense 1，2026-11-19附件",
+    "字节": 203858,
+    "SHA256": "dcdf6507d3357e98b275e4965203d44a1a59bdf4f84d94f241f5f092f3edf930",
+    "来源": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/16b5aa94b221435bba7753422676daa41795063084222/SCH_Schematic1_2026-11-19.pdf",
+    "许可与下载": "CC BY-NC-SA 4.0。PDF为作者原件，PNG为主板局部裁切。",
+    "公开图件": "原图/OmniSense1主板原理图.pdf"
+  },
+  {
+    "作者": "Sirin／西浦太仓OmniX",
+    "版本": "OmniSense 1，2026-11-19附件",
+    "字节": 113676,
+    "SHA256": "f7c4b18ac4374c031138558d63c26426fa9cb4dfc63537ca4ff4734c8d671b3f",
+    "来源": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cca6157e383a459f8becc9128ae4e2d51795063082559/SCH_Schematic2_2026-11-19.pdf",
+    "许可与下载": "CC BY-NC-SA 4.0。PDF为作者原件，PNG为主板局部裁切。",
+    "公开图件": "原图/OmniSense1电源底板原理图.pdf"
+  },
+  {
+    "作者": "Sirin／西浦太仓OmniX",
+    "版本": "OmniSense 1，2026-11-19附件",
+    "字节": 37192,
+    "SHA256": "1fe7b317a7c1fd92b26eb7cc999f95765b8e83f0fcad1cf34b37dba17b54b5f8",
+    "来源": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/16b5aa94b221435bba7753422676daa41795063084222/SCH_Schematic1_2026-11-19.pdf",
+    "许可与下载": "CC BY-NC-SA 4.0。PDF为作者原件，PNG为主板局部裁切。",
+    "公开图件": "原图/omnisense-bmi088.png"
+  },
+  {
+    "作者": "Fjiqiren3／长安大学VGD",
+    "版本": "663c36944005414b0e08dabe9e591448e298e5a5",
+    "字节": 461690,
+    "SHA256": "2b9e303f72f2a6c3b980f0610afe583e493dccdb53be759ea8e5e9de12b90dff",
+    "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/SCH_InfiniteCap_Control_Ver1.1_2026-07-25.pdf",
+    "许可与下载": "CC BY-NC-SA 4.0；源自同一作者仓库。",
+    "本地归档": "长安大学VGD/663c369/SCH_InfiniteCap_Control_Ver1.1_2026-07-25.pdf"
+  },
+  {
+    "作者": "Fjiqiren3／长安大学VGD",
+    "版本": "663c36944005414b0e08dabe9e591448e298e5a5",
+    "字节": 216516,
+    "SHA256": "cafbc04c6496b70e59ef0647ca934045e1c487adeb20ac4f6475d834a093553d",
+    "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/SCH_InfiniteCap_Power_Ver1.1_2026-07-25.pdf",
+    "许可与下载": "CC BY-NC-SA 4.0；源自同一作者仓库。",
+    "本地归档": "长安大学VGD/663c369/SCH_InfiniteCap_Power_Ver1.1_2026-07-25.pdf"
+  },
+  {
+    "作者": "Fjiqiren3／长安大学VGD",
+    "版本": "663c36944005414b0e08dabe9e591448e298e5a5",
+    "字节": 17220,
+    "SHA256": "65ea7e9ddc988f06bc1274d0d3c53117d9aed6be03bf6fe2536a449d018e7a6d",
+    "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V3.1%20-%E7%9F%AB%E6%AD%A3%E7%94%A8%E7%9A%84%E7%94%B5%E6%BA%90%E7%AB%AF%E8%B6%85%E7%94%B5/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V3.1/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V1.1%20-%20cchaha/Core/Src/function.c",
+    "许可与下载": "CC BY-NC-SA 4.0；源自同一作者仓库。",
+    "本地归档": "长安大学VGD/663c369/V1.1板恒功率V3.1 -矫正用的电源端超电/V1.1板恒功率V3.1/V1.1板恒功率V1.1 - cchaha/Core/Src/function.c"
+  },
+  {
+    "作者": "Fjiqiren3／长安大学VGD",
+    "版本": "663c36944005414b0e08dabe9e591448e298e5a5",
+    "字节": 18383,
+    "SHA256": "c89ed85e18af48ddb5c4b5db811aa9b4572a5acdb6394f92eef511e200e50aa5",
+    "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V3.1%20-%E8%A2%AB%E7%9F%AB%E6%AD%A3%E7%AB%AF%E7%9A%84%E8%B6%85%E7%94%B5/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V3.1/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V1.1%20-%20cchaha/Core/Src/function.c",
+    "许可与下载": "CC BY-NC-SA 4.0；源自同一作者仓库。",
+    "本地归档": "长安大学VGD/663c369/V1.1板恒功率V3.1 -被矫正端的超电/V1.1板恒功率V3.1/V1.1板恒功率V1.1 - cchaha/Core/Src/function.c"
+  },
+  {
+    "作者": "Fjiqiren3／长安大学VGD",
+    "版本": "663c36944005414b0e08dabe9e591448e298e5a5",
+    "字节": 7056,
+    "SHA256": "a1ad2474803f55e0ad6ed61b6f11e0c9373349e02797c58b4110a99bb06d1b91",
+    "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V3.1%20-%E7%9F%AB%E6%AD%A3%E7%94%A8%E7%9A%84%E7%94%B5%E6%BA%90%E7%AB%AF%E8%B6%85%E7%94%B5/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V3.1/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V1.1%20-%20cchaha/Core/Src/caaan.c",
+    "许可与下载": "CC BY-NC-SA 4.0；源自同一作者仓库。",
+    "本地归档": "长安大学VGD/663c369/V1.1板恒功率V3.1 -矫正用的电源端超电/V1.1板恒功率V3.1/V1.1板恒功率V1.1 - cchaha/Core/Src/caaan.c"
+  },
+  {
+    "作者": "Fjiqiren3／长安大学VGD",
+    "版本": "663c36944005414b0e08dabe9e591448e298e5a5",
+    "字节": 8928,
+    "SHA256": "c5057aedb581b26cca0c3bc3b6113f3f0b0a98bc58c37cc25542ae1e13ef9cc5",
+    "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/supercap-calibrator/src/core/calibration.py",
+    "许可与下载": "CC BY-NC-SA 4.0；源自同一作者仓库。",
+    "本地归档": "长安大学VGD/663c369/supercap-calibrator/src/core/calibration.py"
+  },
+  {
+    "作者": "Fjiqiren3／长安大学VGD",
+    "版本": "663c36944005414b0e08dabe9e591448e298e5a5",
+    "字节": 22360,
+    "SHA256": "152106ada3b277826dbd29b00d0f27c2d3f76bf72cb8b79ca323b9c6eaea723d",
+    "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/LICENSE",
+    "许可与下载": "CC BY-NC-SA 4.0；源自同一作者仓库。",
+    "本地归档": "长安大学VGD/663c369/LICENSE"
+  },
+  {
+    "作者": "Fjiqiren3／长安大学VGD",
+    "版本": "663c36944005414b0e08dabe9e591448e298e5a5",
+    "字节": 8499,
+    "SHA256": "57abf917332131b1e734cc1a7acb5ff64dcc9349ed2ace2250c7722344d6cde0",
+    "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V3.1%20-%E7%9F%AB%E6%AD%A3%E7%94%A8%E7%9A%84%E7%94%B5%E6%BA%90%E7%AB%AF%E8%B6%85%E7%94%B5/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V3.1/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V1.1%20-%20cchaha/Core/Src/stm32f3xx_it.c",
+    "许可与下载": "CC BY-NC-SA 4.0；源自同一作者仓库。",
+    "本地归档": "长安大学VGD/663c369/V1.1板恒功率V3.1 -矫正用的电源端超电/V1.1板恒功率V3.1/V1.1板恒功率V1.1 - cchaha/Core/Src/stm32f3xx_it.c"
+  },
+  {
+    "作者": "Fjiqiren3／长安大学VGD",
+    "版本": "663c36944005414b0e08dabe9e591448e298e5a5",
+    "字节": 8197,
+    "SHA256": "8af2647b693efc1bcf59c69f1209c9a4f1b54db64461cd3be808f0beab9fdee0",
+    "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V3.1%20-%E8%A2%AB%E7%9F%AB%E6%AD%A3%E7%AB%AF%E7%9A%84%E8%B6%85%E7%94%B5/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V3.1/V1.1%E6%9D%BF%E6%81%92%E5%8A%9F%E7%8E%87V1.1%20-%20cchaha/Core/Src/stm32f3xx_it.c",
+    "许可与下载": "CC BY-NC-SA 4.0；源自同一作者仓库。",
+    "本地归档": "长安大学VGD/663c369/V1.1板恒功率V3.1 -被矫正端的超电/V1.1板恒功率V3.1/V1.1板恒功率V1.1 - cchaha/Core/Src/stm32f3xx_it.c"
+  },
+  {
+    "作者": "Fjiqiren3／长安大学VGD",
+    "版本": "663c36944005414b0e08dabe9e591448e298e5a5",
+    "字节": 461690,
+    "SHA256": "2b9e303f72f2a6c3b980f0610afe583e493dccdb53be759ea8e5e9de12b90dff",
+    "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/SCH_InfiniteCap_Control_Ver1.1_2026-07-25.pdf",
+    "许可与下载": "CC BY-NC-SA 4.0；保留原版PDF，PNG为控制板局部裁切。",
+    "公开图件": "原图/LinkZap控制板原理图.pdf"
+  },
+  {
+    "作者": "Fjiqiren3／长安大学VGD",
+    "版本": "663c36944005414b0e08dabe9e591448e298e5a5",
+    "字节": 216516,
+    "SHA256": "cafbc04c6496b70e59ef0647ca934045e1c487adeb20ac4f6475d834a093553d",
+    "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/SCH_InfiniteCap_Power_Ver1.1_2026-07-25.pdf",
+    "许可与下载": "CC BY-NC-SA 4.0；保留原版PDF，PNG为控制板局部裁切。",
+    "公开图件": "原图/LinkZap功率板原理图.pdf"
+  },
+  {
+    "作者": "Fjiqiren3／长安大学VGD",
+    "版本": "663c36944005414b0e08dabe9e591448e298e5a5",
+    "字节": 29171,
+    "SHA256": "34661f85edc9b97c632797137cbce79798e09f08be13810104ca5611c3f212f9",
+    "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/SCH_InfiniteCap_Control_Ver1.1_2026-07-25.pdf",
+    "许可与下载": "CC BY-NC-SA 4.0；保留原版PDF，PNG为控制板局部裁切。",
+    "公开图件": "原图/linkzap-icap-a.png"
   }
 ]
