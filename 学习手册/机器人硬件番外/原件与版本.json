@@ -1100,9 +1100,9 @@
   {
     "作者": "ChenJun",
     "版本": "7c0aab2e72662ea66b9c41dac91a6d82cb04a127",
-    "本地归档": "全书核对/rm_camera/src/mv_camera_node.cpp",
-    "字节": 13026,
-    "SHA256": "6d5eb7b4188bad4363bdb1fdd61fbeb2507d0d1c8d8af22b3c9dd1c564f7982d",
+    "本地归档": "全书核对/mv_camera_node.cpp",
+    "字节": 12709,
+    "SHA256": "ed2c7ec3688d826cd1ddc482bc8665d25d13a3489b2b183f99528daab94b6b0d",
     "来源": "https://github.com/chenjunnn/ros2_mindvision_camera/blob/7c0aab2e72662ea66b9c41dac91a6d82cb04a127/src/mv_camera_node.cpp",
     "许可与下载": "相机节点为MIT许可；本章只链接作者代码。"
   }
