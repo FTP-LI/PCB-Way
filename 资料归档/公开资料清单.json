@@ -3121,5 +3121,32 @@
     "kind": "固件源文件",
     "sha256": "9f1bf10c399efac71016fea18c4778bc0df16b836ad8202aa067231880e27b6f",
     "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Adafruit-INA228-PCB/author-schem.png",
+    "title": "Adafruit INA228原理图",
+    "source": "https://cdn-learn.adafruit.com/assets/assets/000/125/557/original/adafruit_products_schem.png",
+    "note": "与作者Eagle工程及NAU7802库固定提交对读。",
+    "kind": "作者图解",
+    "sha256": "a84e20bb724846ca0696113eb1d59df7da97a2404598f7107ac143fce6402f90",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Adafruit-INA228-PCB/author-fab.png",
+    "title": "Adafruit INA228制板图",
+    "source": "https://cdn-learn.adafruit.com/assets/assets/000/134/851/original/adafruit_products_fab.png",
+    "note": "与作者Eagle工程及NAU7802库固定提交对读。",
+    "kind": "作者图解",
+    "sha256": "4bece5872cd755e6b8f30f111bf30af80646d5742125198224a8451e39b9facb",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/Qwiic_Scale/NAU7802.cpp",
+    "title": "SparkFun NAU7802去皮与校准实现",
+    "source": "https://github.com/sparkfun/SparkFun_Qwiic_Scale_NAU7802_Arduino_Library/blob/e15210f5b58f4c013239c65430dec74395961691/src/SparkFun_Qwiic_Scale_NAU7802_Arduino_Library.cpp",
+    "note": "与作者Eagle工程及NAU7802库固定提交对读。",
+    "kind": "固件源文件",
+    "sha256": "62d25e8aa018c1690a8cc28b3457778671c421d6b1a2f47a87e15025656b62e9",
+    "folder": "RoboMaster与测量工程"
   }
 ]
