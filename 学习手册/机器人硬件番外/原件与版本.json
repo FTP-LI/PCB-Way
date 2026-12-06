@@ -1042,5 +1042,23 @@
     "SHA256": "4b5f5f9f5cc6d86db0cf561aae1e9e79a6c323e8324149c9d10bd1762955be1e",
     "来源": "https://raw.githubusercontent.com/radxa/radxa-som-projects/cf5a4b1984fb4321233d2439320bcaea05af4817/cm3/radxa-cm3-io-board-v1360/radxa_cm3_io_board_v1360_schematic.pdf",
     "许可与下载": "本站链接原厂矢量图；沿用主线已有的两张标注图。"
+  },
+  {
+    "作者": "quark／哈尔滨工业大学（深圳）南工骁鹰",
+    "版本": "2021-08-26作者帖",
+    "本地归档": "南工骁鹰/作者发布帖.html",
+    "字节": 1764374,
+    "SHA256": "bba0c14985622ee7d788db8f7cdd68e1201c9a0340ced34e5ba2846063b8d076",
+    "来源": "https://bbs.robomaster.com/article/8471",
+    "许可与下载": "本站仅链接原帖；作者要求署名、限技术交流，商用须获作者允许。"
+  },
+  {
+    "作者": "NVIDIA",
+    "版本": "DS-10184-001 V1.8，2021年12月",
+    "本地归档": "南工骁鹰/Xavier-NX-DS-10184.pdf",
+    "字节": 911280,
+    "SHA256": "1d183f3f5f4247d776be014385fbd218b7797a21c1c8aeacb5e0e65219d71ed1",
+    "来源": "https://cdck-file-uploads-global.s3.dualstack.us-west-2.amazonaws.com/nvidia/original/4X/8/9/0/890d3371f62c86c5cebab090387c784ef83b98a2.pdf",
+    "许可与下载": "原厂模块参考；晚于作者发布，不能视为作者附件的同一版。"
   }
 ]
