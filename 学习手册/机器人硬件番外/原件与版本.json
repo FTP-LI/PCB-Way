@@ -1,0 +1,569 @@
+[
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026；包内源码FW1.9.13",
+    "本地归档": "北京工业大学PIP/RM2026/PIP彩屏功率计.zip",
+    "字节": 31265461,
+    "SHA256": "4410460199849648969c4d38dab71a28696815425afd3c1a4e9ffa44cc194eae",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "作者帖CC BY-NC-SA 4.0，包内要求保留署名及非商业声明。代码与CAD从原帖ZIP下载。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026；包内源码FW1.9.13",
+    "本地归档": "北京工业大学PIP/RM2026/PIP彩屏功率计/PIP彩屏功率计.epro2",
+    "字节": 750526,
+    "SHA256": "82daa5c313f07a60eb93ad49140b9ee6bb438701929262c3e24b122db55abf0c",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "作者帖CC BY-NC-SA 4.0，包内要求保留署名及非商业声明。代码与CAD从原帖ZIP下载。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026；包内源码FW1.9.13",
+    "本地归档": "北京工业大学PIP/RM2026/PIP彩屏功率计/PIP彩屏功率计_详细开源文档.pdf",
+    "字节": 2945334,
+    "SHA256": "42da246c05bda62042579cff8faf31a351c0a97cb94b0c5c1ce375a823651b0c",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "作者帖CC BY-NC-SA 4.0，包内要求保留署名及非商业声明。代码与CAD从原帖ZIP下载。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026；包内源码FW1.9.13",
+    "本地归档": "北京工业大学PIP/RM2026/PIP彩屏功率计/功率计-保护壳-上盖(3).STL",
+    "字节": 1429884,
+    "SHA256": "ffa631dcfe53205f7fb15e5106698ca06c941720fc74b599da879a1c78388106",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "作者帖CC BY-NC-SA 4.0，包内要求保留署名及非商业声明。代码与CAD从原帖ZIP下载。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026；包内源码FW1.9.13",
+    "本地归档": "北京工业大学PIP/RM2026/PIP彩屏功率计/功率计-保护壳-底盖(3).STL",
+    "字节": 3049584,
+    "SHA256": "a3aa25d9ab34c028cd06ef847099567c499bdc6c8b24a7ed28f6fabf57ce0f00",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "作者帖CC BY-NC-SA 4.0，包内要求保留署名及非商业声明。代码与CAD从原帖ZIP下载。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026；包内源码FW1.9.13",
+    "本地归档": "北京工业大学PIP/RM2026/PIP彩屏功率计/功率计-保护壳-顶盖(7).STL",
+    "字节": 867484,
+    "SHA256": "3b746861f5888329775700974a1585d52fc67036c5f607076d4583ca9d4efda3",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "作者帖CC BY-NC-SA 4.0，包内要求保留署名及非商业声明。代码与CAD从原帖ZIP下载。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026；包内源码FW1.9.13",
+    "本地归档": "北京工业大学PIP/RM2026/PIP彩屏功率计/代码/CAN协议.md",
+    "字节": 1727,
+    "SHA256": "0558c227cbe63c383c2fe81e131d442f2af5768cb80e763d87e83d044d823a1f",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "作者帖CC BY-NC-SA 4.0，包内要求保留署名及非商业声明。代码与CAD从原帖ZIP下载。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026；包内源码FW1.9.13",
+    "本地归档": "北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Application/Inc/app_config.h",
+    "字节": 4261,
+    "SHA256": "064d51beaeffb1ab715326579af966ceeb8e3c2837684b2d72192c587d3e6426",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "作者帖CC BY-NC-SA 4.0，包内要求保留署名及非商业声明。代码与CAD从原帖ZIP下载。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026；包内源码FW1.9.13",
+    "本地归档": "北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Application/Src/app.c",
+    "字节": 50558,
+    "SHA256": "cad11279a80486979b52e928c15962decb87c79752547c3a7fb68800074ab419",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "作者帖CC BY-NC-SA 4.0，包内要求保留署名及非商业声明。代码与CAD从原帖ZIP下载。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026；包内源码FW1.9.13",
+    "本地归档": "北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Drivers/Src/ina226.c",
+    "字节": 9635,
+    "SHA256": "4e2f3cf5dfa838ddcdf211a1fb494d0c6d9282281d726efa572d5596a244e216",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "作者帖CC BY-NC-SA 4.0，包内要求保留署名及非商业声明。代码与CAD从原帖ZIP下载。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026；包内源码FW1.9.13",
+    "本地归档": "北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Drivers/Src/can_bus.c",
+    "字节": 6392,
+    "SHA256": "4a80bff93cdeeade9f2f786b8a98863449e6b7179595a91de55d93e5d6570f9d",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "作者帖CC BY-NC-SA 4.0，包内要求保留署名及非商业声明。代码与CAD从原帖ZIP下载。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026；包内源码FW1.9.13",
+    "本地归档": "北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Drivers/Src/st7789.c",
+    "字节": 11535,
+    "SHA256": "b6a7f35c8b6cbe91b3bd15844e343bd65094791261860ff946e502e8922d7a06",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "作者帖CC BY-NC-SA 4.0，包内要求保留署名及非商业声明。代码与CAD从原帖ZIP下载。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE战队",
+    "版本": "788cea19e0d23143bde9135edfee34ae0c167976",
+    "本地归档": "香港科技大学ENTERPRIZE/RM2024/repo/hardware/SuperCap2024_Control_V1.1R_F3_ISOPWR/SuperCap2024Control_V1.1R_F3_ISOPWR.kicad_sch",
+    "字节": 533423,
+    "SHA256": "f753cf284de03f422acec2cbd77fe6407ca302377d8dcd7be3841d08661b4407",
+    "来源": "https://github.com/hkustenterprize/RM2024-SuperCapacitorController/blob/788cea19e0d23143bde9135edfee34ae0c167976/hardware/SuperCap2024_Control_V1.1R_F3_ISOPWR/SuperCap2024Control_V1.1R_F3_ISOPWR.kicad_sch",
+    "许可与下载": "GPL-3.0；直接读取公开仓库。控制板V1.1R与功率板V1.2R配套。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE战队",
+    "版本": "788cea19e0d23143bde9135edfee34ae0c167976",
+    "本地归档": "香港科技大学ENTERPRIZE/RM2024/repo/hardware/SuperCap2024_Power_V1.2R/SuperCap2024V1.2R_Power.kicad_sch",
+    "字节": 172750,
+    "SHA256": "2caa06cfce4eaf42070d4848d3bd22ab4112923b4b605e33620f9c152194ecef",
+    "来源": "https://github.com/hkustenterprize/RM2024-SuperCapacitorController/blob/788cea19e0d23143bde9135edfee34ae0c167976/hardware/SuperCap2024_Power_V1.2R/SuperCap2024V1.2R_Power.kicad_sch",
+    "许可与下载": "GPL-3.0；直接读取公开仓库。控制板V1.1R与功率板V1.2R配套。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE战队",
+    "版本": "788cea19e0d23143bde9135edfee34ae0c167976",
+    "本地归档": "香港科技大学ENTERPRIZE/RM2024/repo/hardware/SuperCap2024_Control_V1.1R_F3_ISOPWR/SuperCap2024Control_V1.1R_F3_ISOPWR.kicad_pcb",
+    "字节": 1512491,
+    "SHA256": "b60e532ba899145cd47d5815dd5f654097e4934add67c85a98dacbefcd1af452",
+    "来源": "https://github.com/hkustenterprize/RM2024-SuperCapacitorController/blob/788cea19e0d23143bde9135edfee34ae0c167976/hardware/SuperCap2024_Control_V1.1R_F3_ISOPWR/SuperCap2024Control_V1.1R_F3_ISOPWR.kicad_pcb",
+    "许可与下载": "GPL-3.0；直接读取公开仓库。控制板V1.1R与功率板V1.2R配套。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE战队",
+    "版本": "788cea19e0d23143bde9135edfee34ae0c167976",
+    "本地归档": "香港科技大学ENTERPRIZE/RM2024/repo/hardware/SuperCap2024_Power_V1.2R/SuperCap2024V1.2R_Power.kicad_pcb",
+    "字节": 353458,
+    "SHA256": "ec891b1c7e5af145b0c7d656d5637bbd601bc106d7153d861ffc70423743c097",
+    "来源": "https://github.com/hkustenterprize/RM2024-SuperCapacitorController/blob/788cea19e0d23143bde9135edfee34ae0c167976/hardware/SuperCap2024_Power_V1.2R/SuperCap2024V1.2R_Power.kicad_pcb",
+    "许可与下载": "GPL-3.0；直接读取公开仓库。控制板V1.1R与功率板V1.2R配套。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE战队",
+    "版本": "788cea19e0d23143bde9135edfee34ae0c167976",
+    "本地归档": "香港科技大学ENTERPRIZE/RM2024/repo/hardware/SuperCap2024_Control_V1.1R_F3_ISOPWR/bom.csv",
+    "字节": 1920,
+    "SHA256": "155109a72bd63c5bc44711224a632cf177b12cadcb7ff209412d95a511ccc059",
+    "来源": "https://github.com/hkustenterprize/RM2024-SuperCapacitorController/blob/788cea19e0d23143bde9135edfee34ae0c167976/hardware/SuperCap2024_Control_V1.1R_F3_ISOPWR/bom.csv",
+    "许可与下载": "GPL-3.0；直接读取公开仓库。控制板V1.1R与功率板V1.2R配套。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE战队",
+    "版本": "788cea19e0d23143bde9135edfee34ae0c167976",
+    "本地归档": "香港科技大学ENTERPRIZE/RM2024/repo/Core/Src/PowerManager.cpp",
+    "字节": 40601,
+    "SHA256": "f37335bd32d92a176c9f73196e346d3aaaf8f9afcf25d6e16d041f8134010984",
+    "来源": "https://github.com/hkustenterprize/RM2024-SuperCapacitorController/blob/788cea19e0d23143bde9135edfee34ae0c167976/Core/Src/PowerManager.cpp",
+    "许可与下载": "GPL-3.0；直接读取公开仓库。控制板V1.1R与功率板V1.2R配套。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE战队",
+    "版本": "788cea19e0d23143bde9135edfee34ae0c167976",
+    "本地归档": "香港科技大学ENTERPRIZE/RM2024/repo/Docs/img_1.png",
+    "字节": 2336309,
+    "SHA256": "0735a7524cd7e6cc3f03789574a15b87793f8d025326feb6e81662bf6343e16d",
+    "来源": "https://github.com/hkustenterprize/RM2024-SuperCapacitorController/blob/788cea19e0d23143bde9135edfee34ae0c167976/Docs/img_1.png",
+    "许可与下载": "GPL-3.0；直接读取公开仓库。控制板V1.1R与功率板V1.2R配套。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE战队",
+    "版本": "788cea19e0d23143bde9135edfee34ae0c167976",
+    "本地归档": "香港科技大学ENTERPRIZE/RM2024/repo/Core/Inc/Config.hpp",
+    "字节": 810,
+    "SHA256": "6d0c9b7940e4213d80b0a1e089b2417c800f94c5ae6df6f571723a5366496cc9",
+    "来源": "https://github.com/hkustenterprize/RM2024-SuperCapacitorController/blob/788cea19e0d23143bde9135edfee34ae0c167976/Core/Inc/Config.hpp",
+    "许可与下载": "GPL-3.0；直接读取公开仓库。控制板V1.1R与功率板V1.2R配套。"
+  },
+  {
+    "作者": "五邑大学IMCA战队",
+    "版本": "作者帖RM2025附件",
+    "本地归档": "五邑大学IMCA/RM2025/IMCA.rar",
+    "字节": 16909835,
+    "SHA256": "69736006a87d44372f77ff0ef46e35c0ba0eee13030c22780c9c1926ad1bc56a",
+    "来源": "https://bbs.robomaster.com/article/723414",
+    "许可与下载": "仓库GPL-3.0。作者帖RAR与仓库单独记录。"
+  },
+  {
+    "作者": "五邑大学IMCA战队",
+    "版本": "1908d68ed5500c1513111b13af4cce7488d30a84",
+    "本地归档": "五邑大学IMCA/RM2025/Hardware/RM2025_超级电容控制器_IMCA.eprj",
+    "字节": 3747840,
+    "SHA256": "dc3d84f4abe73c3b3712f60e0e367abf847043f935db2dbdc74cc41f0c1ab642",
+    "来源": "https://github.com/wuhuzzk/RM2025_SuperCapController_G4_FMAC/blob/1908d68ed5500c1513111b13af4cce7488d30a84/Hardware/RM2025_%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E6%8E%A7%E5%88%B6%E5%99%A8_IMCA.eprj",
+    "许可与下载": "仓库GPL-3.0。作者帖RAR与仓库单独记录。"
+  },
+  {
+    "作者": "五邑大学IMCA战队",
+    "版本": "1908d68ed5500c1513111b13af4cce7488d30a84",
+    "本地归档": "五邑大学IMCA/RM2025/Core/Src/main.c",
+    "字节": 7456,
+    "SHA256": "357bc43448be41ecc5e4d869d73966bfe3cf6e39bbf92f766ec61adb4bb6c21c",
+    "来源": "https://github.com/wuhuzzk/RM2025_SuperCapController_G4_FMAC/blob/1908d68ed5500c1513111b13af4cce7488d30a84/Core/Src/main.c",
+    "许可与下载": "仓库GPL-3.0。作者帖RAR与仓库单独记录。"
+  },
+  {
+    "作者": "五邑大学IMCA战队",
+    "版本": "1908d68ed5500c1513111b13af4cce7488d30a84",
+    "本地归档": "五邑大学IMCA/RM2025/Image/屏幕截图 2025-06-07 201610.png",
+    "字节": 17341,
+    "SHA256": "2c9d9f975301b481df496dc00380198551b2488f9f17133372af83756a49a9b1",
+    "来源": "https://github.com/wuhuzzk/RM2025_SuperCapController_G4_FMAC/blob/1908d68ed5500c1513111b13af4cce7488d30a84/Image/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202025-06-07%20201610.png",
+    "许可与下载": "仓库GPL-3.0。作者帖RAR与仓库单独记录。"
+  },
+  {
+    "作者": "Pololu",
+    "版本": "f178eca84ec75782729539372e06b993f7aa6215",
+    "本地归档": "Pololu/3pi-plus-32u4/src/Pololu3piPlus32U4Motors.cpp",
+    "字节": 1989,
+    "SHA256": "9863f43af3d8f399660c079112aebe28f669ebcac34b39fdb29746143cc7a505",
+    "来源": "https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/src/Pololu3piPlus32U4Motors.cpp",
+    "许可与下载": "官方库MIT；LCD版图纸由Pololu保留版权，在线放大。"
+  },
+  {
+    "作者": "Pololu",
+    "版本": "f178eca84ec75782729539372e06b993f7aa6215",
+    "本地归档": "Pololu/3pi-plus-32u4/src/Pololu3piPlus32U4Encoders.cpp",
+    "字节": 3803,
+    "SHA256": "9176a551f5bf72f2169d6ef866b2f118e404619e4b9e1a9f8bc5dd54aaa3a99d",
+    "来源": "https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/src/Pololu3piPlus32U4Encoders.cpp",
+    "许可与下载": "官方库MIT；LCD版图纸由Pololu保留版权，在线放大。"
+  },
+  {
+    "作者": "Pololu",
+    "版本": "f178eca84ec75782729539372e06b993f7aa6215",
+    "本地归档": "Pololu/3pi-plus-32u4/src/Pololu3piPlus32U4IMU.cpp",
+    "字节": 4776,
+    "SHA256": "95661e3e4f6d86272b70c3606d790006c91a61a6ea069abdfc8f53ef7faf1085",
+    "来源": "https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/src/Pololu3piPlus32U4IMU.cpp",
+    "许可与下载": "官方库MIT；LCD版图纸由Pololu保留版权，在线放大。"
+  },
+  {
+    "作者": "Pololu",
+    "版本": "f178eca84ec75782729539372e06b993f7aa6215",
+    "本地归档": "Pololu/3pi-plus-32u4/src/Pololu3piPlus32U4.h",
+    "字节": 3063,
+    "SHA256": "3e0f3e9204034fff10312584a3005ec003f7f0e8b6a4eb95106546e1ea603ee2",
+    "来源": "https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/src/Pololu3piPlus32U4.h",
+    "许可与下载": "官方库MIT；LCD版图纸由Pololu保留版权，在线放大。"
+  },
+  {
+    "作者": "Paulo Marques",
+    "版本": "fe7141f42d5baeb05163d9ff3d45b447ee947c75",
+    "本地归档": "ArduCAM/PicoHM01B0/src/PicoHM01B0.cc",
+    "字节": 20871,
+    "SHA256": "8d95813cb110bb08873ab31b7e277eb436bb09ba7c1bd51e66c0ae9843b14659",
+    "来源": "https://github.com/pmarques-dev/PicoHM01B0/blob/fe7141f42d5baeb05163d9ff3d45b447ee947c75/src/PicoHM01B0.cc",
+    "许可与下载": "BSD-2-Clause；适配Arducam原板的独立驱动。"
+  },
+  {
+    "作者": "Paulo Marques",
+    "版本": "fe7141f42d5baeb05163d9ff3d45b447ee947c75",
+    "本地归档": "ArduCAM/PicoHM01B0/examples/ArducamPico4ML/ArducamPico4ML.ino",
+    "字节": 1467,
+    "SHA256": "f5112e75736da848f39975b3b6f335b291312b98ef99572fce2467aff724a57e",
+    "来源": "https://github.com/pmarques-dev/PicoHM01B0/blob/fe7141f42d5baeb05163d9ff3d45b447ee947c75/examples/ArducamPico4ML/ArducamPico4ML.ino",
+    "许可与下载": "BSD-2-Clause；适配Arducam原板的独立驱动。"
+  },
+  {
+    "作者": "Arducam",
+    "版本": "Pico4ML Rev.B",
+    "本地归档": "ArduCAM/RevB.pdf",
+    "字节": 736415,
+    "SHA256": "2e2d1f583db8fcd68bfb73142fc7586935a47a945f27952b45a5b535dbf24909",
+    "来源": "https://www.electrokit.com/upload/product/41019/41019250/Arducam-Pico4ML-board-Shematics-UC-798_SCH.pdf#page=1",
+    "许可与下载": "分销商提供原厂PDF；公开版链接原图。"
+  },
+  {
+    "作者": "TheRobotStudio",
+    "版本": "141aea7bcac2744d92998e30268c413202a56f96",
+    "本地归档": "TheRobotStudio/141aea7/SO100.md",
+    "字节": 13570,
+    "SHA256": "754354d06bf8ff488cd87811f43fa49d9ce122c8c4584a0c3b4e04508d729e18",
+    "来源": "https://github.com/TheRobotStudio/SO-ARM100/blob/141aea7bcac2744d92998e30268c413202a56f96/SO100.md",
+    "许可与下载": "从作者仓库读取；装配图链接原站。"
+  },
+  {
+    "作者": "Hugging Face",
+    "版本": "56d1c5b1829bb3f06e719f1bd80441bb117de77d",
+    "本地归档": "HuggingFace/56d1c5b/so_follower.py",
+    "字节": 9384,
+    "SHA256": "56cd915ab5d180dc858bbbcf10eb13e4669252d4109b868036a352a41e4aa2ea",
+    "来源": "https://github.com/huggingface/lerobot/blob/56d1c5b1829bb3f06e719f1bd80441bb117de77d/src/lerobot/robots/so_follower/so_follower.py",
+    "许可与下载": "仓库LICENSE与单文件声明见固定提交。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE",
+    "版本": "G4资料",
+    "本地归档": "香港科技大学ENTERPRIZE/G4资料/G4.zip",
+    "字节": 25015517,
+    "SHA256": "9edadf8ab858ab3256880649a557b4d8470248f4cf7e25fa6442b7239f3551e9",
+    "来源": "https://bbs.robomaster.com/article/760965",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE",
+    "版本": "G4资料",
+    "本地归档": "香港科技大学ENTERPRIZE/G4资料/RM2025_G473_MCB/G473 Core Power.kicad_sch",
+    "字节": 105495,
+    "SHA256": "fd73c97d006028784264fabf1a88514d90ccde4e128b531ee7dd17351fc73b01",
+    "来源": "https://bbs.robomaster.com/article/760965",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE",
+    "版本": "G4资料",
+    "本地归档": "香港科技大学ENTERPRIZE/G4资料/RM2025_G473_MCB/RM2025_G473_MCB.kicad_sch",
+    "字节": 711398,
+    "SHA256": "178ba4cecde5a70442b0ff40998e593588defdc004299045ef4f5716dd83aa2f",
+    "来源": "https://bbs.robomaster.com/article/760965",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE",
+    "版本": "G4资料",
+    "本地归档": "香港科技大学ENTERPRIZE/G4资料/RM2025_G473_MCB_StdExtend/RM2025_G473_MCB_StdExtend.kicad_sch",
+    "字节": 316840,
+    "SHA256": "3eb8be3f8dff101ed920f4dbf2a2f0a568362049bca74ef94da04acec1255d85",
+    "来源": "https://bbs.robomaster.com/article/760965",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE",
+    "版本": "G4资料",
+    "本地归档": "香港科技大学ENTERPRIZE/G4资料/RM2025_G473_MCB/production/bom.csv",
+    "字节": 2266,
+    "SHA256": "94564369f01e64c5b76464ee7d8bc4c2acee7b732f06edb012682383b5561a3d",
+    "来源": "https://bbs.robomaster.com/article/760965",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE",
+    "版本": "G4资料",
+    "本地归档": "香港科技大学ENTERPRIZE/G4资料/RM2025_G473_MCB_StdExtend/production/bom.csv",
+    "字节": 1092,
+    "SHA256": "9dd764b233da1d93e02449902ce5c6cdea7b3400c736359f45d447898c95a5c7",
+    "来源": "https://bbs.robomaster.com/article/760965",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "南京邮电大学Potential",
+    "版本": "RM2025",
+    "本地归档": "南京邮电大学Potential/RM2025/N630原理图.pdf",
+    "字节": 463355,
+    "SHA256": "66c5e0171e121fd1a4a39eadb90241ad8d84cfc979dfd7a279b9a12094fb7ea4",
+    "来源": "https://bbs.robomaster.com/article/811470",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "南京邮电大学Potential",
+    "版本": "RM2025",
+    "本地归档": "南京邮电大学Potential/RM2025/N630固件_6.05.bin",
+    "字节": 524280,
+    "SHA256": "d0d3d7e99b4179f3e8fcdd1de27dee0569cb38d13458ab0581ff92a09f6838f0",
+    "来源": "https://bbs.robomaster.com/article/811470",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "南京邮电大学Potential",
+    "版本": "RM2025",
+    "本地归档": "南京邮电大学Potential/RM2025/N630打板文件_Gerber.zip",
+    "字节": 186458,
+    "SHA256": "9541c7556e858463e02a38f6a0e96bfc9e276e2d83e896790cdc54644a721a5d",
+    "来源": "https://bbs.robomaster.com/article/811470",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "南京邮电大学Potential",
+    "版本": "RM2025",
+    "本地归档": "南京邮电大学Potential/RM2025/N630电调_BOM.xlsx",
+    "字节": 10555,
+    "SHA256": "5e718df04864530872b33be71a3cb888223a32b340c94652e47787b063b0517d",
+    "来源": "https://bbs.robomaster.com/article/811470",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "南京邮电大学Potential",
+    "版本": "RM2025",
+    "本地归档": "南京邮电大学Potential/RM2025/N630电调_立创EDA专业版工程.epro",
+    "字节": 541797,
+    "SHA256": "0e260d4dce731064bae639fa50b8eae7c8aae6e72e8d96d19bfb0e29c3c63417",
+    "来源": "https://bbs.robomaster.com/article/811470",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "南京邮电大学Potential",
+    "版本": "RM2025",
+    "本地归档": "南京邮电大学Potential/RM2025/N630电调使用指南.pdf",
+    "字节": 4596174,
+    "SHA256": "1ff19a4bd308c53ca2a29844bdc407abc1b857b645af97784e82f7dbff632a71",
+    "来源": "https://bbs.robomaster.com/article/811470",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "南京邮电大学Potential",
+    "版本": "RM2025",
+    "本地归档": "南京邮电大学Potential/RM2025/南邮N630电调开源.zip",
+    "字节": 87089740,
+    "SHA256": "e86343d74873737dbf3b2018cf18b81244bdbcfacb44c8a408d4919ee5f71d75",
+    "来源": "https://bbs.robomaster.com/article/811470",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "西浦太仓OmniX",
+    "版本": "OmniSense1",
+    "本地归档": "西浦太仓OmniX/OmniSense1/ProPrj_OMX_IMUv2_2026-11-19.epro2",
+    "字节": 2369110,
+    "SHA256": "f0d82179d354aec5d9a3aa094470e15c50a1f8e2739f266649f466f61c2c989b",
+    "来源": "https://bbs.robomaster.com/article/1971906",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "西浦太仓OmniX",
+    "版本": "OmniSense1",
+    "本地归档": "西浦太仓OmniX/OmniSense1/SCH_Schematic1_2026-11-19.pdf",
+    "字节": 203858,
+    "SHA256": "dcdf6507d3357e98b275e4965203d44a1a59bdf4f84d94f241f5f092f3edf930",
+    "来源": "https://bbs.robomaster.com/article/1971906",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "西浦太仓OmniX",
+    "版本": "OmniSense1",
+    "本地归档": "西浦太仓OmniX/OmniSense1/SCH_Schematic2_2026-11-19.pdf",
+    "字节": 113676,
+    "SHA256": "f7c4b18ac4374c031138558d63c26426fa9cb4dfc63537ca4ff4734c8d671b3f",
+    "来源": "https://bbs.robomaster.com/article/1971906",
+    "许可与下载": "由作者帖下载，公开版指向原附件；未转载附件。"
+  },
+  {
+    "作者": "西浦太仓OmniX",
+    "版本": "7458c3af25267e86d58672c5743819e0010c5b59",
+    "本地归档": "西浦太仓OmniX/SirinEmbedOS/Board/OMNICTL2_3.ioc",
+    "字节": 52208,
+    "SHA256": "0362cfc77c2ffaea5cb21e884604c5909576212bac222ec67f609ff136bed3ea",
+    "来源": "https://github.com/MiSAKASiRiN/SirinEmbedOS/blob/7458c3af25267e86d58672c5743819e0010c5b59/Board/OMNICTL2_3.ioc",
+    "许可与下载": "MPL-2.0；第三方组件另见仓库声明。"
+  },
+  {
+    "作者": "西浦太仓OmniX",
+    "版本": "7458c3af25267e86d58672c5743819e0010c5b59",
+    "本地归档": "西浦太仓OmniX/SirinEmbedOS/Source/Devices/NOR/nor.c",
+    "字节": 8523,
+    "SHA256": "c8f3a9e1e09fd6c2bc64a486f575f14935287b2a607a8c5b432a93e5ff3b83a2",
+    "来源": "https://github.com/MiSAKASiRiN/SirinEmbedOS/blob/7458c3af25267e86d58672c5743819e0010c5b59/Source/Devices/NOR/nor.c",
+    "许可与下载": "MPL-2.0；第三方组件另见仓库声明。"
+  },
+  {
+    "作者": "Pololu",
+    "版本": "3pi+32U4初版LCD控制板，4页",
+    "本地归档": "Pololu/lcd.pdf",
+    "字节": 584183,
+    "SHA256": "60b512d2955d03866f8e0b9c7cd0c1977b1ac4dd91535a3254e14795ad22f23c",
+    "来源": "https://www.pololu.com/file/0J1790/3pi-plus-32u4-control-board-schematic.pdf#page=1",
+    "许可与下载": "原图版权归Pololu，公开手册在线调用原厂PDF。"
+  },
+  {
+    "作者": "Texas Instruments",
+    "版本": "INA226",
+    "本地归档": "TI/INA226.pdf",
+    "字节": 1516957,
+    "SHA256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+    "来源": "https://www.ti.com/lit/ds/symlink/ina226.pdf",
+    "许可与下载": "原厂数据手册保留版权，在线链接。"
+  },
+  {
+    "作者": "Texas Instruments",
+    "版本": "LMR16006",
+    "本地归档": "TI/LMR16006.pdf",
+    "字节": 853090,
+    "SHA256": "6a7945205357cafb3ee494b0de099cc32ce1cb1fcd270d8b5c2e44490c098a2c",
+    "来源": "https://www.ti.com/lit/ds/symlink/lmr16006.pdf",
+    "许可与下载": "原厂数据手册保留版权，在线链接。"
+  },
+  {
+    "作者": "Texas Instruments",
+    "版本": "SN65HVD230",
+    "本地归档": "TI/SN65HVD230.pdf",
+    "字节": 812033,
+    "SHA256": "e98fc0c59168c035d7958111924dae7e21e46ab45bdfd6400aef048299d6d716",
+    "来源": "https://www.ti.com/lit/ds/symlink/sn65hvd230.pdf",
+    "许可与下载": "原厂数据手册保留版权，在线链接。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026详细开源文档",
+    "公开图件": "原图/pip-10.png",
+    "字节": 73175,
+    "SHA256": "a748a545e385625b7a6a164cad717c6fdcca0f2d8894b0719061d61727c4ec12",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "PDF内嵌原图，保留署名，CC BY-NC-SA 4.0。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026详细开源文档",
+    "公开图件": "原图/pip-11.png",
+    "字节": 24105,
+    "SHA256": "7e5678de11cb50c6d12b8f119008f07d635a716e1f361d0e8f95452fc90e21fc",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "PDF内嵌原图，保留署名，CC BY-NC-SA 4.0。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026详细开源文档",
+    "公开图件": "原图/pip-12.png",
+    "字节": 30874,
+    "SHA256": "9f6f032d6ce0d26fcaab5186c7e4778ca7dfae0a5cb839b27d989dc7c4cc63c1",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "PDF内嵌原图，保留署名，CC BY-NC-SA 4.0。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026详细开源文档",
+    "公开图件": "原图/pip-13.png",
+    "字节": 24490,
+    "SHA256": "fb74eb92850291e68fed9f8435ceae04b4deff723b9445f275c8d53e951052da",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "PDF内嵌原图，保留署名，CC BY-NC-SA 4.0。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026详细开源文档",
+    "公开图件": "原图/pip-19.png",
+    "字节": 117919,
+    "SHA256": "a7336d203195f888c33faa3cb1d9bbc22326c833192b66548139992c6b9d85c6",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "PDF内嵌原图，保留署名，CC BY-NC-SA 4.0。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026详细开源文档",
+    "公开图件": "原图/pip-23.png",
+    "字节": 452896,
+    "SHA256": "d7c908c56f57387795bba0e029978a16d85b2e775c9eb12af2ce1d5655bd5953",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "PDF内嵌原图，保留署名，CC BY-NC-SA 4.0。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026详细开源文档",
+    "公开图件": "原图/pip-8.png",
+    "字节": 26302,
+    "SHA256": "47d63d634b8a8657b929e3ef7fe3650618bf9e3f061219c0afed0e10aae5dd3a",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "PDF内嵌原图，保留署名，CC BY-NC-SA 4.0。"
+  },
+  {
+    "作者": "北京工业大学PIP战队",
+    "版本": "RM2026详细开源文档",
+    "公开图件": "原图/pip-9.png",
+    "字节": 20853,
+    "SHA256": "2459c1f1bb78abd9ad55b91b85ad65b53662c0e3a6f2eccd12990c3678c44a67",
+    "来源": "https://bbs.robomaster.com/article/1969272",
+    "许可与下载": "PDF内嵌原图，保留署名，CC BY-NC-SA 4.0。"
+  }
+]
