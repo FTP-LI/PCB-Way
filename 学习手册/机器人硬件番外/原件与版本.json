@@ -565,5 +565,32 @@
     "SHA256": "2459c1f1bb78abd9ad55b91b85ad65b53662c0e3a6f2eccd12990c3678c44a67",
     "来源": "https://bbs.robomaster.com/article/1969272",
     "许可与下载": "PDF内嵌原图，保留署名，CC BY-NC-SA 4.0。"
+  },
+  {
+    "作者": "常州市艾迈斯电子有限公司",
+    "版本": "XT30PW-F20.G.Y原厂规格书",
+    "本地归档": "AMASS/XT30PW-F20.G.Y/XT30PW-F20.G.Y.pdf",
+    "字节": 2227517,
+    "SHA256": "9531963641ba850e261f7f0d814116818a5f86ac2f799e55d7391f7400505d86",
+    "来源": "https://datasheet.lcsc.com/datasheet/pdf/8e4f5fbe132d96575dda54e56e670896.pdf",
+    "许可与下载": "原厂图纸保留版权，公开页面链接立创商城提供的PDF。"
+  },
+  {
+    "作者": "常州市艾迈斯电子有限公司",
+    "版本": "XT60PW-F原厂规格书",
+    "本地归档": "AMASS/XT60PW-F/XT60PW-F.pdf",
+    "字节": 2361656,
+    "SHA256": "e2ce3782550cae554d5eacbb50eb370c15a3498ef3f0da8cb7f827cc49dee890",
+    "来源": "https://datasheet.lcsc.com/datasheet/pdf/20ba05e2e8ffaa4dc0ee081e72884460.pdf",
+    "许可与下载": "原厂图纸保留版权，公开页面链接立创商城提供的PDF。"
+  },
+  {
+    "作者": "常州市艾迈斯电子有限公司",
+    "版本": "XT60PW-M原厂规格书",
+    "本地归档": "AMASS/XT60PW-M/XT60PW-M.pdf",
+    "字节": 2610337,
+    "SHA256": "4e04958c0b2b19e7b9ac339de51222ffa11bac660fd0327e53d571ed57f51dc0",
+    "来源": "https://datasheet.lcsc.com/datasheet/pdf/e258adf1ce44622bb05a5787d35fc0fa.pdf",
+    "许可与下载": "原厂图纸保留版权，公开页面链接立创商城提供的PDF。"
   }
 ]
