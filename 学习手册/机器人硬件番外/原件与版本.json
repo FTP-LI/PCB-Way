@@ -934,5 +934,113 @@
     "SHA256": "e481e62c4348b905a13bf1ba2acd4115aae821fc99c4bde7619b5cff610e08ac",
     "来源": "https://bbs-web-static.robomaster.com/5bcc6eeade5a481fa20a38bc84cd6d0d1755742344698/%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%2BHorizon%E6%88%98%E9%98%9F%2BRoboMaster%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88%281%29.pdf",
     "许可与下载": "社区公开附件；未核实另行转载许可，链接作者原件。"
+  },
+  {
+    "作者": "Radxa、Rockchip",
+    "版本": "00eb929841fd2231793b888c167594d14ae7b274",
+    "本地归档": "载板原件/vendor-rk3566-radxa-cm3-io.dts",
+    "字节": 9101,
+    "SHA256": "4123268f6f4abcb0b63bc4c11427f9164f99c83694dd9365ea864ee623afe6df",
+    "来源": "https://github.com/radxa/kernel/blob/00eb929841fd2231793b888c167594d14ae7b274/arch/arm64/boot/dts/rockchip/rk3566-radxa-cm3-io.dts",
+    "许可与下载": "GPL-2.0+或MIT；公开链接原件。"
+  },
+  {
+    "作者": "Radxa",
+    "版本": "bba8c5214481f607066fe2c227d1e9942daf19e2",
+    "本地归档": "载板原件/radxa-cm3-io-radxa-camera-8m-cam1.dts",
+    "字节": 3045,
+    "SHA256": "f7231c516c7112937b5b436849dbdea302ffb71d980ab8144284cac76a45520c",
+    "来源": "https://github.com/radxa/overlays/blob/bba8c5214481f607066fe2c227d1e9942daf19e2/arch/arm64/boot/dts/rockchip/overlays/radxa-cm3-io-radxa-camera-8m-cam1.dts",
+    "许可与下载": "仓库根许可GPL-2.0；公开链接原件。"
+  },
+  {
+    "作者": "Radxa内核上游贡献者",
+    "版本": "00eb929841fd2231793b888c167594d14ae7b274",
+    "本地归档": "载板原件/vendor-imx219.c",
+    "字节": 28870,
+    "SHA256": "9d8bb8b618d71da82688d27e0ab0bff21ded30579cc4f8b81bdb623e5cbed922",
+    "来源": "https://github.com/radxa/kernel/blob/00eb929841fd2231793b888c167594d14ae7b274/drivers/media/i2c/imx219.c",
+    "许可与下载": "见文件头及内核许可；公开链接原件。"
+  },
+  {
+    "作者": "Rockchip与Radxa内核贡献者",
+    "版本": "00eb929841fd2231793b888c167594d14ae7b274",
+    "本地归档": "载板原件/vendor-hw.c",
+    "字节": 30491,
+    "SHA256": "0c492d5a4f7bbd4b693d1de4970e1ab153de99c13ef49e792183668efad6b92b",
+    "来源": "https://github.com/radxa/kernel/blob/00eb929841fd2231793b888c167594d14ae7b274/drivers/media/platform/rockchip/isp/hw.c",
+    "许可与下载": "见文件头及内核许可；公开链接原件。"
+  },
+  {
+    "作者": "Rockchip与Radxa内核贡献者",
+    "版本": "00eb929841fd2231793b888c167594d14ae7b274",
+    "本地归档": "载板原件/vendor-capture.c",
+    "字节": 51433,
+    "SHA256": "f36d4acd143d8826dc02cf49cc7aab417c2ed54a99d8a7623b5785cccf834f5b",
+    "来源": "https://github.com/radxa/kernel/blob/00eb929841fd2231793b888c167594d14ae7b274/drivers/media/platform/rockchip/isp/capture.c",
+    "许可与下载": "见文件头及内核许可；公开链接原件。"
+  },
+  {
+    "作者": "Rockchip与Radxa内核贡献者",
+    "版本": "00eb929841fd2231793b888c167594d14ae7b274",
+    "本地归档": "载板原件/vendor-capture_v21.c",
+    "字节": 57095,
+    "SHA256": "fe1aebd03ecadffcc86b31b44670f4efc550f27677dee022242ce88ebf636f8d",
+    "来源": "https://github.com/radxa/kernel/blob/00eb929841fd2231793b888c167594d14ae7b274/drivers/media/platform/rockchip/isp/capture_v21.c",
+    "许可与下载": "见文件头及内核许可；公开链接原件。"
+  },
+  {
+    "作者": "Rockchip",
+    "版本": "00eb929841fd2231793b888c167594d14ae7b274",
+    "本地归档": "载板原件/vendor-rk3568.dtsi",
+    "字节": 102385,
+    "SHA256": "0290b1014b12fa0308e15e571bc10ff54f2fa5da2000598d7a9d2c95541e9b4b",
+    "来源": "https://github.com/radxa/kernel/blob/00eb929841fd2231793b888c167594d14ae7b274/arch/arm64/boot/dts/rockchip/rk3568.dtsi",
+    "许可与下载": "见文件头双许可证；公开链接原件。"
+  },
+  {
+    "作者": "U-Boot项目",
+    "版本": "v2025.01",
+    "本地归档": "载板原件/radxa-cm3-io-rk3566_defconfig",
+    "字节": 1848,
+    "SHA256": "221f705b6b3f98bfa3e503cb6ebae46c037da5316c86a671fc774a824df7ad7e",
+    "来源": "https://github.com/u-boot/u-boot/blob/v2025.01/configs/radxa-cm3-io-rk3566_defconfig",
+    "许可与下载": "按U-Boot项目许可；公开链接原件。"
+  },
+  {
+    "作者": "Radxa与Amarula Solutions",
+    "版本": "v6.12",
+    "本地归档": "载板原件/rk3566-radxa-cm3-io.dts",
+    "字节": 5787,
+    "SHA256": "0872025bd5d9f966536245f805a13f658bcfc2100d0fcfb710935b9ccd2f78f7",
+    "来源": "https://github.com/torvalds/linux/blob/v6.12/arch/arm64/boot/dts/rockchip/rk3566-radxa-cm3-io.dts",
+    "许可与下载": "GPL-2.0+或MIT；公开链接原件。"
+  },
+  {
+    "作者": "Innovoltic Technologies",
+    "版本": "ddc3c50ade775ea3e9732760fce005d33c2ef844",
+    "本地归档": "载板原件/镜像原件/board/radxa/cm3-io/boot/extlinux.conf",
+    "字节": 1052,
+    "SHA256": "7b6bb0f713b32bff75bc6d38c3732de4c179d6c3e67f34ac5214a65dccfbcfef",
+    "来源": "https://github.com/Innovoltic-Technologies/radxa-cm3-ubuntu-server/blob/ddc3c50ade775ea3e9732760fce005d33c2ef844/board/radxa/cm3-io/boot/extlinux.conf",
+    "许可与下载": "仓库根许可MIT；公开链接原件。"
+  },
+  {
+    "作者": "Innovoltic Technologies",
+    "版本": "ddc3c50ade775ea3e9732760fce005d33c2ef844",
+    "本地归档": "载板原件/镜像原件/tests/uart.md",
+    "字节": 253,
+    "SHA256": "c8f378cd25987b5d1c6200ddfec129fa5ffe692807a8f4f0371b29b392b33408",
+    "来源": "https://github.com/Innovoltic-Technologies/radxa-cm3-ubuntu-server/blob/ddc3c50ade775ea3e9732760fce005d33c2ef844/tests/uart.md",
+    "许可与下载": "仓库根许可MIT；公开链接原件。"
+  },
+  {
+    "作者": "Radxa",
+    "版本": "CM3 IO Board V1.360",
+    "本地归档": "载板原件/radxa_cm3_io_board_v1360_schematic.pdf",
+    "字节": 852798,
+    "SHA256": "4b5f5f9f5cc6d86db0cf561aae1e9e79a6c323e8324149c9d10bd1762955be1e",
+    "来源": "https://raw.githubusercontent.com/radxa/radxa-som-projects/cf5a4b1984fb4321233d2439320bcaea05af4817/cm3/radxa-cm3-io-board-v1360/radxa_cm3_io_board_v1360_schematic.pdf",
+    "许可与下载": "本站链接原厂矢量图；沿用主线已有的两张标注图。"
   }
 ]
