@@ -1,1 +1,18 @@
 .hardware{box-sizing:border-box;width:min(100%,58rem);margin:auto;padding:1rem clamp(1rem,4vw,3rem) 4rem;line-height:1.75}.hardware h1{line-height:1.2}.hardware section{margin-block:2rem}.hardware nav{display:flex;gap:.5rem 1.4rem;flex-wrap:wrap}.hardware figure{margin:1rem 0}.hardware img{max-width:100%;height:auto;display:block;background:white}.hardware figcaption{font-size:.9rem}.hardware a,.hardware summary{overflow-wrap:anywhere}.hardware summary{cursor:pointer}.hardware details{padding:.7rem 1rem;background:var(--surface)}.hardware pre{overflow:auto;max-width:100%;font-size:.88rem}.hardware footer{margin-top:2rem;border-top:1px solid var(--line)}
+/* Handbook hierarchy and source references */
+.hardware.course{width:min(100%,57rem)}
+.hardware.course header{border-block-end:2px solid var(--line);padding-block-end:.75rem}
+.hardware.course h1{font-family:"Noto Serif SC","Songti SC",SimSun,serif;font-size:clamp(1.8rem,4vw,2.7rem)}
+.hardware.course .course-index{margin-block:1.4rem}
+.course-index ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:.35rem 2rem;margin:0;padding-inline-start:1.6rem}
+.hardware.course section{scroll-margin-block-start:1.4rem;border-block-start:1px solid var(--line);margin:1.4rem 0;padding-block:.2rem}
+.hardware.course section h2{margin-block:1rem .5rem;font-size:1.4rem}
+.hardware.course h3{font-size:1.05rem;margin:.65rem 0}
+.hardware .evidence{border-inline-start:2px solid var(--link);padding-inline-start:.85rem;font-size:.94rem}
+.hardware details+details{margin-top:.45rem}
+.hardware li+li{margin-block-start:.35em}
+@media(max-width:38rem){.course-index ol{grid-template-columns:1fr}.hardware.course nav{gap:.4rem 1rem}.hardware.course section{margin-block:1.1rem}}
+.hardware.course h1{text-wrap:balance}
+.hardware .reader-bar label{white-space:nowrap}
+.hardware .reading-nav{border-block:1px solid var(--line);padding:.6rem 0;margin:1rem 0}
+@media(min-width:22rem) and (max-width:38rem){.course-index ol{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.8rem;font-size:.94rem}}

@@ -808,5 +808,131 @@
     "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/SCH_InfiniteCap_Control_Ver1.1_2026-07-25.pdf",
     "许可与下载": "CC BY-NC-SA 4.0；保留原版PDF，PNG为控制板局部裁切。",
     "公开图件": "原图/linkzap-icap-a.png"
+  },
+  {
+    "作者": "Arducam",
+    "版本": "e3347e20e03ece81c1afaf28e0a2f1e273e4937d",
+    "本地归档": "ArduCAM/原厂采集/README.md",
+    "字节": 9710,
+    "SHA256": "548c047294419306701342ff6f305abd272599720bc00f8094b9fe49a9c562f1",
+    "来源": "https://github.com/ArduCAM/RPI-Pico-Cam/blob/e3347e20e03ece81c1afaf28e0a2f1e273e4937d/README.md",
+    "许可与下载": "公开仓库；该提交根目录未列许可文件。本站链接原件。"
+  },
+  {
+    "作者": "Arducam",
+    "版本": "e3347e20e03ece81c1afaf28e0a2f1e273e4937d",
+    "本地归档": "ArduCAM/原厂采集/rp2040_hm01b0/arducam/arducam.c",
+    "字节": 7984,
+    "SHA256": "3f780aadc6a110ce0b9b8bdac42c8c238c7cb0540d62378d14a5b500e9f3d2da",
+    "来源": "https://github.com/ArduCAM/RPI-Pico-Cam/blob/e3347e20e03ece81c1afaf28e0a2f1e273e4937d/rp2040_hm01b0/arducam/arducam.c",
+    "许可与下载": "公开仓库；该提交根目录未列许可文件。本站链接原件。"
+  },
+  {
+    "作者": "Arducam",
+    "版本": "e3347e20e03ece81c1afaf28e0a2f1e273e4937d",
+    "本地归档": "ArduCAM/原厂采集/rp2040_hm01b0/arducam/hm01b0_init.h",
+    "字节": 1876,
+    "SHA256": "347e9c25d99602d3a6bbe1d0dd68ba1195ed1bd2b0ab83352d08670260845b7a",
+    "来源": "https://github.com/ArduCAM/RPI-Pico-Cam/blob/e3347e20e03ece81c1afaf28e0a2f1e273e4937d/rp2040_hm01b0/arducam/hm01b0_init.h",
+    "许可与下载": "公开仓库；该提交根目录未列许可文件。本站链接原件。"
+  },
+  {
+    "作者": "Arducam",
+    "版本": "e3347e20e03ece81c1afaf28e0a2f1e273e4937d",
+    "本地归档": "ArduCAM/原厂采集/rp2040_hm01b0/image.pio",
+    "字节": 567,
+    "SHA256": "853e707e4b25c52340fe87e8258df10f935d3f434b74b83e19aebfa6c48a3389",
+    "来源": "https://github.com/ArduCAM/RPI-Pico-Cam/blob/e3347e20e03ece81c1afaf28e0a2f1e273e4937d/rp2040_hm01b0/image.pio",
+    "许可与下载": "公开仓库；该提交根目录未列许可文件。本站链接原件。"
+  },
+  {
+    "作者": "Arducam",
+    "版本": "e3347e20e03ece81c1afaf28e0a2f1e273e4937d",
+    "本地归档": "ArduCAM/原厂采集/rp2040_hm01b0/main.c",
+    "字节": 1426,
+    "SHA256": "b215495d76fa752f3270785aeb56bdbed093c1647c22769c1dd0e2dfa729d288",
+    "来源": "https://github.com/ArduCAM/RPI-Pico-Cam/blob/e3347e20e03ece81c1afaf28e0a2f1e273e4937d/rp2040_hm01b0/main.c",
+    "许可与下载": "公开仓库；该提交根目录未列许可文件。本站链接原件。"
+  },
+  {
+    "作者": "西浦太仓OmniX战队Sirin",
+    "版本": "7458c3af25267e86d58672c5743819e0010c5b59",
+    "本地归档": "西浦太仓OmniX/SirinEmbedOS/Tools/CmdLineTool/src/srneos/usb.py",
+    "字节": 11856,
+    "SHA256": "05fcfbdd8bb63927911b72cda9ffe88499043709207f51b5abc1c01d3cebacc1",
+    "来源": "https://github.com/MiSAKASiRiN/SirinEmbedOS/blob/7458c3af25267e86d58672c5743819e0010c5b59/Tools/CmdLineTool/src/srneos/usb.py",
+    "许可与下载": "仓库根许可MPL-2.0；本站链接固定提交。"
+  },
+  {
+    "作者": "西浦太仓OmniX战队Sirin",
+    "版本": "7458c3af25267e86d58672c5743819e0010c5b59",
+    "本地归档": "西浦太仓OmniX/SirinEmbedOS/Source/Services/USB/usbd_cdc_acm_if.c",
+    "字节": 9840,
+    "SHA256": "3cf9f3febcd6af4c387b3ea582ce2a4c70dac78aaefa6da2a096006459171082",
+    "来源": "https://github.com/MiSAKASiRiN/SirinEmbedOS/blob/7458c3af25267e86d58672c5743819e0010c5b59/Source/Services/USB/usbd_cdc_acm_if.c",
+    "许可与下载": "仓库根许可MPL-2.0；本站链接固定提交。"
+  },
+  {
+    "作者": "西浦太仓OmniX战队Sirin",
+    "版本": "7458c3af25267e86d58672c5743819e0010c5b59",
+    "本地归档": "西浦太仓OmniX/SirinEmbedOS/Source/Services/Logging/DebugPort.c",
+    "字节": 11809,
+    "SHA256": "f748ef9eb244282c70439272fd6c673c251786cbd4beb040b6cd5199b747bbc0",
+    "来源": "https://github.com/MiSAKASiRiN/SirinEmbedOS/blob/7458c3af25267e86d58672c5743819e0010c5b59/Source/Services/Logging/DebugPort.c",
+    "许可与下载": "仓库根许可MPL-2.0；本站链接固定提交。"
+  },
+  {
+    "作者": "西浦太仓OmniX战队Sirin",
+    "版本": "7458c3af25267e86d58672c5743819e0010c5b59",
+    "本地归档": "西浦太仓OmniX/SirinEmbedOS/Source/Services/SirinLink/Codec/Link.c",
+    "字节": 59574,
+    "SHA256": "e8495c6b1de5a300f75c7e15b1ec3bdc6ed743132f380c7158289854e3272f12",
+    "来源": "https://github.com/MiSAKASiRiN/SirinEmbedOS/blob/7458c3af25267e86d58672c5743819e0010c5b59/Source/Services/SirinLink/Codec/Link.c",
+    "许可与下载": "仓库根许可MPL-2.0；本站链接固定提交。"
+  },
+  {
+    "作者": "西浦太仓OmniX战队Sirin",
+    "版本": "7458c3af25267e86d58672c5743819e0010c5b59",
+    "本地归档": "西浦太仓OmniX/SirinEmbedOS/Source/Services/Blackbox/blackbox.c",
+    "字节": 11266,
+    "SHA256": "83701d1b06e99240d5dca3491aa9ce8053060b12d6865bfbadd793346b52f02d",
+    "来源": "https://github.com/MiSAKASiRiN/SirinEmbedOS/blob/7458c3af25267e86d58672c5743819e0010c5b59/Source/Services/Blackbox/blackbox.c",
+    "许可与下载": "仓库根许可MPL-2.0；本站链接固定提交。"
+  },
+  {
+    "作者": "西浦太仓OmniX战队Sirin",
+    "版本": "7458c3af25267e86d58672c5743819e0010c5b59",
+    "本地归档": "西浦太仓OmniX/SirinEmbedOS/Source/Services/Blackbox/blackbox_ring.c",
+    "字节": 17974,
+    "SHA256": "1e0ab7cc216e99f3d2ec7507d3e61ad23488e22902bd6a571a83dc8590f442a1",
+    "来源": "https://github.com/MiSAKASiRiN/SirinEmbedOS/blob/7458c3af25267e86d58672c5743819e0010c5b59/Source/Services/Blackbox/blackbox_ring.c",
+    "许可与下载": "仓库根许可MPL-2.0；本站链接固定提交。"
+  },
+  {
+    "作者": "西浦太仓OmniX战队Sirin",
+    "版本": "7458c3af25267e86d58672c5743819e0010c5b59",
+    "本地归档": "西浦太仓OmniX/SirinEmbedOS/Include/SirinEmbedOS/Services/Blackbox.h",
+    "字节": 3948,
+    "SHA256": "0873ffc2cc96cc3f0e88a04299fad81913ecf7058be073d5102b04a71e0deb30",
+    "来源": "https://github.com/MiSAKASiRiN/SirinEmbedOS/blob/7458c3af25267e86d58672c5743819e0010c5b59/Include/SirinEmbedOS/Services/Blackbox.h",
+    "许可与下载": "仓库根许可MPL-2.0；本站链接固定提交。"
+  },
+  {
+    "作者": "DJI RoboMaster",
+    "版本": "2020年英文用户手册",
+    "本地归档": "大疆RoboMaster/TypeC.pdf",
+    "字节": 1804493,
+    "SHA256": "2f94ecd8558a065c90b56741047c2b5f3d363323e4973d27a0f526a9651603ef",
+    "来源": "https://rm-static.djicdn.com/tem/35228/RoboMaster%20Development%20Board%20Type%20C%20User%20Manual.pdf",
+    "许可与下载": "原厂版权所有；在线跳转至原厂PDF。"
+  },
+  {
+    "作者": "Horizon战队",
+    "版本": "工程机器人技术方案，第34页",
+    "本地归档": "Horizon工程机器人技术方案.pdf",
+    "字节": 7880654,
+    "SHA256": "e481e62c4348b905a13bf1ba2acd4115aae821fc99c4bde7619b5cff610e08ac",
+    "来源": "https://bbs-web-static.robomaster.com/5bcc6eeade5a481fa20a38bc84cd6d0d1755742344698/%E5%B7%A5%E7%A8%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%2BHorizon%E6%88%98%E9%98%9F%2BRoboMaster%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88%281%29.pdf",
+    "许可与下载": "社区公开附件；未核实另行转载许可，链接作者原件。"
   }
 ]
