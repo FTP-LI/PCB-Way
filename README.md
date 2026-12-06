@@ -15,3 +15,5 @@
 | RK3566与RK3588 | [TI回流路径](https://www.ti.com/en-us/design-development/educational-resources/video/6307562268112) → [RK3588字节分组](https://www.bilibili.com/video/BV1nP411h7zp/?p=13) → [Altium中国差分等长直播回放](https://www.bilibili.com/video/BV1kb4y1T7ts/) | 对照RK3566-devkit的A通道与SuperPixel六层板的DQ、DQS和地孔 |
 
 [视频课程与逐章观看顺序](学习手册/视频课程与逐章观看顺序.html)收录分集目录、时间点和选购说明。[硬件设计指南与逐章阅读索引](学习手册/硬件设计指南与逐章阅读索引.html)可查适用芯片与PDF页序。[公开资料清单](资料归档/公开资料清单.json)记录来源与本地归档件的SHA-256。H7MS-Core-A1本机工程、审阅PDF和分析笔记仅在持有原件的本地工程中使用。
+
+全书各模块的主要目标、阅读顺序和自查题见[全书模块与学习目标](学习手册/全书模块与学习目标.html)。
