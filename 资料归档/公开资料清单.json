@@ -3040,5 +3040,23 @@
     "kind": "可编辑工程",
     "sha256": "b5f7d796e9fac035c22b02173b13574ce46aed62a7892b877ff5d56d123bc4e2",
     "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OpenCR-Firmware/turtlebot3_motor_driver.h",
+    "title": "ROBOTIS TurtleBot3 驱动常量与轮端地址",
+    "source": "https://github.com/ROBOTIS-GIT/OpenCR/blob/68ec75d8a400949580ecf263e0105ea9743b878e/arduino/opencr_arduino/opencr/libraries/turtlebot3/include/turtlebot3/turtlebot3_motor_driver.h",
+    "note": "OpenCR库turtlebot3驱动，按提交68ec75d核对。",
+    "kind": "固件源文件",
+    "sha256": "5df7b6d0e6c46a3b943c83eac0a3fae9b6e56a322c5e3c6aa68ab37d9f8a3a80",
+    "folder": "RoboMaster与测量工程"
+  },
+  {
+    "path": "资料归档/RoboMaster与测量工程/精选原件/OpenCR-Firmware/turtlebot3_motor_driver.cpp",
+    "title": "ROBOTIS TurtleBot3 轮端同步读取实现",
+    "source": "https://github.com/ROBOTIS-GIT/OpenCR/blob/68ec75d8a400949580ecf263e0105ea9743b878e/arduino/opencr_arduino/opencr/libraries/turtlebot3/src/turtlebot3/turtlebot3_motor_driver.cpp",
+    "note": "OpenCR库turtlebot3驱动，按提交68ec75d核对。",
+    "kind": "固件源文件",
+    "sha256": "f06f8599ddfe4291af39c0232b28efb0aa4353fe781e5ceb098f51afb70231b7",
+    "folder": "RoboMaster与测量工程"
   }
 ]
