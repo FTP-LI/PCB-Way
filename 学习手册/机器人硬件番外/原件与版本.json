@@ -1276,5 +1276,50 @@
     "SHA256": "4c40244fe98416390ce6ac63a50cb67ac2747a4a113a546f524b991bcf3c110b",
     "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/motor.cpp",
     "许可与下载": "MIT，由作者仓库公开下载。"
+  },
+  {
+    "作者": "ODrive Robotics",
+    "版本": "a308314ed2ca613164b81e7bbdfacc53cd1859ff",
+    "本地归档": "ODrive/fast24.elf",
+    "字节": 6441836,
+    "SHA256": "e857605e78df43f867f55bae2e80273b6a8cafec49f9a79929484fdf6df30c12",
+    "来源": "https://github.com/odriverobotics/ODrive/releases/download/fw-v0.5.6/ODriveFirmware_v3.5-24V.elf",
+    "许可与下载": "作者公开仓库与发布附件；硬件和固件分别参见对应仓库许可，固件内含第三方组件。"
+  },
+  {
+    "作者": "ODrive Robotics",
+    "版本": "a308314ed2ca613164b81e7bbdfacc53cd1859ff",
+    "本地归档": "ODrive/fast48.elf",
+    "字节": 6441844,
+    "SHA256": "89782e9633fba57eeed9a8cc2fbf6ff984778b51cf42438c439a10a111d1d316",
+    "来源": "https://github.com/odriverobotics/ODrive/releases/download/fw-v0.5.6/ODriveFirmware_v3.5-48V.elf",
+    "许可与下载": "作者公开仓库与发布附件；硬件和固件分别参见对应仓库许可，固件内含第三方组件。"
+  },
+  {
+    "作者": "ODrive Robotics",
+    "版本": "079f30ac58f193226fcc552e4d6ba24553027ee1",
+    "本地归档": "ODrive/two_ax_PCB.PrjPcb",
+    "字节": 275609,
+    "SHA256": "1ae9c15c5fc5f9cbce403a7c5bdbe0dda1ab99901744cc3525eba00febed2e74",
+    "来源": "https://github.com/odriverobotics/ODriveHardware/blob/079f30ac58f193226fcc552e4d6ba24553027ee1/v3/two_ax_PCB.PrjPcb",
+    "许可与下载": "作者公开仓库与发布附件；硬件和固件分别参见对应仓库许可，固件内含第三方组件。"
+  },
+  {
+    "作者": "ODrive Robotics",
+    "版本": "a308314ed2ca613164b81e7bbdfacc53cd1859ff",
+    "本地归档": "ODrive/verified/Firmware/Board/v3/Inc/board.h",
+    "字节": 4274,
+    "SHA256": "3da115764404b949d2f63cec046f123190e7dd1ccab60b7c55c17fd3f271cdcb",
+    "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/Board/v3/Inc/board.h",
+    "许可与下载": "作者公开仓库与发布附件；硬件和固件分别参见对应仓库许可，固件内含第三方组件。"
+  },
+  {
+    "作者": "ODrive Robotics",
+    "版本": "a308314ed2ca613164b81e7bbdfacc53cd1859ff",
+    "本地归档": "ODrive/verified/Firmware/MotorControl/low_level.cpp",
+    "字节": 15150,
+    "SHA256": "d690dbc0e3a69420e8b072b4921f5f728b3c8dac402db8b6275e6f8358d04c73",
+    "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/low_level.cpp",
+    "许可与下载": "作者公开仓库与发布附件；硬件和固件分别参见对应仓库许可，固件内含第三方组件。"
   }
 ]

@@ -1,0 +1,74 @@
+[
+  {
+    "target": "v3.5-24V",
+    "release_bytes": 6441836,
+    "build_bytes": 6441836,
+    "release_sha256": "e857605e78df43f867f55bae2e80273b6a8cafec49f9a79929484fdf6df30c12",
+    "build_sha256": "e857605e78df43f867f55bae2e80273b6a8cafec49f9a79929484fdf6df30c12",
+    "elf_different_bytes": 0,
+    "first_elf_offset": null,
+    "release_load_segments": [
+      [
+        "0x8000000",
+        319880
+      ],
+      [
+        "0x804e188",
+        4000
+      ]
+    ],
+    "build_load_segments": [
+      [
+        "0x8000000",
+        319880
+      ],
+      [
+        "0x804e188",
+        4000
+      ]
+    ],
+    "release_flash_bytes": 323880,
+    "build_flash_bytes": 323880,
+    "flash_different_addresses": 0,
+    "first_flash_address": null,
+    "release_flash_sha256": "5f1e3c8415c9e06aafddbcfd3915837f56fb91a037f83982e985daa267056028",
+    "build_flash_sha256": "5f1e3c8415c9e06aafddbcfd3915837f56fb91a037f83982e985daa267056028",
+    "different_sections": {}
+  },
+  {
+    "target": "v3.5-48V",
+    "release_bytes": 6441844,
+    "build_bytes": 6441844,
+    "release_sha256": "89782e9633fba57eeed9a8cc2fbf6ff984778b51cf42438c439a10a111d1d316",
+    "build_sha256": "89782e9633fba57eeed9a8cc2fbf6ff984778b51cf42438c439a10a111d1d316",
+    "elf_different_bytes": 0,
+    "first_elf_offset": null,
+    "release_load_segments": [
+      [
+        "0x8000000",
+        319880
+      ],
+      [
+        "0x804e188",
+        4000
+      ]
+    ],
+    "build_load_segments": [
+      [
+        "0x8000000",
+        319880
+      ],
+      [
+        "0x804e188",
+        4000
+      ]
+    ],
+    "release_flash_bytes": 323880,
+    "build_flash_bytes": 323880,
+    "flash_different_addresses": 0,
+    "first_flash_address": null,
+    "release_flash_sha256": "a038198167b13dfbf102534e3364a1666efe35024f086de77665893dbe8d6249",
+    "build_flash_sha256": "a038198167b13dfbf102534e3364a1666efe35024f086de77665893dbe8d6249",
+    "different_sections": {}
+  }
+]
