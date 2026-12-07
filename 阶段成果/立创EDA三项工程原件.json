@@ -1,0 +1,299 @@
+[
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_V2，对照H743IIT6_V1",
+    "归档文件": "lixidixi.html",
+    "来源": "https://oshwhub.com/lixidixi/stm32h743iit6-development-board",
+    "SHA256": "677ff0e7dc860135acf59d09da917a99494dc93554ae111a63134fb42b843ef2",
+    "字节": 142738,
+    "授权与限制": "CC BY-SA 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_V2，对照H743IIT6_V1",
+    "归档文件": "lixidixi-project.json",
+    "来源": "https://oshwhub.com/api/project/fb69440507694b00b6bd4710faa38021",
+    "SHA256": "dc8448c1c32d8f16bd1365998691990efa509f631c3f23d9ad3ec3f5ecebf67c",
+    "字节": 11407,
+    "授权与限制": "CC BY-SA 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_V2，对照H743IIT6_V1",
+    "归档文件": "lixidixi/proImages.json",
+    "来源": "https://oshwhub.com/api/project/fb69440507694b00b6bd4710faa38021/proImages",
+    "SHA256": "e765887703fca4c389347ed33dc8e5b3b6907727225db86050c899c94333c90b",
+    "字节": 37907,
+    "授权与限制": "CC BY-SA 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_V2，对照H743IIT6_V1",
+    "归档文件": "lixidixi/V2 BOM.xlsx",
+    "来源": "https://image.lceda.cn/attachments/2024/2/h1NHXmU9FvMVZ5VRXG5Qpoch1tgjPZDFAqK9e48U.bin",
+    "SHA256": "6e306a08d7209e05b84fa3b46d2b41e4cf0c02ad8c6a74e68c06a057bbaae8ce",
+    "字节": 13225,
+    "授权与限制": "CC BY-SA 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_V2，对照H743IIT6_V1",
+    "归档文件": "lixidixi/H743IIT6 IO.xlsx",
+    "来源": "https://image.lceda.cn/attachments/2024/2/C8ZQsAQWBRCFrF67YK01atoucawN0h9CRQoxfuts.bin",
+    "SHA256": "c92440c6d74e455135096cea6221411ec664be8228fd6c62df564f4bb204392e",
+    "字节": 14846,
+    "授权与限制": "CC BY-SA 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_V2，对照H743IIT6_V1",
+    "归档文件": "lixidixi/H743IIT6_PORT1.rar",
+    "来源": "https://image.lceda.cn/attachments/2024/2/mAkDE3mDiWoy5IqjEZ9b5yrI7tSBMUSiCjDT4PPp.rar",
+    "SHA256": "40c20e9a3d4c89bed5a232195f6a985022fd240fd0bdb1235391fdb6ed25e61a",
+    "字节": 7356257,
+    "授权与限制": "CC BY-SA 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_V2，对照H743IIT6_V1",
+    "归档文件": "lixidixi/H743IIT6_PORT2.rar",
+    "来源": "https://image.lceda.cn/attachments/2024/2/epT0LNfgPy7Q81LQynG1YcmMiZL0iatoUXx7Gpjs.rar",
+    "SHA256": "b20616ba947b018a02a7c7cf51479787c25a26063287b283354bb98254d92173",
+    "字节": 34594049,
+    "授权与限制": "CC BY-SA 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_V2，对照H743IIT6_V1",
+    "归档文件": "lixidixi/H743IIT6_PORT3.rar",
+    "来源": "https://image.lceda.cn/attachments/2024/2/3un1qwmSOEEisyA75jGI5taXFcZE4N0utw2FOO8o.rar",
+    "SHA256": "41e93554e1ecec0470bb429e3a50a8335b3809b494300366b9ad064eb01fa10f",
+    "字节": 43980945,
+    "授权与限制": "CC BY-SA 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_V2，对照H743IIT6_V1",
+    "归档文件": "lixidixi/STM32H743IIT6 V2.0工程文件.7z",
+    "来源": "https://image.lceda.cn/oshwhub/project/attachments/a5fc013e164947dea56a3f3c3ca99053.7z",
+    "SHA256": "cb140a3f4f21f867664087c9d3f1443581d8438162b3990630f64414832f1dba",
+    "字节": 6111059,
+    "授权与限制": "CC BY-SA 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_V2，对照H743IIT6_V1",
+    "归档文件": "lixidixi/H743IIT6_V2-PCB2.webp",
+    "来源": "https://image-pro.lceda.cn/pullimages/2a7d2ddbd029413f8594768b43e5fb6a.webp",
+    "SHA256": "b7aaa3a8da2cec639e111d4f3c29d525865e64c15f77ce961a65cd571ebcde60",
+    "字节": 201002,
+    "授权与限制": "CC BY-SA 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "greentor",
+    "版本": "核心板和底板，原理图图框V1.0",
+    "归档文件": "greentor.html",
+    "来源": "https://oshwhub.com/greentor/stm32h743iit6",
+    "SHA256": "e6b1a3c6836511e008bfe65bf26356b7b44deb24111c15f1481d260e983c9e00",
+    "字节": 133047,
+    "授权与限制": "LGPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "greentor",
+    "版本": "核心板和底板，原理图图框V1.0",
+    "归档文件": "greentor-project.json",
+    "来源": "https://oshwhub.com/api/project/5efde91c6063463b95f7506355285b3a",
+    "SHA256": "d89796e209401db4473b7ea3b743e9216943e4e20a069b694526aaff295b4fff",
+    "字节": 5073,
+    "授权与限制": "LGPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "greentor",
+    "版本": "核心板和底板，原理图图框V1.0",
+    "归档文件": "greentor/proImages.json",
+    "来源": "https://oshwhub.com/api/project/5efde91c6063463b95f7506355285b3a/proImages",
+    "SHA256": "de2ee50d3898430b6bf411be30cf3b6f124cbf9b6c5f30e288abbec1cd283291",
+    "字节": 29750,
+    "授权与限制": "LGPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "greentor",
+    "版本": "核心板和底板，原理图图框V1.0",
+    "归档文件": "greentor/DAPLink.hex",
+    "来源": "https://image.lceda.cn/oshwhub/project/attachments/519ab0f793044c069203108390dfd273.hex",
+    "SHA256": "39e8f925f377b7ad6168748b952a7be84ae94fd4c18ddadef6a029702d5294c2",
+    "字节": 70832,
+    "授权与限制": "LGPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "greentor",
+    "版本": "核心板和底板，原理图图框V1.0",
+    "归档文件": "greentor-2.png",
+    "来源": "https://image.lceda.cn/oshwhub/3a65e0e859dd41f89015fc03270815ca.png",
+    "SHA256": "b4ff047396d87fd071ee4a78a1c7f672a0ccf34eea3243636744fdbbb0dba420",
+    "字节": 52273,
+    "授权与限制": "LGPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "greentor",
+    "版本": "核心板和底板，原理图图框V1.0",
+    "归档文件": "greentor/核心板-sch.webp",
+    "来源": "https://image-pro.lceda.cn/pullimages/7aad774c54ac401cb7580f690eb91a35.webp",
+    "SHA256": "b2a90ff83383620204d9b0f843a6da5f3efa9de8da280c1c36519b43126896a8",
+    "字节": 300500,
+    "授权与限制": "LGPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "greentor",
+    "版本": "核心板和底板，原理图图框V1.0",
+    "归档文件": "greentor/底板-sch.webp",
+    "来源": "https://image-pro.lceda.cn/pullimages/c48b3edc0dac401c9bae6b3c135c8961.webp",
+    "SHA256": "0695d9c35c280e73d46ba52de4927cf15ee9b0e9ab10da8212379564415c5a5b",
+    "字节": 96986,
+    "授权与限制": "LGPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "greentor",
+    "版本": "核心板和底板，原理图图框V1.0",
+    "归档文件": "greentor/底板-底板.webp",
+    "来源": "https://image-pro.lceda.cn/pullimages/362780f001e049c6adbb1a3706787c12.webp",
+    "SHA256": "3988ebc2cb7074a91527334c4844b653d3935091c6ee90e718792922c89da18f",
+    "字节": 75742,
+    "授权与限制": "LGPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "XIVN1987",
+    "版本": "2614f93b2f43044c6cbc4d5834bf311052ec390d",
+    "归档文件": "greentor/main.c",
+    "来源": "https://github.com/XIVN1987/DAPLink/blob/2614f93b2f43044c6cbc4d5834bf311052ec390d/CH32V203/src/main.c",
+    "SHA256": "637e418d5477573ced2749548e6d39e69a0bd76bc6fa5cadda08f3439bb8904f",
+    "字节": 4262,
+    "授权与限制": "上游公开源码，仅链接。作者附件另归档。"
+  },
+  {
+    "作者": "XIVN1987",
+    "版本": "2614f93b2f43044c6cbc4d5834bf311052ec390d",
+    "归档文件": "greentor/usb_istr.c",
+    "来源": "https://github.com/XIVN1987/DAPLink/blob/2614f93b2f43044c6cbc4d5834bf311052ec390d/CH32V203/src/USBUsr/usb_istr.c",
+    "SHA256": "c14b01c95e5c3154bc7ea0c1ed2fcb24d50781cc7e29801bd650f02f9555df1a",
+    "字节": 7478,
+    "授权与限制": "上游公开源码，仅链接。作者附件另归档。"
+  },
+  {
+    "作者": "XIVN1987",
+    "版本": "2614f93b2f43044c6cbc4d5834bf311052ec390d",
+    "归档文件": "greentor/vcom_serial.c",
+    "来源": "https://github.com/XIVN1987/DAPLink/blob/2614f93b2f43044c6cbc4d5834bf311052ec390d/CH32V203/src/vcom_serial.c",
+    "SHA256": "f5ea924f67813a6c5b3f8c7cbdc6ea7175bfa0dcb3c9eadeb333b27d2e9ae26f",
+    "字节": 6426,
+    "授权与限制": "上游公开源码，仅链接。作者附件另归档。"
+  },
+  {
+    "作者": "greentor",
+    "版本": "核心板和底板，原理图图框V1.0",
+    "归档文件": "greentor/核心板-核心板.webp",
+    "来源": "https://image-pro.lceda.cn/pullimages/56cefe2e5e724970a13aa7fb28b4afa5.webp",
+    "SHA256": "b2a90ff83383620204d9b0f843a6da5f3efa9de8da280c1c36519b43126896a8",
+    "字节": 300500,
+    "授权与限制": "LGPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "imrx",
+    "版本": "平台板型V0.3_1；Schematic1_3图框V1.0",
+    "归档文件": "imrx.html",
+    "来源": "https://oshwhub.com/imrx/rk3588-4-ceng-ce-shi-ban",
+    "SHA256": "fb9be3350a63cc68ba83957bc8e90702ce4613d9a137e838f3b8d2b042278525",
+    "字节": 126503,
+    "授权与限制": "GPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "imrx",
+    "版本": "平台板型V0.3_1；Schematic1_3图框V1.0",
+    "归档文件": "imrx-project.json",
+    "来源": "https://oshwhub.com/api/project/2e7f3e7e668e4568b491fc302f0fe1e7",
+    "SHA256": "c3bafff4fe6059e1786d1a8d4c800b5230f8acdd8d19ddd134f34487befb1c10",
+    "字节": 2366,
+    "授权与限制": "GPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "imrx",
+    "版本": "平台板型V0.3_1；Schematic1_3图框V1.0",
+    "归档文件": "imrx/proImages.json",
+    "来源": "https://oshwhub.com/api/project/2e7f3e7e668e4568b491fc302f0fe1e7/proImages",
+    "SHA256": "2ce6ae97dd0b5af96a597bcb2477a9c9c568bc62e75fdc720f54c5f819817fe1",
+    "字节": 24285,
+    "授权与限制": "GPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "imrx",
+    "版本": "平台板型V0.3_1；Schematic1_3图框V1.0",
+    "归档文件": "imrx/PMIC-sch.webp",
+    "来源": "https://image-pro.lceda.cn/projects/thumbs/0316625b94104720b73252ef6231291e.webp",
+    "SHA256": "06227b9bbbf18e6448f8737070f599318c0fd1487fa2e30e157151695176fe76",
+    "字节": 207944,
+    "授权与限制": "GPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "imrx",
+    "版本": "平台板型V0.3_1；Schematic1_3图框V1.0",
+    "归档文件": "imrx/CPU电源-sch.webp",
+    "来源": "https://image-pro.lceda.cn/projects/thumbs/1db172dd52bd4f7cbcbcf77053cbe4df.webp",
+    "SHA256": "81513cdae40b56a5953adf3ef867f09226cd8010fa5a5abd484957860813a3aa",
+    "字节": 190202,
+    "授权与限制": "GPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "imrx",
+    "版本": "平台板型V0.3_1；Schematic1_3图框V1.0",
+    "归档文件": "imrx/V0.3_1-PCB1_4.webp",
+    "来源": "https://image-pro.lceda.cn/projects/thumbs/6135f21b985f48caaeda67afe9cb7689.webp",
+    "SHA256": "bbc91d346207155ac0b3c42bb9a886a2ce499b932e94ec628b859a2b8b33dce1",
+    "字节": 263424,
+    "授权与限制": "GPL 3.0；平台著录。本文链接作者原件，附件未转存到Pages。"
+  },
+  {
+    "作者": "Rockchip",
+    "版本": "3e288fe814e059dd06833495f845cab04ac20a5c",
+    "归档文件": "imrx/RK3588_EN.md",
+    "来源": "https://github.com/rockchip-linux/rkbin/blob/3e288fe814e059dd06833495f845cab04ac20a5c/doc/release/RK3588_EN.md",
+    "SHA256": "4de5dec20053b3963c69749bc70305bb3de9ef67d08c1e52f18991d74a546975",
+    "字节": 39119,
+    "授权与限制": "公开厂商版本记录；独立对照，未归属为imrx固件。"
+  },
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_PORT2/H743IIT6_SDRAMT/Core/Src/main.c",
+    "归档文件": "lixidixi/H743IIT6_PORT2/H743IIT6_PORT2/H743IIT6_SDRAMT/Core/Src/main.c",
+    "来源": "https://image.lceda.cn/attachments/2024/2/epT0LNfgPy7Q81LQynG1YcmMiZL0iatoUXx7Gpjs.rar",
+    "SHA256": "22931f07e327e2655991d8f352bba8db3e902c11d6e6ec335cef7b0468efed9c",
+    "字节": 7050,
+    "授权与限制": "源文件在作者RAR内，按原始字节归档，仅链接原包。"
+  },
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_PORT2/H743IIT6_SDRAMT/Core/Src/fmc.c",
+    "归档文件": "lixidixi/H743IIT6_PORT2/H743IIT6_PORT2/H743IIT6_SDRAMT/Core/Src/fmc.c",
+    "来源": "https://image.lceda.cn/attachments/2024/2/epT0LNfgPy7Q81LQynG1YcmMiZL0iatoUXx7Gpjs.rar",
+    "SHA256": "0b04beb410cbee8550c31e63d9b38bd6dbd95b30010f1c45273e0fec5f40b027",
+    "字节": 12751,
+    "授权与限制": "源文件在作者RAR内，按原始字节归档，仅链接原包。"
+  },
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_PORT2/H743IIT6_lvgl/Core/Inc/main.h",
+    "归档文件": "lixidixi/H743IIT6_PORT2/H743IIT6_PORT2/H743IIT6_lvgl/Core/Inc/main.h",
+    "来源": "https://image.lceda.cn/attachments/2024/2/epT0LNfgPy7Q81LQynG1YcmMiZL0iatoUXx7Gpjs.rar",
+    "SHA256": "dde8b13d0a03131b180bb61899ae40445c328474e50a9a4e8be7f4bc2304e90a",
+    "字节": 2066,
+    "授权与限制": "源文件在作者RAR内，按原始字节归档，仅链接原包。"
+  },
+  {
+    "作者": "lixidixi",
+    "版本": "H743IIT6_PORT1/H743IIT6_FLASH/Core/Src/main.c",
+    "归档文件": "lixidixi/H743IIT6_PORT1/H743IIT6_PORT1/H743IIT6_FLASH/Core/Src/main.c",
+    "来源": "https://image.lceda.cn/attachments/2024/2/mAkDE3mDiWoy5IqjEZ9b5yrI7tSBMUSiCjDT4PPp.rar",
+    "SHA256": "ec6893ea0aba2071a0892b61847c7a709b5bea35215ebbe709416464c909b6b0",
+    "字节": 9083,
+    "授权与限制": "源文件在作者RAR内，按原始字节归档，仅链接原包。"
+  }
+]
