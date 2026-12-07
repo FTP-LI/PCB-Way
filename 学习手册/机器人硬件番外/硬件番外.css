@@ -16,3 +16,6 @@
 .hardware .reader-bar label{white-space:nowrap}
 .hardware .reading-nav{border-block:1px solid var(--line);padding:.6rem 0;margin:1rem 0}
 @media(min-width:22rem) and (max-width:38rem){.course-index ol{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.8rem;font-size:.94rem}}
+
+.hardware code { overflow-wrap:anywhere; }
+.hardware details p { overflow-wrap:anywhere; }

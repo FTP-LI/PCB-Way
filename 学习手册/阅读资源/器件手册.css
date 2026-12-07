@@ -1,0 +1,8 @@
+.sheet-box { margin:1rem 0; padding:.7rem 1rem; border:1px solid #cad5d9; border-radius:.3rem; background:#fafcfc; color:#223840; text-align:left; }
+.sheet-box summary { cursor:pointer; font-weight:650; line-height:1.55; }
+.sheet-box ul.sheet-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr)); padding:0; margin:.65rem 0; gap:.4rem 1.3rem; list-style:none; }
+.sheet-box .sheet-list li { display:grid; align-content:start; gap:.15rem; min-width:0; padding:.45rem 0; margin:0; border-top:1px solid #dde5e8; line-height:1.45; overflow-wrap:anywhere; }
+.sheet-list small { color:#43575d; }
+.sheet-list a { text-underline-offset:.18em; }
+.sheet-box [hidden],#datasheets [hidden] { display:none!important; }
+#sheet-query { padding:.4rem .65rem; max-width:100%; font:inherit; border:1px solid #819799; border-radius:.2rem; }
