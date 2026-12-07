@@ -1231,5 +1231,50 @@
     "SHA256": "0062b120f5764aa7c7407d0e5ddcbcb83dbaa05c55a10bbb354cb319e88cec47",
     "来源": "https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/hwconf/630/hw_m3508_core.h",
     "许可与下载": "作者仓库GPL-3.0，见文件头。"
+  },
+  {
+    "作者": "ODrive Robotics / Oskar Weigl",
+    "版本": "v3.5 · 079f30ac58f193226fcc552e4d6ba24553027ee1",
+    "本地归档": "ODrive/v35.pdf",
+    "字节": 1487829,
+    "SHA256": "28e49793f5d6b3e228287c4789fdb367ed09a1605dbf53d8627e741f0673489d",
+    "来源": "https://github.com/odriverobotics/ODriveHardware/blob/079f30ac58f193226fcc552e4d6ba24553027ee1/v3/v3.5docs/schematic_v3.5.pdf",
+    "许可与下载": "MIT，由作者仓库公开下载。"
+  },
+  {
+    "作者": "ODrive Robotics / Oskar Weigl",
+    "版本": "fw-v0.5.6 · a308314ed2ca613164b81e7bbdfacc53cd1859ff",
+    "本地归档": "ODrive/Firmware/Tupfile.lua",
+    "字节": 16056,
+    "SHA256": "a69ff362dfa2a4f7b9d22073df82a6a8454e9608124f7705b322b6020ebba54e",
+    "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/Tupfile.lua",
+    "许可与下载": "MIT，由作者仓库公开下载。"
+  },
+  {
+    "作者": "ODrive Robotics / Oskar Weigl",
+    "版本": "fw-v0.5.6 · a308314ed2ca613164b81e7bbdfacc53cd1859ff",
+    "本地归档": "ODrive/Firmware/Board/v3/board.cpp",
+    "字节": 20516,
+    "SHA256": "fa842f1fc607981455df93a06b1aa7a54497c4fd517e78a1382c4a44ea3a85d3",
+    "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/Board/v3/board.cpp",
+    "许可与下载": "MIT，由作者仓库公开下载。"
+  },
+  {
+    "作者": "ODrive Robotics / Oskar Weigl",
+    "版本": "fw-v0.5.6 · a308314ed2ca613164b81e7bbdfacc53cd1859ff",
+    "本地归档": "ODrive/Firmware/MotorControl/foc.cpp",
+    "字节": 6864,
+    "SHA256": "349e387856d162a4f19ee3919ec95cb7d1635ac3c99bce676f99b2790e22f1ca",
+    "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/foc.cpp",
+    "许可与下载": "MIT，由作者仓库公开下载。"
+  },
+  {
+    "作者": "ODrive Robotics / Oskar Weigl",
+    "版本": "fw-v0.5.6 · a308314ed2ca613164b81e7bbdfacc53cd1859ff",
+    "本地归档": "ODrive/Firmware/MotorControl/motor.cpp",
+    "字节": 25966,
+    "SHA256": "4c40244fe98416390ce6ac63a50cb67ac2747a4a113a546f524b991bcf3c110b",
+    "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/motor.cpp",
+    "许可与下载": "MIT，由作者仓库公开下载。"
   }
 ]
