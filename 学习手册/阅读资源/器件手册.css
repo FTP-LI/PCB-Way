@@ -6,3 +6,5 @@
 .sheet-list a { text-underline-offset:.18em; }
 .sheet-box [hidden],#datasheets [hidden] { display:none!important; }
 #sheet-query { padding:.4rem .65rem; max-width:100%; font:inherit; border:1px solid #819799; border-radius:.2rem; }
+html[data-theme] .sheet-box { background:var(--surface); color:var(--ink); border-color:var(--line); }
+html[data-theme] .sheet-list li { border-color:var(--line); }
