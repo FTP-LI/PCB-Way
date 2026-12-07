@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>电调与FOC基础</title><link rel="stylesheet" href="阅读资源/导学.css"></head><body><main>
+<nav><a href="../index.html">手册首页</a><a href="硬件读图基础.html">上一课：硬件读图基础</a></nav>
+<header><h1>电调与FOC基础</h1><p>电调把直流电源的能量送入电机绕组。先弄清功率管怎样让电流流动，再看控制器怎样决定开关时刻，最后才能判断一颗“电机驱动芯片”替你完成了哪几步。</p></header>
+<nav class="contents" aria-label="本课目录"><a href="#bridge">半桥与PWM</a><a href="#six">六步换相</a><a href="#loop">FOC闭环</a><a href="#chips">合封与集成驱动</a><a href="#cases">工程对读</a></nav>
+<section id="bridge"><h2>一、用半桥把直流电压加到绕组</h2>
+<p>一个半桥有上下两只功率MOSFET，中点接电机的一相。上管导通，中点接近母线正端；下管导通，中点接近母线负端。同一桥臂的上下管同时导通会让母线形成直通电流，因此互补切换时留有死区。栅极驱动器负责快速给栅极充放电，高侧驱动还要相对于变化的桥臂中点建立栅源电压。</p>
+<p>三个半桥共六个开关。举例，让A相上管与B相下管导通，就有“母线正端→A相上管→A、B绕组→B相下管→负端”的电流路径。PWM在一个短周期内切换开关状态；占空比是导通时间与周期之比。它改变平均施加电压。绕组电流还取决于电感、电阻和转动产生的反电动势，撤去驱动后会沿允许的器件通路续流。</p>
+<details><summary>读完自查：24V母线、50%占空比，能算出相电流是多少安培吗？</summary><p>还需要知道两端分别怎样开关、绕组参数、原有电流和转速。最简单的理想单半桥在0与24V间切换，平均中点电压约12V，但相间电压和绕组电流还需顺着另一相的回路计算。</p></details></section>
+<section id="six"><h2>二、让磁场依次转过六个扇区</h2>
+<p>磁场方向固定时，转子趋向与它对齐。为了持续产生转矩，控制器随转子位置切换通电相对。在常见的120°导通方式中，每一扇区主动驱动两相，第三相悬空。一种正向相序如下，箭头表示电流从哪一相流入、从哪一相流出。</p>
+<p class="flow">A→B（C悬空）　→　A→C（B悬空）　→　B→C（A悬空）　→　B→A（C悬空）　→　C→A（B悬空）　→　C→B（A悬空）</p>
+<p>每一扇区宽60°电角。若电机有7对磁极，转子机械转一圈就经历7个电周期，即42次换相。霍尔传感器可提供扇区信息；无位置传感器方案可利用悬空相反电动势判断时机。静止时没有旋转产生的反电动势，因此无感方案需要另外处理启动。<a href="https://ww1.microchip.com/downloads/en/AppNotes/01160b.pdf#page=2">Microchip AN1160图1</a></p></section>
+<section id="loop"><h2>三、用电流反馈连续调节转矩</h2>
+<p>六步换相按扇区选方向。FOC（磁场定向控制）在每个控制周期测电流并取得转子电角度，计算沿转子磁链方向的分量Id和与之正交的分量Iq。对表贴式永磁电机的一种常见基速以下工况，可令Id目标接近零，用Iq目标控制转矩。外层速度环需要加速时提高转矩请求；内层电流环负责让实测Iq跟随目标。</p>
+<ol class="course-list"><li><strong>测电流。</strong>电流流过1mΩ分流器时，10A只产生10mV压差。放大50倍后，相对零点的变化是0.5V。程序还要减去零点偏置，保留方向。</li>
+<li><strong>把电流转到转子坐标。</strong>三线电机同一时刻满足Ia+Ib+Ic=0。若测得Ib=3A、Ic=−1A，则Ia=−2A。以ODrive的约定，Clarke变换得Iα=Ia、Iβ=(Ib−Ic)/√3≈2.31A。Park变换随转子电角旋转坐标；电角为零时，Id=−2A、Iq≈2.31A。</li>
+<li><strong>把误差转回电压。</strong>若目标Iq为3A，当前误差约0.69A。PI的比例项响应当前偏差，积分项累积持续偏差；输出是电压请求。逆Park变换回到静止坐标，空间矢量调制用母线电压和可用开关时间合成平均电压，下一轮再测电流。</li></ol>
+<details><summary>读完自查：电流读数正确，转矩方向仍异常，该核对什么？</summary><p>核对电机相序、相电流符号、转子电角度的正方向及零位。相同的三相电流在不同参考角下会得到不同的Id与Iq。</p></details></section>
+<section id="chips"><h2>四、读合封芯片，先找封装边界</h2>
+<p>按三个问题读原厂框图：谁计算FOC？谁驱动栅极？电机相电流流过哪组功率管？下表前两款是ST明确标为系统级封装（SiP）的器件。后两款展示另外两种功能集成方式，表中按原厂公开功能描述。</p>
+<table><thead><tr><th>器件</th><th>控制与驱动</th><th>三相功率管</th></tr></thead><tbody>
+<tr><th>STSPIN32G4</th><td>封装内STM32G431运行用户算法，内含栅极驱动</td><td>外置</td></tr>
+<tr><th>STSPIN32F0A</th><td>封装内STM32F031C6运行用户算法，内含栅极驱动</td><td>外置</td></tr>
+<tr><th>STSPIN830</th><td>外部控制器输出3路或6路PWM</td><td>内置三组半桥</td></tr>
+<tr><th>MCF8316A</th><td>芯片内执行可配置的无感FOC</td><td>内置三组半桥</td></tr></tbody></table>
+<h3>STSPIN32G4与STSPIN32F0A：从一根栅极线往外追</h3>
+<p>打开STSPIN32G4数据手册第3页，沿GHS1、GLS1追第一相的上下管栅极，再从外部桥臂中点找电机端。封装内的STM32G431可以执行电流环，桥臂器件、分流器和大电流回路留给板级设计。相同控制器能搭配不同功率级，但导通损耗、栅极电荷与散热要按实装MOSFET核算。STSPIN32G4的电机供电范围为5.5～75V，这一范围还需与板上外部功率器件的额定值一同核对。EVSPIN32G4提供原理图和BOM，适合对照框图读。<a href="https://www.st.com/resource/en/datasheet/stspin32g4.pdf#page=3">STSPIN32G4原厂框图</a> · <a href="https://www.st.com/en/evaluation-tools/evspin32g4.html">EVSPIN32G4评估板原件</a></p>
+<p>STSPIN32F0A是另一款可编程SiP，工作电压6.7～45V，集成运放和可设阈值的比较器，可分别服务分流信号调理与过流保护。资料中的600mA是栅极驱动器的拉、灌电流能力，对应给MOSFET栅极充放电的能力。估算电机可持续相电流还要查看外部半桥和散热。<a href="https://www.st.com/resource/en/datasheet/stspin32f0a.pdf">STSPIN32F0A数据手册</a></p>
+<h3>STSPIN830：看PWM从哪里来</h3><p>STSPIN830将三个半桥功率级装入4mm×4mm的24引脚封装，工作电压7～45V。MODE脚选择3路或6路输入。若应用要运行FOC，可先在外部MCU找到电角度、电流计算和PWM定时器，再沿输入引脚读到芯片的三相输出。芯片还提供可设参考值和关断时间的PWM限流，限流阈值与软件的Iq目标各有用途。<a href="https://www.st.com/resource/en/datasheet/stspin830.pdf">STSPIN830数据手册</a></p>
+<h3>MCF8316A：看速度命令到哪里为止</h3><p>MCF8316A将无感FOC、电流检测与功率MOSFET集成在40引脚VQFN封装内。外部可以给速度命令并配置启动参数。MCF8316AEVM上的MSP430FR2355负责与电脑图形界面通信，查控制环时应继续读MCF8316A本身的配置和状态。器件工作范围4.5～35V，40V是绝对最大额定值，8A是峰值。要判断连续负载能力，仍需要结合铜面积、环境温度和导通损耗。<a href="https://www.ti.com/product/MCF8316A">MCF8316A原厂数据与手册</a> · <a href="https://www.ti.com/tool/MCF8316AEVM">MCF8316AEVM评估板</a></p>
+<details><summary>读完自查：想逐行研究电流PI，又想自由选择功率MOSFET，该先读哪一类？</summary><p>先读带可编程MCU与栅极驱动的SiP，例如STSPIN32G4。定位片内ADC和定时器，再沿栅极线追外部功率管。若要学习给定速度与启动参数怎样作用于内置控制器，再读MCF8316A。</p></details></section>
+<details id="offline-files" hidden><summary>本机已归档的器件手册</summary><nav><a href="../资料归档/电调器件/MCF8316A.pdf">MCF8316A本地PDF</a></nav></details><script>if(location.protocol==="file:")document.getElementById("offline-files").hidden=false;</script><section id="cases"><h2>五、进入两块实板</h2><ol class="course-list"><li><a href="机器人硬件番外/南京邮电大学Potential战队N630电调.html#measurement">南京邮电大学Potential战队N630电调</a>　先找三只分流器，把每安培的压差追到ADC。读懂测量后，再展开M2006与M3508的配置及构建结果。</li><li><a href="机器人硬件番外/底盘轮端与机械臂关节.html#odrive-foc">ODrive v3.5双轴FOC驱动板</a>　看两只分流器如何恢复第三相，再沿Id/Iq一直追到PWM比较寄存器。最后比较24V与48V的母线换算。</li></ol></section><footer><nav><a href="硬件读图基础.html">复习硬件读图基础</a><a href="../index.html">返回手册首页</a></nav></footer></main></body></html>

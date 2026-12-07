@@ -1,10 +1,12 @@
 # PCB-Way
 
+**本地阅读从[index.html](index.html)开始。** 首页先讲硬件读图，再进入电调与FOC基础、集成驱动芯片和实板拆解。
+
 从STM32H7的供电与FMC外存，到RK3566、RK3588的LPDDR4/4X布线和首板验证。主线分11章，RV摄像机与OpenIPC单列为选学支线。另设[机器人硬件番外分类与参考工程](学习手册/机器人硬件番外/RM分类.html)，可从9类硬件功能进入原图与配套固件。
 
 **[在线阅读高速PCB设计学习路线](https://ftp-li.github.io/PCB-Way/)**
 
-[下载main分支离线阅读包](https://github.com/FTP-LI/PCB-Way/archive/refs/heads/main.zip)，解压后打开[高速PCB设计学习路线](高速PCB设计学习路线.html)。页面内可以检索原件、放大字节组并按章观看视频。公开副本链接到资料发布方；本机完整资料库支持直接跳到归档PDF的指定页。
+[下载main分支离线阅读包](https://github.com/FTP-LI/PCB-Way/archive/refs/heads/main.zip)，解压后打开[手册首页](index.html)。页面内可以检索原件、放大字节组并按章观看视频。公开副本链接到资料发布方；本机完整资料库支持直接跳到归档PDF的指定页。
 
 ## 视频从哪里开始
 
