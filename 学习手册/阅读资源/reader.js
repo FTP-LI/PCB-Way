@@ -32,7 +32,7 @@
     library.href = new URL('工程与资料库.html', route.href).href;
     library.textContent = '工程与资料库';
     const home = document.createElement('a');
-    home.href = new URL('index.html', route.href).href;
+    home.href = new URL('../index.html', route.href).href;
     home.textContent = '手册首页';
     navigation.append(home, route, library);
     bar.append(navigation, label);
