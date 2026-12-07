@@ -1105,5 +1105,113 @@
     "SHA256": "ed2c7ec3688d826cd1ddc482bc8665d25d13a3489b2b183f99528daab94b6b0d",
     "来源": "https://github.com/chenjunnn/ros2_mindvision_camera/blob/7c0aab2e72662ea66b9c41dac91a6d82cb04a127/src/mv_camera_node.cpp",
     "许可与下载": "相机节点为MIT许可；本章只链接作者代码。"
+  },
+  {
+    "作者": "南京邮电大学Potential战队",
+    "版本": "V2.0 · 9178e8fac4209e49989565b160a6c7611e0ae7bd",
+    "本地归档": "三板固件/N630_M2006_V2.0_20261103.bin",
+    "字节": 524280,
+    "SHA256": "ea34ce9f67fab783fc995dd9287ce53cb46deff532b41d54718c0cf8e6393cf3",
+    "来源": "https://github.com/njupt-robomasters/630/releases/download/V2.0/N630_M2006_V2.0_20261103.bin",
+    "许可与下载": "作者仓库GPL-3.0，原件从作者仓库下载。"
+  },
+  {
+    "作者": "南京邮电大学Potential战队",
+    "版本": "V2.0 · 9178e8fac4209e49989565b160a6c7611e0ae7bd",
+    "本地归档": "三板固件/N630_M3508_V2.0_20261103.bin",
+    "字节": 524280,
+    "SHA256": "49cd29d66790ffdffdb559282967c93ac03eeafb6216bc0b594517dcc9188528",
+    "来源": "https://github.com/njupt-robomasters/630/releases/download/V2.0/N630_M3508_V2.0_20261103.bin",
+    "许可与下载": "作者仓库GPL-3.0，原件从作者仓库下载。"
+  },
+  {
+    "作者": "南京邮电大学Potential战队",
+    "版本": "V2.0 · 9178e8fac4209e49989565b160a6c7611e0ae7bd",
+    "本地归档": "三板固件/N630作者/conf_general.h",
+    "字节": 8599,
+    "SHA256": "7a99b93cee69c66772c6443c6cd61ce444d2d7e5b4ba2f879044de5cd1faea56",
+    "来源": "https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/conf_general.h",
+    "许可与下载": "作者仓库GPL-3.0，原件从作者仓库下载。"
+  },
+  {
+    "作者": "南京邮电大学Potential战队",
+    "版本": "V2.0 · 9178e8fac4209e49989565b160a6c7611e0ae7bd",
+    "本地归档": "三板固件/N630作者/hwconf/630/hw_630_core.c",
+    "字节": 7361,
+    "SHA256": "42e5c8c7adf3df9150234b1a589504e1cbd0af8c96884988666ebcc32f70ca42",
+    "来源": "https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/hwconf/630/hw_630_core.c",
+    "许可与下载": "作者仓库GPL-3.0，原件从作者仓库下载。"
+  },
+  {
+    "作者": "南京邮电大学Potential战队",
+    "版本": "V2.0 · 9178e8fac4209e49989565b160a6c7611e0ae7bd",
+    "本地归档": "三板固件/N630作者/hwconf/630/hw_630_core.h",
+    "字节": 5972,
+    "SHA256": "b020485efddb9608e2ef3b719c088d19d5a8c603efed3686cc3c26cb46e562c3",
+    "来源": "https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/hwconf/630/hw_630_core.h",
+    "许可与下载": "作者仓库GPL-3.0，原件从作者仓库下载。"
+  },
+  {
+    "作者": "南京邮电大学Potential战队",
+    "版本": "V2.0 · 9178e8fac4209e49989565b160a6c7611e0ae7bd",
+    "本地归档": "三板固件/N630作者/hwconf/630/hw_n630_m2006.h",
+    "字节": 1455,
+    "SHA256": "c894bf7e29a65acbc2d835c4aae6a868669b664263dae7d983310d24860bfe59",
+    "来源": "https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/hwconf/630/hw_n630_m2006.h",
+    "许可与下载": "作者仓库GPL-3.0，原件从作者仓库下载。"
+  },
+  {
+    "作者": "南京邮电大学Potential战队",
+    "版本": "V2.0 · 9178e8fac4209e49989565b160a6c7611e0ae7bd",
+    "本地归档": "三板固件/N630作者/hwconf/630/hw_n630_m3508.h",
+    "字节": 1455,
+    "SHA256": "0765846bd60c23ce3440d1254fbff0375d854868b8e45c3c834168eb8301f1e9",
+    "来源": "https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/hwconf/630/hw_n630_m3508.h",
+    "许可与下载": "作者仓库GPL-3.0，原件从作者仓库下载。"
+  },
+  {
+    "作者": "南京邮电大学Potential战队",
+    "版本": "V2.0 · 9178e8fac4209e49989565b160a6c7611e0ae7bd",
+    "本地归档": "三板固件/N630作者/hwconf/hw.h",
+    "字节": 17710,
+    "SHA256": "9f139bbd6ea06a39cef271f479300a686c6d604243d97680213d3fdc400662ea",
+    "来源": "https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/hwconf/hw.h",
+    "许可与下载": "作者仓库GPL-3.0，原件从作者仓库下载。"
+  },
+  {
+    "作者": "南京邮电大学Potential战队",
+    "版本": "V2.0 · 9178e8fac4209e49989565b160a6c7611e0ae7bd",
+    "本地归档": "三板固件/N630作者/Makefile",
+    "字节": 13337,
+    "SHA256": "3493dd0dd3f99dac462de770bbf333f4a50d9e79983fae65bd2a49f3869d9acb",
+    "来源": "https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/Makefile",
+    "许可与下载": "作者仓库GPL-3.0，原件从作者仓库下载。"
+  },
+  {
+    "作者": "南京邮电大学Potential战队",
+    "版本": "V2.0 · 9178e8fac4209e49989565b160a6c7611e0ae7bd",
+    "本地归档": "三板固件/N630作者/motor/mcpwm_foc.c",
+    "字节": 175969,
+    "SHA256": "2faef8dab30a8da64a5ba34bbce8a72177774fc5bb5e06041419e5583d22b9da",
+    "来源": "https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/motor/mcpwm_foc.c",
+    "许可与下载": "作者仓库GPL-3.0，原件从作者仓库下载。"
+  },
+  {
+    "作者": "南京邮电大学Potential战队",
+    "版本": "V2.0 · 9178e8fac4209e49989565b160a6c7611e0ae7bd",
+    "本地归档": "三板固件/N630作者/README.md",
+    "字节": 5606,
+    "SHA256": "6fa68addcf4d7492adedf2126a5a8dcdcd628873a651f5c5c5190b89385d4396",
+    "来源": "https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/README.md",
+    "许可与下载": "作者仓库GPL-3.0，原件从作者仓库下载。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE战队",
+    "版本": "RM2024 · 4f1f84e996433a57e8f4f52ec9fecaa13cbc8061",
+    "本地归档": "三板固件/G4模板/RM2024-Template-G473.ioc",
+    "字节": 25136,
+    "SHA256": "76b46a5d11a4f2cbf8ab54887c10379338a08e6e1dc6d297ed23283829b4536b",
+    "来源": "https://github.com/hkustenterprize/RM2024-MainControlBoard/blob/4f1f84e996433a57e8f4f52ec9fecaa13cbc8061/RM2024-Template-G473.ioc",
+    "许可与下载": "作者仓库GPL-3.0，原件从作者仓库下载。"
   }
 ]
