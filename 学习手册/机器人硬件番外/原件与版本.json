@@ -1213,5 +1213,23 @@
     "SHA256": "76b46a5d11a4f2cbf8ab54887c10379338a08e6e1dc6d297ed23283829b4536b",
     "来源": "https://github.com/hkustenterprize/RM2024-MainControlBoard/blob/4f1f84e996433a57e8f4f52ec9fecaa13cbc8061/RM2024-Template-G473.ioc",
     "许可与下载": "作者仓库GPL-3.0，原件从作者仓库下载。"
+  },
+  {
+    "作者": "南京邮电大学Potential战队",
+    "版本": "V2.0 · 9178e8fac4209e49989565b160a6c7611e0ae7bd",
+    "本地归档": "三板固件/m2006.h",
+    "字节": 2986,
+    "SHA256": "711e9af3a6ca83996a6f9cdde9386805e36dbe60417d8e910b82b660725203ba",
+    "来源": "https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/hwconf/630/hw_m2006_core.h",
+    "许可与下载": "作者仓库GPL-3.0，见文件头。"
+  },
+  {
+    "作者": "南京邮电大学Potential战队",
+    "版本": "V2.0 · 9178e8fac4209e49989565b160a6c7611e0ae7bd",
+    "本地归档": "三板固件/m3508.h",
+    "字节": 3094,
+    "SHA256": "0062b120f5764aa7c7407d0e5ddcbcb83dbaa05c55a10bbb354cb319e88cec47",
+    "来源": "https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/hwconf/630/hw_m3508_core.h",
+    "许可与下载": "作者仓库GPL-3.0，见文件头。"
   }
 ]
