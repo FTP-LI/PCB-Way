@@ -2,7 +2,7 @@
 
 Usage: python rebuild_n630.py SOURCE ARM_BIN_DIR PLAN_DIR
 PLAN_DIR contains dry2006.txt and dry3508.txt from make -B -n -j1.
-Run against a fresh checkout, using plans from the verified V2.0 source.
+For the forum 6.05 build, add --forum605 and provide dry60.txt from its patched source.
 """
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
@@ -12,13 +12,12 @@ import shlex
 import subprocess
 
 
-def rebuild(source, arm_bin, plan_dir, motor):
-    target = f"n630_m{motor}"
+def rebuild(source, arm_bin, plan_path, target, expected_jobs):
     build = source / "build" / target
     for directory in ("obj", "lst", ".dep"):
         (build / directory).mkdir(parents=True, exist_ok=True)
 
-    plan = (plan_dir / f"dry{motor}.txt").read_text(encoding="utf-8")
+    plan = plan_path.read_text(encoding="utf-8")
     compile_jobs = []
     final_jobs = []
     for line in plan.splitlines():
@@ -33,8 +32,8 @@ def rebuild(source, arm_bin, plan_dir, motor):
         elif tool == "arm-none-eabi-gcc" or (tool == "arm-none-eabi-objcopy" and "binary" in arguments):
             final_jobs.append((tool, arguments))
 
-    if len(compile_jobs) != 209 or len(final_jobs) != 2:
-        raise ValueError(f"Unexpected V2.0 command plan for {target}")
+    if len(compile_jobs) != expected_jobs or len(final_jobs) != 2:
+        raise ValueError(f"Unexpected command plan for {target}")
     def execute(job):
         tool, arguments = job
         response = build / (Path(arguments[-1]).name + ".rsp")
@@ -53,6 +52,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for argument in ("source", "arm_bin", "plan_dir"):
         parser.add_argument(argument, type=Path)
+    parser.add_argument("--forum605", action="store_true", help="Build the forum firmware for board 60")
     args = parser.parse_args()
-    for motor in ("2006", "3508"):
-        rebuild(args.source.resolve(), args.arm_bin.resolve(), args.plan_dir.resolve(), motor)
+    targets = [("60", "dry60.txt", 203)] if args.forum605 else [
+        (f"n630_m{motor}", f"dry{motor}.txt", 209) for motor in ("2006", "3508")
+    ]
+    for target, filename, jobs in targets:
+        rebuild(args.source.resolve(), args.arm_bin.resolve(), args.plan_dir / filename, target, jobs)
