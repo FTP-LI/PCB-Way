@@ -1321,5 +1321,32 @@
     "SHA256": "d690dbc0e3a69420e8b072b4921f5f728b3c8dac402db8b6275e6f8358d04c73",
     "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/low_level.cpp",
     "许可与下载": "作者公开仓库与发布附件；硬件和固件分别参见对应仓库许可，固件内含第三方组件。"
+  },
+  {
+    "作者": "香港科技大学ENTERPRIZE战队",
+    "版本": "RM2024开源报告V1.1",
+    "本地归档": "香港科技大学ENTERPRIZE/RM2024/RM2024-SuperCap-开源报告-V1.1.pdf",
+    "字节": 6691496,
+    "SHA256": "9d8c4d2eee71a6293459477eae1d38091f70a8f92828447472863945f7f8cb50",
+    "来源": "https://bbs-web-static.robomaster.com/bbs-prod/f694ab72149a4f6fa2279accd2b49044/RM2024-SuperCap-%E5%BC%80%E6%BA%90%E6%8A%A5%E5%91%8A-V1.1.pdf",
+    "许可与下载": "作者论坛附件；本地查阅，公开页引用原件链接。"
+  },
+  {
+    "作者": "五邑大学IMCA战队",
+    "版本": "1908d68ed5500c1513111b13af4cce7488d30a84",
+    "本地归档": "五邑大学IMCA/RM2025/Image/IMG_20250626_164724.jpg",
+    "字节": 3665352,
+    "SHA256": "55a1e676f0a5a1ed0172122cab4f8af361fa4be1fff48b7124c02875cc108d3f",
+    "来源": "https://raw.githubusercontent.com/wuhuzzk/RM2025_SuperCapController_G4_FMAC/1908d68ed5500c1513111b13af4cce7488d30a84/Image/IMG_20250626_164724.jpg",
+    "许可与下载": "作者工程公开图件，仅链接上游，完整图片本机查阅。"
+  },
+  {
+    "作者": "五邑大学IMCA战队",
+    "版本": "1908d68ed5500c1513111b13af4cce7488d30a84",
+    "本地归档": "五邑大学IMCA/RM2025/Image/屏幕截图 2025-06-26 165011.png",
+    "字节": 193717,
+    "SHA256": "fb6ffc56ef42a9a240b6917f14a3d64a587c79c7fecb187783bb168295f43861",
+    "来源": "https://raw.githubusercontent.com/wuhuzzk/RM2025_SuperCapController_G4_FMAC/1908d68ed5500c1513111b13af4cce7488d30a84/Image/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202025-06-26%20165011.png",
+    "许可与下载": "作者工程公开图件，仅链接上游，完整图片本机查阅。"
   }
 ]
