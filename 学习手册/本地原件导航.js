@@ -5,7 +5,8 @@
   const probe = new Image();
   probe.onload = () => {
     for (const element of document.querySelectorAll('[data-local-original]')) {
-      const attribute = element.tagName === 'IMG' ? 'src' : 'href';
+      const attribute = ({ IMG: 'src', OBJECT: 'data', A: 'href' })[element.tagName];
+      if (!attribute) continue;
       element.setAttribute(attribute, element.dataset.localOriginal);
       if (element.hasAttribute('data-local-label')) element.textContent = element.dataset.localLabel;
     }
