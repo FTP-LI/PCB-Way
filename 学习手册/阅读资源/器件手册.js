@@ -14,11 +14,16 @@
   const count = document.getElementById('sheet-count');
   query.addEventListener('input', () => {
     const term = query.value.trim().toUpperCase();
+    const words = term.split(/\s+/).filter(Boolean);
     let found = 0;
     for (const group of groups) {
       let visible = 0;
       for (const row of group.querySelectorAll('li')) {
-        row.hidden = !row.querySelector('strong').textContent.toUpperCase().includes(term);
+        const model = row.querySelector('strong').textContent.toUpperCase();
+        const board = row.querySelector('a[data-board]');
+        const name = board?.dataset.board.toUpperCase() || '';
+        const refs = board?.dataset.refs.split(' ') || [];
+        row.hidden = !words.every(word => model.includes(word) || name.includes(word) || refs.includes(word));
         if (!row.hidden) visible++;
       }
       group.hidden = !visible;
