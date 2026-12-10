@@ -2,7 +2,10 @@
   const marker = document.currentScript.dataset.marker;
   if (location.protocol === 'file:') {
     const probe = new Image();
-    probe.onload = () => document.querySelectorAll('.sheet-local').forEach(a => { a.hidden = false; });
+    probe.onload = () => {
+      document.querySelectorAll('.sheet-local').forEach(a => { a.hidden = false; });
+      document.querySelectorAll('img[data-archive-src]').forEach(img => { img.src = img.dataset.archiveSrc; });
+    };
     probe.src = marker;
   }
   const query = document.getElementById('sheet-query');
