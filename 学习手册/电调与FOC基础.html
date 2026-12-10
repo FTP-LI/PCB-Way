@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>电调与FOC基础</title><link rel="stylesheet" href="阅读资源/导学.css"><link rel="stylesheet" href="阅读资源/器件手册.css"><script defer src="阅读资源/器件手册.js" data-marker="../资料归档/主要器件数据手册/本机归档标记.png"></script></head><body><main>
 <nav><a href="../index.html">手册首页</a><a href="硬件读图基础.html">上一课：硬件读图基础</a></nav>
-<header><h1>电调与FOC基础</h1><p>电调把直流电源的能量送入电机绕组。先弄清功率管怎样让电流流动，再看控制器怎样决定开关时刻，最后才能判断一颗“电机驱动芯片”替你完成了哪几步。</p></header>
-<nav class="contents" aria-label="本课目录"><a href="#bridge">半桥与PWM</a><a href="#six">六步换相</a><a href="#loop">FOC闭环</a><a href="#chips">合封与集成驱动</a><a href="#cases">工程对读</a></nav>
+<header><h1>电调与FOC基础</h1><p>设想一台轮式机器人上坡：上位机给出的轮速不变，负载增大，轮速开始下降。速度环提高转矩请求，电流环据此调整三相桥。电池提供能量，绕组电流产生转矩，轮速反馈告诉上层车轮是否跟上。先弄清功率管怎样让电流流动，再看控制器怎样决定开关时刻，最后才能判断一颗“电机驱动芯片”替你完成了哪几步。</p></header>
+<nav class="contents" aria-label="本课目录"><a href="#bridge">半桥与PWM</a><a href="#six">六步换相</a><a href="#loop">FOC闭环</a><a href="#ev-read">一块板的电流闭环</a><a href="#transfer">换板读图</a><a href="#chips">合封与集成驱动</a><a href="#cases">工程对读</a></nav>
 <section id="bridge"><h2>一、用半桥把直流电压加到绕组</h2>
 <p>一个半桥有上下两只功率MOSFET，中点接电机的一相。上管导通，中点接近母线正端；下管导通，中点接近母线负端。同一桥臂的上下管同时导通会让母线形成直通电流，因此互补切换时留有死区。栅极驱动器负责快速给栅极充放电，高侧驱动还要相对于变化的桥臂中点建立栅源电压。</p>
 <p>三个半桥共六个开关。举例，让A相上管与B相下管导通，就有“母线正端→A相上管→A、B绕组→B相下管→负端”的电流路径。PWM在一个短周期内切换开关状态；占空比是导通时间与周期之比。它改变平均施加电压。绕组电流还取决于电感、电阻和转动产生的反电动势，撤去驱动后会沿允许的器件通路续流。</p>
@@ -11,11 +11,17 @@
 <p class="flow">A→B（C悬空）　→　A→C（B悬空）　→　B→C（A悬空）　→　B→A（C悬空）　→　C→A（B悬空）　→　C→B（A悬空）</p>
 <p>每一扇区宽60°电角。若电机有7对磁极，转子机械转一圈就经历7个电周期，即42次换相。霍尔传感器可提供扇区信息；无位置传感器方案可利用悬空相反电动势判断时机。静止时没有旋转产生的反电动势，因此无感方案需要另外处理启动。<a href="https://ww1.microchip.com/downloads/en/AppNotes/01160b.pdf#page=2">Microchip AN1160图1</a></p></section>
 <section id="loop"><h2>三、用电流反馈连续调节转矩</h2>
-<p>六步换相按扇区选方向。FOC（磁场定向控制）在每个控制周期测电流并取得转子电角度，计算沿转子磁链方向的分量Id和与之正交的分量Iq。对表贴式永磁电机的一种常见基速以下工况，可令Id目标接近零，用Iq目标控制转矩。外层速度环需要加速时提高转矩请求；内层电流环负责让实测Iq跟随目标。</p>
+<p>在同一个60°扇区内，两相通电的组合可以保持不变，PWM却已经切换了很多次。六步表给出下一个要通电的相对；若希望定子电流的方向连续跟随转子，并精确控制它的大小，还需要两个量：转子磁极此刻指向哪里，绕组里实际流过多少电流。前者确定坐标方向，后者提供调节误差。</p><p>六步换相按扇区选方向。FOC（磁场定向控制）在每个控制周期测电流并取得转子电角度，计算沿转子磁链方向的分量Id和与之正交的分量Iq。对表贴式永磁电机的一种常见基速以下工况，可令Id目标接近零，用Iq目标控制转矩。外层速度环需要加速时提高转矩请求；内层电流环负责让实测Iq跟随目标。</p>
 <ol class="course-list"><li><strong>测电流。</strong>电流流过1mΩ分流器时，10A只产生10mV压差。放大50倍后，相对零点的变化是0.5V。程序还要减去零点偏置，保留方向。</li>
 <li><strong>把电流转到转子坐标。</strong>三线电机同一时刻满足Ia+Ib+Ic=0。若测得Ib=3A、Ic=−1A，则Ia=−2A。以ODrive的约定，Clarke变换得Iα=Ia、Iβ=(Ib−Ic)/√3≈2.31A。Park变换随转子电角旋转坐标；电角为零时，Id=−2A、Iq≈2.31A。</li>
 <li><strong>把误差转回电压。</strong>若目标Iq为3A，当前误差约0.69A。PI的比例项响应当前偏差，积分项累积持续偏差；输出是电压请求。逆Park变换回到静止坐标，空间矢量调制用母线电压和可用开关时间合成平均电压，下一轮再测电流。</li></ol>
 <details><summary>读完自查：电流读数正确，转矩方向仍异常，该核对什么？</summary><p>核对电机相序、相电流符号、转子电角度的正方向及零位。相同的三相电流在不同参考角下会得到不同的Id与Iq。</p></details></section>
+<section id="ev-read"><h2>读图实战　一次电流反馈怎样回到桥臂</h2><p>先读EVSPIN32G4。它把控制器和栅极驱动装在一起，同时保留外置功率管和分流器。沿原图可以分别找到改变电流的开关、观察电流的元件，以及决定何时采样的程序。</p><figure><a href="机器人硬件番外/原图/EVSPIN32G4-phase-u.png"><img loading="lazy" src="机器人硬件番外/原图/EVSPIN32G4-phase-u.png" alt="EVSPIN32G4的U相桥臂（UM2850，第22页），点击打开原图"></a><figcaption>EVSPIN32G4的U相桥臂（UM2850，第22页）</figcaption></figure><p><strong>第一步，沿粗电流回路找测点。</strong>从U相端向下追到Q4，再到并联的R31、R32，最后回到地。两只10mΩ并联得到5mΩ。只有当电流经过这条低侧支路时，分流器上的压差才代表该段电流。Q1导通而Q4关断时，不能仅由这两只电阻的瞬时压差推算U相全部电流。</p><figure><a href="机器人硬件番外/原图/EVSPIN32G4-feedback.png"><img loading="lazy" src="机器人硬件番外/原图/EVSPIN32G4-feedback.png" alt="U相采样与TP7（UM2850，第23页），点击打开原图"></a><figcaption>U相采样与TP7（UM2850，第23页）</figcaption></figure>
+<p><strong>第二步，读幅值，也读时刻。</strong>沿VSHUNT1P及回线找到差分放大器，再到TP7和PA2。假定支路电流为10A，电阻两端为50mV；放大约7.33倍后，输出相对零点变化约0.367V。在3.3V参考的12位ADC上，相当于约455个计数。开关刚翻转时，放大器输出还可能在过渡；程序用TIM1的CH4比较事件触发ADC，目的是在已知的PWM位置取样。判断这一位置是否有效，须同时看低侧导通区间和TP7的稳定区间。</p>
+<p><strong>第三步，从计数回到车轮转矩。</strong>社区工程的<code>ADC1_2_IRQHandler</code>读取注入转换结果，按“零点计数减当前计数”恢复带符号电流。<code>FOC_MainControl</code>结合电角度计算Id、Iq，将Iq与转矩请求对应的目标值比较；调节器输出电压，经调制写回TIM1的三相比较值。车轮负载改变后，要到下一次有效采样，程序才能看到新占空比产生了多少电流。</p>
+<details><summary>交叉核验　同一组455个计数，为什么程序可能显示2.5A？</summary><p>作者公开提交434cb587中的分流参数为20mΩ，是评估板原图等效阻值的4倍。用同样的电压除以4倍的阻值，换算所得电流降为四分之一。先核实样板上两只分流器的实装阻值，再检查软件参数与独立电流参考。以上数字是名义参数下的推算；现有资料缺少同一次采集的PWM、TP7和参照电流波形。</p>
+<p><a href="https://github.com/lunakiller/EVSPIN32G4_FOC/blob/434cb587829e6a0e5299bf128e7083bc9fd1a7ad/Drivers/FOC_MRAS/Src/foc_handlers.c#L37">采样换算函数</a> · <a href="https://github.com/lunakiller/EVSPIN32G4_FOC/blob/434cb587829e6a0e5299bf128e7083bc9fd1a7ad/Drivers/FOC_MRAS/Inc/settings.h#L98">分流器与增益配置</a> · <a href="机器人硬件番外/EVSPIN32G4合封电调评估板.html">同板原件与固件对读</a></p></details></section>
+<section id="transfer"><h2>换板读图　ODrive怎样用两路反馈得到三相电流？</h2><p>先只看下面的M0功率级。找出哪两相有独立的分流器，沿其中一路找出放大后的输出。假设这两路同时读到3A和−1A，试着给出第三相电流，再指出一处可以检验判断的测点和一处代码位置。</p><figure><a href="机器人硬件番外/原图/ODrive-v3.5-MotorCell.png"><img loading="lazy" src="机器人硬件番外/原图/ODrive-v3.5-MotorCell.png" alt="ODrive v3.5的M0功率级，点击打开原图"></a><figcaption>ODrive v3.5的M0功率级</figcaption></figure><details><summary>展开判断过程</summary><p>B相低侧经R27、C相低侧经R28回到PGND。各500µΩ，10A对应5mV。R27的差分信号经U4内部放大，由SO1经R26引出，可以对照M0_SO1处模拟电压与ADC2的JDR1；另一路是SO2和ADC3。<code>Firmware/Board/v3/board.cpp</code>处理M0注入采样。对于无中性线的三线绕组，两路同一时刻均有效时，Ia＝−Ib−Ic＝−2A。这样省去一路测量，代价是任一测量偏差都会带入重建的A相。若读数方向相反，先核电流符号与零点，再用转矩方向判断。</p><a href="机器人硬件番外/原图/ODrive-v3.5.pdf">打开完整原理图</a></details></section>
 <section id="chips"><h2>四、读合封芯片，先找封装边界</h2>
 <p>按三个问题读原厂框图：谁计算FOC？谁驱动栅极？电机相电流流过哪组功率管？下表前两款是ST明确标为系统级封装（SiP）的器件。后两款展示另外两种功能集成方式，表中按原厂公开功能描述。</p>
 <table><thead><tr><th>器件</th><th>控制与驱动</th><th>三相功率管</th></tr></thead><tbody>
