@@ -81,7 +81,7 @@
 <details><summary>换板判断　同一计算模块换一块载板后没有串口输出，应先保留哪些观察记录？</summary><p>同步记录模块端电压、使能与复位，再看模块TX和连接器TX。模块端有波形时沿电平转换、接线与接收参数继续查。两处都静默时还需确认控制台选择和启动介质。</p><nav aria-label="小电脑与载板工程对照"><a href="机器人硬件番外/哈尔滨工业大学（深圳）南工骁鹰Jetson NX载板.html">哈尔滨工业大学（深圳）南工骁鹰Jetson NX载板</a></nav></details></section>
 <section id="vision"><h3>9　视觉采集与帧同步</h3>
 <p><strong>主要目标</strong>　从像素时钟、行有效和帧同步追到一帧数据写入内存。</p><p>先用Arducam Pico4ML对读原图、PIO与DMA，再对照RM作者板图辨认同步网络。Linux载板案例继续读缓冲区如何交给应用。</p>
-<nav aria-label="视觉采集与帧同步首读"><a href="机器人硬件番外/视觉采集与帧同步.html">进入视觉采集与帧同步</a><a href="机器人硬件番外/整机板卡学习路线.html#frame">整机中的位置</a></nav>
+<nav aria-label="视觉采集与帧同步首读"><a href="机器人硬件番外/视觉采集与帧同步.html">进入视觉采集与帧同步</a><a href="机器人硬件番外/视觉采集与帧同步.html#frame-display">从一帧到屏幕上的一个像素</a><a href="机器人硬件番外/整机板卡学习路线.html#frame">整机中的位置</a></nav>
 <details><summary>换板判断　320×240的灰度图每像素1字节，DMA每次搬4字节，计数19200能证明取得了完整一帧吗？</summary><p>紧密排列时19200×4＝76800字节，容量相符。还要在相邻帧边界之间核对240行、每行320个有效字节，以及DMA起点与行填充。仅凭总量不能排除跨帧拼接。</p><nav aria-label="视觉采集与帧同步工程对照"><a href="Rockchip RV摄像机与OpenIPC选学支线.html#luckfox-boards">Luckfox各板型的原图与设备树</a><a href="机器人硬件番外/小电脑与载板.html#buffer">Radxa载板的帧缓冲交付</a></nav></details></section>
 <section id="log"><h3>10　遥测记录与人机界面</h3>
 <p><strong>主要目标</strong>　区分采样、绘屏、介质提交和主机读回，判断能否认定同一条记录。</p><p>先在北京工业大学PIP彩屏功率计看采样与刷新，再在西浦太仓OmniX战队SirinEmbedOS中沿主机请求和NOR记录页分别追踪。</p>
