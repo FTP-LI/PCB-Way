@@ -5,6 +5,7 @@
 #include <stdio.h>
 #include <string.h>
 static unsigned char flash[3 * 4096];
+static uint32_t interrupted_address;
 static size_t offset(uint32_t address, size_t bytes) {
     assert(address >= SRNOS_BLACKBOX_PARTITION_BASE);
     size_t start = address - SRNOS_BLACKBOX_PARTITION_BASE;
@@ -19,6 +20,7 @@ static bool program(void *ctx, uint32_t address, const void *src, size_t n) {
     unsigned char *dst = flash + offset(address,n);
     const unsigned char *data = src;
     assert(n && (address >> 8) == ((address+n-1) >> 8));
+    if (address == interrupted_address && n == 4) return false;
     for (size_t i=0; i<n; i++) dst[i] &= data[i];
     return true;
 }
@@ -49,5 +51,22 @@ int main(void) {
     page[32] ^= 1;
     assert(SRNOS_BlackboxRingReadAfter(&ring,15,&record)==SRNOS_BLACKBOX_EMPTY);
     puts("cursor=15 sequence=16 timestamp_us=1016 type=7 length=3; changed payload rejected");
+    /* Restore the earlier test byte in the simulated fixture. Leave record 17
+       programmed except for its commit word, then mount a fresh reader. */
+    page[32] ^= 1;
+    const uint32_t next_page = 0x102200;
+    interrupted_address = next_page + 28;
+    assert(SRNOS_BlackboxRingAppend(&ring,7,1017,data,sizeof data,&sequence)
+           == SRNOS_BLACKBOX_IO_ERROR);
+    assert(sequence == 0);
+    const unsigned char *partial = flash + offset(next_page,256);
+    assert(!memcmp(partial, "SBR1", 4) && !memcmp(partial+32, data, sizeof data));
+    assert(!memcmp(partial+28, "\xff\xff\xff\xff", 4));
+    SRNOS_BlackboxRing remounted = {0};
+    assert(SRNOS_BlackboxRingMount(&remounted,&io,&cfg) == SRNOS_BLACKBOX_OK);
+    assert(SRNOS_BlackboxRingReadAfter(&remounted,15,&record) == SRNOS_BLACKBOX_OK);
+    assert(record.sequence == 16 && record.timestamp_us == 1016);
+    assert(SRNOS_BlackboxRingReadAfter(&remounted,16,&record) == SRNOS_BLACKBOX_EMPTY);
+    puts("record 17 body present, commit FF FF FF FF; after remount: cursor 15 -> 16, cursor 16 -> EMPTY");
     return 0;
 }
