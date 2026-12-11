@@ -18,6 +18,7 @@
 连接与外围,XT30PW-M30.G.Y,3,db3ebbe3384b13e0b8d856a1d80261bb44a959c89a5d599e6523ba7868bc5523,https://datasheet.lcsc.com/datasheet/pdf/f40c503d729038bd14858056d73ccb74.pdf?productCode=C431092,先对公母端与焊脚尺寸，再查额定电流及测试条件。
 连接与外围,XT60PW-F,2,c9e1f23a1f0786a6c91f3d447581274a7cf32cbbcb8dfbe9127a3ed114b68e49,https://akizukidenshi.com/goodsaffix/XT60PW.pdf,先对公母端与焊脚尺寸，再查额定电流及测试条件。
 连接与外围,XT60PW-M,2,699cc46c9bacbd3ec9ab771749bdecc3f49385f7210bc0930bec11bbe4a65e4e,https://www.rcscomponents.kiev.ua/datasheets/XT60PW%20SPEC.pdf,先对公母端与焊脚尺寸，再查额定电流及测试条件。
+供配电与保护,AON7264E,6,577dd1daef82662353475240869df5acbcf2c32e09d011e8e6f3f0a0ef6e8483,https://www.aosmd.com/sites/default/files/res/datasheets/AON7264E.pdf,南工骁鹰载板Q10。第1页核对DFN3×3引脚和不同栅压下的导通电阻。
 供配电与保护,TPD4E02B04DQA,25,e2d3d781fe75b7e5476be9f01e7a34ef257c44a87be80ef851c6b9b49e083298,https://www.ti.com/lit/ds/symlink/tpd4e02b04.pdf,第3页区分保护通道、接地脚和可用于直通布线的NC焊盘。
 供配电与保护,ME6118A33PG,17,a7f450566318afe8ad0a90a04ea17a9e1f866f262ba484f01bbda97f0f66f5b7,https://atta.szlcsc.com/upload/public/pdf/source/20180709/C236722_8C795604A62DB63E4DCCB1C55FB5CFAC.pdf,第2页订购表将A33PG对应到固定3.3V、SOT89-3；系列中还有不同引脚排列。
 供配电与保护,RS3236,22,6495c524c51dbfa97351e760f4271e60e2202a266e1109d4dc393867197a10ab,https://datasheet.lcsc.com/datasheet/pdf/c86399afc3f3fc4869e9316b18e15e05.pdf?productCode=C42459590,线性稳压器。对照C.2第2页与C.8第5页的4脚说明，再查C.8第11页的压差测试条件。
