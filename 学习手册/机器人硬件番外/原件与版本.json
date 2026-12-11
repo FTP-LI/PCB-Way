@@ -828,6 +828,15 @@
     "公开图件": "原图/linkzap-icap-a.png"
   },
   {
+    "作者": "Fjiqiren3／长安大学VGD",
+    "版本": "663c36944005414b0e08dabe9e591448e298e5a5",
+    "字节": 180710,
+    "SHA256": "f3227738110b32b23ab9adda1212ced6a4561ef039396939e4e7a2210cf398bb",
+    "来源": "https://gitee.com/fjiqiren3/linkzajiaozhunxitongzhunxitong/blob/663c36944005414b0e08dabe9e591448e298e5a5/SCH_InfiniteCap_Control_Ver1.1_2026-07-25.pdf",
+    "许可与下载": "CC BY-NC-SA 4.0；保留原版PDF，PNG为控制板局部裁切。",
+    "公开图件": "原图/linkzap-u15.png"
+  },
+  {
     "作者": "Arducam",
     "版本": "e3347e20e03ece81c1afaf28e0a2f1e273e4937d",
     "本地归档": "ArduCAM/原厂采集/README.md",
