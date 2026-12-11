@@ -21,6 +21,25 @@
 <ol class="course-list"><li><strong>测电流。</strong>电流流过1mΩ分流器时，10A只产生10mV压差。放大50倍后，相对零点的变化是0.5V。程序还要减去零点偏置，保留方向。</li>
 <li><strong>把电流转到转子坐标。</strong>三线电机同一时刻满足Ia+Ib+Ic=0。若测得Ib=3A、Ic=−1A，则Ia=−2A。以ODrive的约定，Clarke变换得Iα=Ia、Iβ=(Ib−Ic)/√3≈2.31A。Park变换随转子电角旋转坐标；电角为零时，Id=−2A、Iq≈2.31A。</li>
 <li><strong>把误差转回电压。</strong>若目标Iq为3A，当前误差约0.69A。PI的比例项响应当前偏差，积分项累积持续偏差；输出是电压请求。逆Park变换回到静止坐标，空间矢量调制用母线电压和可用开关时间合成平均电压，下一轮再测电流。</li></ol>
+<details id="current-to-pwm"><summary>接着算到定时器　0.69A的误差怎样影响三相输出？</summary>
+<p>沿用上面的Ib＝3A、Ic＝−1A。为看清一次调节，假设采样与输出的电角度都为0°，Id目标为0A，Iq目标为3A，比例增益取2V/A，前馈电压和本轮开始时的积分项均为零。以下按ODrive的fw-v0.5.6计算，增益和负载是教学假设。</p>
+<ol>
+<li><strong>先算两个方向的误差。</strong>实测Id＝−2A、Iq＝4/√3A。因此d轴误差为2A，q轴误差约为0.691A。分别乘以比例增益，得到4V和约1.381V的电压请求。即使只想提高转矩，也要同时纠正d轴上的偏差。</li>
+<li><strong>把电压换成调制量。</strong><code>foc.cpp</code>第115～155行用母线电压的2/3作换算基准。24V母线对应16V，两个请求各除以16V，得到0.25和约0.086325。输出电角为0°，逆Park变换后α、β分量仍为这两个值。输出角度变化时，要先按下一个算例补偿时刻，再做旋转。</li>
+<li><strong>在一个周期内分配开关时间。</strong><code>utils.cpp</code>的<code>SVM()</code>按电压矢量位置选扇区。两分量均为正且α大于β/√3，进入第一扇区。此处用相邻两个开关状态合成平均电压，分配的时间比例为t1＝α−β/√3、t2＝2β/√3。剩余时间均分到两侧，得到tA＝(1−t1−t2)/2，tB＝tA＋t1，tC＝tB＋t2。</li>
+<li><strong>换成比较寄存器的整数。</strong>本例三个时序约为0.350080、0.550240、0.649920。<code>Board/v3/Inc/main.h</code>第70行给出3500个计数。<code>Motor::pwm_update_cb()</code>在输出已使能且控制计算成功时把每个时序乘3500，转换为无符号整数并舍去小数。随后<code>apply_pwm_timings()</code>写入CCR1、CCR2、CCR3。算得1225、1925、2274。复算时保留中间精度，过早把0.649920写成0.65会让末项多出一个计数。</li>
+</ol>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code>// Firmware/MotorControl/utils.cpp，第一扇区
+float t1 = alpha - one_by_sqrt3 * beta;
+float t2 = two_by_sqrt3 * beta;
+tA = (1.0f - t1 - t2) * 0.5f;
+tB = tA + t1;
+tC = tB + t2;</code></pre>
+<p><strong>只改变母线电压。</strong>假设控制器读到48V，保持同一组电流、目标和增益。归一化基准变成32V，两项调制量减半。三个比较值变为1487、1837、2012，更靠近周期中点1750。原因是同样的平均线电压只需要一半的相间开关时间差。这里改变的是本轮计算使用的母线读数，板型的分压换算另见后面的ODrive工程。</p>
+<p><strong>只改变转矩请求。</strong>回到24V母线，把Iq目标改为12A。合成调制量的幅值超过代码设置的0.8×√3/2，程序把两个分量同时乘约0.560147，保留矢量方向，进入第二扇区，比较值为1259、378、3121。此轮把已有的两轴积分项各乘0.99，避免继续积累当前无法实现的电压请求。本例初始积分为零，衰减后仍为零。未限幅时，程序在算完本轮请求后才把电流误差乘积分增益和采样周期累加，供下一轮使用。</p>
+<p>三组数值已在主机上用作者的扇区判定与时序计算复算。实板上要对齐同一周期的电流、角度、母线读数和比较寄存器，再看下一次有效采样中Iq是否向目标靠近。仅从比较值还推不出实际相电流。</p>
+<p><a href="https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/foc.cpp#L115-L168">PI与限幅</a> · <a href="https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/utils.cpp#L10-L121">六个扇区的时序</a> · <a href="https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/motor.cpp#L685-L706">比较值换算</a> · <a href="https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/motor.cpp#L228-L238">写入CCR</a></p><p class="sheet-local" hidden>本机同版源码　<a href="../资料归档/机器人硬件番外/ODrive/verified/Firmware/MotorControl/foc.cpp">foc.cpp</a> <a href="../资料归档/机器人硬件番外/ODrive/verified/Firmware/MotorControl/utils.cpp">utils.cpp</a> <a href="../资料归档/机器人硬件番外/ODrive/verified/Firmware/MotorControl/motor.cpp">motor.cpp</a> <a href="../资料归档/机器人硬件番外/ODrive/verified/Firmware/Board/v3/Inc/main.h">main.h</a></p>
+</details>
 <details id="sample-angle"><summary>跟着代码算一次：为什么电流样本还要带时间戳？</summary>
 <p>在纸上画一根向上的电流箭头，设静止坐标中的Iα＝0A、Iβ＝4A。转子电角为0°时，d轴向右、q轴向上，因而Id＝0A、Iq＝4A。现在保持这组采样值，单独改变计算使用的角度，就能看出角度误差会怎样进入电流环。</p>
 <p>沿用前面的7对极、600转/分，假设匀速正转。若使用的电角比采样时刻超前100µs，就会多转7×600÷60×360°×0.0001＝2.52°。按下方代码，Id＝4sin(2.52°)≈0.176A，Iq＝4cos(2.52°)≈3.996A。若Id目标为0A，调节器此时会试图消除约0.176A的表观偏差。这组数是坐标变换算例。</p>
