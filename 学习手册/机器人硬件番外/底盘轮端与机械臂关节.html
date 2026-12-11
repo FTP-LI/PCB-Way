@@ -23,7 +23,54 @@ turnAngle += (int64_t)d * 14680064 / 17578125;</code></pre>
   108   108 0 0</code></pre>
 <p>把上面两行当作构造的串口记录。第一列左轮变化−12，第二列右轮变化−10。若两次实际采样相隔0.100s，平均计数速率分别为−120和−100计数/秒。要换算轮速，先确定这款减速箱和编码方式下的车轮每转一圈对应的计数，再用计数速率除以该值。要推算地面速度，还要知道有效轮周长及打滑情况。</p>
 <p>末两列为左右编码器的错误标志。连续两次都为0时，仍可在D8和PE2上记录边沿，核对左轮计数是否跟得上。两个轮子的计数由程序先后读出，精确比较快速变化的轮速时还要保留实际读取时刻。</p>
-<a data-local-original="../../资料归档/机器人硬件番外/Pololu/3pi-plus-32u4/examples/Encoders/Encoders.ino" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/examples/Encoders/Encoders.ino#L33-L126">Pololu原厂编码器示例</a></details></section><section id="line-follow"><h2>从地面反光到左右轮PWM</h2>
+<a data-local-original="../../资料归档/机器人硬件番外/Pololu/3pi-plus-32u4/examples/Encoders/Encoders.ino" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/examples/Encoders/Encoders.ino#L33-L126">Pololu原厂编码器示例</a></details></section><section id="motor-self-test"><h2>同一次转向，为什么要读两只编码器和一个陀螺仪？</h2>
+<p>继续读Pololu的LCD版<code>selfTest()</code>。通过电池检查和IMU识别后，程序给左右轮相反的命令。编码器回答轮轴各转了多少，陀螺仪回答车身当时转得多快。若轮子在打滑，两种观察可能给出不同的判断。</p>
+<h3>先按程序顺序标出三个时刻</h3>
+<ol><li><strong>开始。</strong>在<a data-local-original="../../资料归档/机器人硬件番外/Pololu/lcd.pdf#page=2" href="https://www.pololu.com/file/0J1790/3pi-plus-32u4-control-board-schematic.pdf#page=2">原图第2页</a>定位两颗DRV8838及左右编码器。程序先分别读取并清零计数，再执行<code>setSpeeds(90,−90)</code>。按默认方向配置，D10与D9的比较值都为90，PWM占空比均为90÷400＝22.5%，左右方向脚电平相反。</li>
+<li><strong>等待250ms后。</strong>在<a data-local-original="../../资料归档/机器人硬件番外/Pololu/lcd.pdf#page=3" href="https://www.pololu.com/file/0J1790/3pi-plus-32u4-control-board-schematic.pdf#page=3">原图第3页</a>沿SCL、SDA找到LSM6DS33。程序调用<code>imu.read()</code>，取<code>g.z</code>作为角速度原始码。这里取的是一次读数，没有把250ms内的角速度积分成角度。</li>
+<li><strong>发出零命令，再等待100ms。</strong>程序先读并清零左轮计数，再读并清零右轮计数。两者包含停车命令后的运动。计数窗口约350ms，还包含总线读取等开销。它们不能直接除以0.25s作为驱动期间的平均计数速率。</li></ol>
+<p><a data-local-original="../../资料归档/机器人硬件番外/逐版原件/pololu/pololu-3pi-plus-32u4-arduino-library/f178eca84ec7/examples/DemoForLCDVersion/DemoForLCDVersion.ino.html#L311-L332" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/examples/DemoForLCDVersion/DemoForLCDVersion.ino#L311-L332">自检时序</a> · <a data-local-original="../../资料归档/机器人硬件番外/逐版原件/pololu/pololu-3pi-plus-32u4-arduino-library/f178eca84ec7/src/Pololu3piPlus32U4Motors.cpp.html#L51-L97" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/src/Pololu3piPlus32U4Motors.cpp#L51-L97">方向和定时器比较值</a> · <a data-local-original="../../资料归档/机器人硬件番外/逐版原件/pololu/pololu-3pi-plus-32u4-arduino-library/f178eca84ec7/src/Pololu3piPlus32U4Encoders.cpp.html#L121-L141" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/src/Pololu3piPlus32U4Encoders.cpp#L121-L141">两次独立读数与清零</a></p>
+<h3>把三项读数送入同一个判断</h3>
+<p>先选Standard示例，再把左计数从250改成212。程序要求三个数都严格落在各自区间内部。即使另两项符合条件，等于端点也会失败。输入值均为演算样本，正负号沿用原程序。</p>
+<div style="padding:1rem;background:#f1f5f8;border-left:3px solid #28536a">
+<label>示例 <select id="drive-preset" style="max-width:100%;font:inherit"><option>Standard</option><option>Turtle</option><option>Hyper</option><option>边界值</option><option>车轮有计数，车身未转</option><option>自定义</option></select></label>
+<p style="display:flex;flex-wrap:wrap;gap:.7em"><label>左计数 <input id="drive-l" type="number" min="-32768" max="32767" value="250" style="width:6em"></label><label>右计数 <input id="drive-r" type="number" min="-32768" max="32767" value="-250" style="width:6em"></label><label>Z轴原始码 <input id="drive-z" type="number" min="-32768" max="32767" value="-6000" style="width:6em"></label></p>
+<output id="drive-prompt" aria-live="polite"></output><p id="drive-reason"></p>
+</div>
+<script>
+(()=>{
+ const el=k=>document.getElementById('drive-'+k),fields=['l','r','z'].map(el),choice=el('preset');
+ const examples=[[250,-250,-6000],[170,-170,-1500],[250,-250,12000],[212,-250,-6000],[250,-250,0]];
+ const windows=[['Standrd?',212,288,-7000,-5000],['Turtle?',140,200,-1800,-1200],['Hyper?',130,370,9500,17000]];
+ function check(){
+  const out=el('prompt'),reason=el('reason');reason.textContent='';
+  if(fields.some(x=>!x.value||!x.validity.valid)){out.textContent='请填写三个有符号16位整数。';return}
+  const [l,r,z]=fields.map(x=>x.valueAsNumber);
+  const ok=windows.find(([,lo,hi,a,b])=>l>lo&&l<hi&&r> -hi&&r< -lo&&z>a&&z<b);
+  out.textContent=ok?'LCD提示　'+ok[0]+'　等待按键确认。':'LCD提示　FAIL。失败页的Z轴显示值为'+Math.trunc(z/100)+'。';
+  if(ok)reason.textContent='按A看原始读数，按B确认后显示PASS，按C判为失败。';
+  else{const row=windows.find(([,lo,hi,a,b])=>z>a&&z<b);
+   reason.textContent=row?'按Z轴候选区间检查轮端。左轮应大于'+row[1]+'且小于'+row[2]+'，右轮应大于'+(-row[2])+'且小于'+(-row[1])+'。':'Z轴不在任一候选区间内。先核对本次陀螺仪事务是否完整，再看车身是否实际转动。';}
+ }
+ choice.addEventListener('change',()=>{const e=examples[choice.selectedIndex];if(e)fields.forEach((x,i)=>x.value=e[i]);check()});
+ fields.forEach(x=>x.addEventListener('input',()=>{choice.selectedIndex=5;check()}));check();
+})();
+</script>
+<details><summary>原代码的判定范围和显示单位</summary>
+<pre><code>LCD提示      左计数        右计数         Z轴原始码
+Standrd?    213～287     −287～−213     −6999～−5001
+Turtle?     141～199     −199～−141     −1799～−1201
+Hyper?      131～369     −369～−131      9501～16999</code></pre>
+<p>表内写出可通过的最小和最大整数。Hyper分支的Z轴符号与另两种相反，换车型时不能只按轮子快慢放宽范围。失败页把Z轴原始码整数除以100，例如−6000显示为−60。通过候选判断后按A看到的却是原始码−6000。两处数字都没有换算成度每秒。</p>
+<p><a data-local-original="../../资料归档/机器人硬件番外/逐版原件/pololu/pololu-3pi-plus-32u4-arduino-library/f178eca84ec7/examples/DemoForLCDVersion/DemoForLCDVersion.ino.html#L333-L359" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/examples/DemoForLCDVersion/DemoForLCDVersion.ino#L333-L359">车型分支与失败显示</a> · <a data-local-original="../../资料归档/机器人硬件番外/逐版原件/pololu/pololu-3pi-plus-32u4-arduino-library/f178eca84ec7/examples/DemoForLCDVersion/DemoForLCDVersion.ino.html#L361-L392" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/examples/DemoForLCDVersion/DemoForLCDVersion.ino#L361-L392">按键与最终结果</a></p></details>
+<details id="drive-sample"><summary>读图自查　LCD读到非零Z值，能证明本次收到了完整样本吗？</summary>
+<p>先核对器件，再看总线。<code>init()</code>检查两颗传感器的身份。转向配置向LSM6DS33的CTRL2_G（0x11）写0x7C，作者注释为833Hz、±2000°/s。配置的输出速率和主机读取次数是两个量。例程从0x22请求连续六字节，第五、第六字节依次为Z轴低位与高位。例如90 E8按有符号16位解释为−6000。</p>
+<p><code>IMU::read()</code>依次读加速度、角速度、磁场。加速度读失败会提前返回。读取角速度只收到五字节时，<code>readAxes16Bit()</code>将错误码设为50，在更新三轴值前返回。自检随后直接取<code>g.z</code>，这里没有先检查错误码。</p>
+<p><strong>区分上电和复用。</strong>原库把角速度向量初始化为零。按这条开机路径，首次短读保留0，即使左右计数为250与−250，也会失败。另做一次对照，特意把之前的Z值设为−6000，再模拟短读，才会出现Standrd?。后者用于说明复用旧数据的影响。实板要把本次I²C字节数、错误状态、Z值与PWM时刻一起保存。</p>
+<p><a data-local-original="../../资料归档/机器人硬件番外/逐版原件/pololu/pololu-3pi-plus-32u4-arduino-library/f178eca84ec7/src/Pololu3piPlus32U4IMU.cpp.html#L11-L23" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/src/Pololu3piPlus32U4IMU.cpp#L11-L23">器件识别</a> · <a data-local-original="../../资料归档/机器人硬件番外/逐版原件/pololu/pololu-3pi-plus-32u4-arduino-library/f178eca84ec7/src/Pololu3piPlus32U4IMU_declaration.h.html#L17-L30" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/src/Pololu3piPlus32U4IMU_declaration.h#L17-L30">地址与寄存器</a> · <a data-local-original="../../资料归档/机器人硬件番外/逐版原件/pololu/pololu-3pi-plus-32u4-arduino-library/f178eca84ec7/src/Pololu3piPlus32U4IMU_declaration.h.html#L77-L82" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/src/Pololu3piPlus32U4IMU_declaration.h#L77-L82">向量初值</a> · <a data-local-original="../../资料归档/机器人硬件番外/逐版原件/pololu/pololu-3pi-plus-32u4-arduino-library/f178eca84ec7/src/Pololu3piPlus32U4IMU.cpp.html#L78-L93" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/src/Pololu3piPlus32U4IMU.cpp#L78-L93">量程设置</a> · <a data-local-original="../../资料归档/机器人硬件番外/逐版原件/pololu/pololu-3pi-plus-32u4-arduino-library/f178eca84ec7/src/Pololu3piPlus32U4IMU.cpp.html#L144-L180" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/src/Pololu3piPlus32U4IMU.cpp#L144-L180">三路读取顺序</a> · <a data-local-original="../../资料归档/机器人硬件番外/逐版原件/pololu/pololu-3pi-plus-32u4-arduino-library/f178eca84ec7/src/Pololu3piPlus32U4IMU.h.html#L61-L85" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/src/Pololu3piPlus32U4IMU.h#L61-L85">字节数检查与拼接</a></p></details>
+<details><summary>在电脑上复核54组边界与短读结果</summary>
+<p>本机根目录执行<code>python "阶段成果/Pololu底盘联合自检复算.py"</code>。公开版可下载<a href="../../阶段成果/Pololu底盘联合自检复算.py">Pololu底盘联合自检复算.py</a>，用<code>--src</code>指定<a href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/tree/f178eca84ec75782729539372e06b993f7aa6215/">Pololu固定提交</a>的源码目录，<code>--cc</code>指定TinyCC。</p>
+<p>脚本核验三个文件的散列值，保留作者的读取顺序、数据拼接、判断和按键分支，以主机函数代替硬件接口。对三个车型的三项输入，分别检查两个端点及各自相邻的两个整数，共54组。另测A后按B、按C、五字节短读与六字节完整读取。所有断言通过。延时只累计程序指定的等待值，实际I²C时长、PWM波形和轮端惯性仍需实板测量。</p></details></section><section id="line-follow"><h2>从地面反光到左右轮PWM</h2>
 <p>上一节的Encoders例程报告轮子转了多少。现在改读同一提交的LineFollowerPID。它用五个朝下的传感器判断黑线偏向哪边，调整左右轮命令，下一轮再测黑线位置。这里闭环控制的是黑线位置。即使两轮收到相同命令，负载不同也会让轮速不同。</p>
 <h3>先看中间一路，为什么模拟引脚不用ADC？</h3>
 <p>在<a data-local-original="../../资料归档/机器人硬件番外/Pololu/lcd.pdf#page=3" href="https://www.pololu.com/file/0J1790/3pi-plus-32u4-control-board-schematic.pdf#page=3">原图第3页</a>的左下角找到U17。光敏三极管的集电极与C50（2.2nF）相接，另一条支路经R49（220Ω）到DOWN3。回到<a data-local-original="../../资料归档/机器人硬件番外/Pololu/lcd.pdf#page=1" href="https://www.pololu.com/file/0J1790/3pi-plus-32u4-control-board-schematic.pdf#page=1">原图第1页</a>追到A2。虽然名字带A，程序在这里把引脚当作数字输入，测的是从释放到读到低电平所用的时间。</p>
