@@ -1,0 +1,81 @@
+{
+  "作者": "SuperPixelElectronics",
+  "提交": "69064b647bad5d2a34caebd172718c8dbe3fe998",
+  "硬件和图像许可": "CC BY-NC-SA 4.0",
+  "设备树许可": "GPL-2.0",
+  "原件": [
+    {
+      "文件": "rk3588-pixelcard-core.dts",
+      "来源": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/%E8%AE%BE%E5%A4%87%E6%A0%91/rk3588-pixelcard-core.dts",
+      "SHA256": "360cf81252e827a6694ace1f06e026a519abb60c6d54f47b3b406745af24c732",
+      "Git blob": "e774303742c498934f13468d82aacf09df5d0bde"
+    },
+    {
+      "文件": "RK3588.pdf",
+      "来源": "https://raw.githubusercontent.com/SuperPixelElectronics/Embedded_Core_Boards/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/RK3588%E6%A0%B8%E5%BF%83%E6%9D%BF/Project%20Outputs%20for%20RK3588/RK3588.pdf",
+      "SHA256": "ac9da2caf9cf58c9ed388366827130e3771cacd34d85078b97d778ae8bfa6350",
+      "Git blob": "60ee95f938717ef7f3f99d17c2ffd31dbc6fbc80"
+    },
+    {
+      "文件": "RK3588电源调试.xlsx",
+      "来源": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards/blob/69064b647bad5d2a34caebd172718c8dbe3fe998/RK3588/%E5%85%B6%E4%BB%96%E8%B5%84%E6%96%99/RK3588%E7%94%B5%E6%BA%90%E8%B0%83%E8%AF%95.xlsx",
+      "SHA256": "17ac2a4d2986d6865643c0a501b7c9257701948c60f6483a1d29d940ee54477a",
+      "Git blob": "51cabd7c7e9b013380863147e43213616ecc9d14"
+    }
+  ],
+  "图像": [
+    {
+      "文件": "superpixel-rk860.png",
+      "来源": "RK3588.pdf p.2 [0,38,576,462] pt ×3",
+      "SHA256": "eb2082d2ebd688e1fc12d70664a8660a5b67dcaabf88dd21025527a6f67eae32"
+    },
+    {
+      "文件": "superpixel-rk860-I10.png",
+      "单元格": "Sheet1!I10",
+      "来源": "xl/media/image238.png",
+      "SHA256": "8ce067a652f91adb58995ecbfba1f331fd5661558cc0dde1a538a1178260cf1e"
+    },
+    {
+      "文件": "superpixel-rk860-K10.png",
+      "单元格": "Sheet1!K10",
+      "来源": "xl/media/image268.png",
+      "SHA256": "e9e93811e72e69f997811b20a4fd7a69e36fb25240f4dc20897aea8e1523ca30"
+    },
+    {
+      "文件": "superpixel-rk860-I8.png",
+      "单元格": "Sheet1!I8",
+      "来源": "xl/media/image241.png",
+      "SHA256": "595f8f3d200b3adca3d1e7b0505bf8f6e274b1de70d56b2b4d7d421aeeb89132"
+    },
+    {
+      "文件": "superpixel-rk860-K8.png",
+      "单元格": "Sheet1!K8",
+      "来源": "xl/media/image271.png",
+      "SHA256": "27d96cc7306751e84537593e6102e1487edc219b04ef7e791eef6ec98cee21d4"
+    },
+    {
+      "文件": "superpixel-rk860-I3.png",
+      "单元格": "Sheet1!I3",
+      "来源": "xl/media/image240.png",
+      "SHA256": "f6bdcd225bc110b515a24f523d11ce36fdd8566d1d2f3d16e057c48e56248359"
+    },
+    {
+      "文件": "superpixel-rk860-K3.png",
+      "单元格": "Sheet1!K3",
+      "来源": "xl/media/image270.png",
+      "SHA256": "588a7b7abc0ae2aa5bc6ca256ba2bfb62e9c61fc93850f283e043aade2d348a5"
+    },
+    {
+      "文件": "superpixel-rk860-M10.png",
+      "单元格": "Sheet1!M10",
+      "来源": "xl/media/image327.png",
+      "SHA256": "1a1bfe3a33a0ec4fa51416f9cf57ca3b24c5e097622aed29fe99d3321c7b0ab5"
+    },
+    {
+      "文件": "superpixel-rk860-N10.png",
+      "单元格": "Sheet1!N10",
+      "来源": "xl/media/image351.png",
+      "SHA256": "c8f2a7fe5ebc98f4c3ab4638049d00b7fcc5b05dd78d3a06598372c4a473d944"
+    }
+  ]
+}
