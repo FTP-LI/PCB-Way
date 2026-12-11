@@ -21,7 +21,7 @@
 <p><strong>沿负载回路读。</strong>CN1的2脚接24V，送到U1的7脚IN。6脚SW经L1到5V，再由U2的2脚送到主板。返回线从U2的7脚经GND回到CN1的1脚。要读稳压输出，测L1后端的5V相对GND。直接测SW会看到开关动作。</p>
 <p><strong>沿指示与反馈分别读。</strong>5V经R7和LED1到地，R7限制灯电流。这个接法容易观察供电是否存在，但肉眼可能漏掉短时跌落。U1的8脚PG由R1上拉至VCC。按MP9943手册第13～14页，PG是开漏输出，内部判断依据包括FB反馈。FB上升至参考值的90%后，PG典型延迟约90µs才拉高；回落至84%时拉低。使能撤销或过热关断也会让PG变低。图上U2只引出供电和地，要观察PG应在底板取信号。</p>
 <p><strong>用同一负载变化对齐波形。</strong>在底板C6两端和主板受电端各测一次本地电压，使用同步差分测量。若前者保持稳定而后者下跌，继续量板间正极和地回路各自的压差。若两处同时下陷，回查U1输入、输出与PG边沿。要认定发生复位，还需对照主板复位脚或启动记录。以上是根据原图提出的判断方法，实际板上的跌落幅值与复位原因待测。</p>
-<p><a href="https://www.monolithicpower.cn/cn/documentview/productdocument/index/version/2/document_type/Datasheet/lang/en/sku/MP9943GQ-Z/document_id/865/#page=13">MP9943原厂手册</a> <a class="sheet-local" hidden href="../../资料归档/主要器件数据手册/供配电与保护/MP9943GQ-Z.pdf#page=13">本机手册第13页</a></p></details></section><section id="vehicle-review"><h2>整机读图自查　底盘起步后，为什么画面停了一下？</h2>
+<p><a data-sheet-preview="../../资料归档/机器人硬件番外/图页核验/页内预览/b823eb6f17078685/13.png" data-local-original="../../资料归档/机器人硬件番外/MPS/MP9943-Rev1.1/MP9943.pdf#page=13" href="https://www.monolithicpower.cn/cn/documentview/productdocument/index/version/2/document_type/Datasheet/lang/en/sku/MP9943GQ-Z/document_id/865/#page=13">MP9943原厂手册</a> <a class="sheet-local" hidden href="../../资料归档/主要器件数据手册/供配电与保护/MP9943GQ-Z.pdf#page=13">本机手册第13页</a></p></details></section><section id="vehicle-review"><h2>整机读图自查　底盘起步后，为什么画面停了一下？</h2>
 <p>设一台巡检车的电机驱动器与计算载板共用电池和一段线束。功率计装在分支之前，相机由载板供电。起步指令发出后，上位机画面停顿。沿用刚才比较供电两端的方法，先独立回答下面三个问题，再展开判断过程。</p>
 <ol><li>功率计读到的母线电压，距离模块真正取电的引脚还有哪些连接？</li><li>怎样区分载板重新启动、采集漏帧和应用显示积压？</li><li>需要哪些证据，才能把事后读出的日志与这一次停顿对应起来？</li></ol>
 <details><summary>沿电源、复位和帧队列依次判断</summary>
