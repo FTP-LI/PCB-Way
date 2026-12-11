@@ -97,7 +97,7 @@ sel.onchange=change;tick.onchange=draw;sel.selectedIndex=2;change()})()</script>
 <pre>轮轴转角 = 64 × 0.001533981 ≈ 0.09817rad
 前进量 = 0.033 × (0.09817 + 0.09817) ÷ 2
        ≈ 0.00324m = 3.24mm</pre>
-<p><a data-local-original="../资料归档/RoboMaster与测量工程/精选原件/OpenCR-Firmware/68ec75d8a400949580ecf263e0105ea9743b878e/turtlebot3/examples/turtlebot3_burger/turtlebot3_core/turtlebot3_core.ino.html#L500-L555" href="https://github.com/ROBOTIS-GIT/OpenCR/blob/68ec75d8a400949580ecf263e0105ea9743b878e/arduino/opencr_arduino/opencr/libraries/turtlebot3/examples/turtlebot3_burger/turtlebot3_core/turtlebot3_core.ino#L500-L555">calcOdometry</a>用IMU四元数取得航向，再用这一小段运动的中间航向把前进量分到x和y方向。以下复算把航向固定为零，所以只比较x。相邻发布间隔设为33ms，3.24mm÷33ms约为0.0982m/s。这里的64个计数是给定样本，未用命令反推实测位置。</p>
+<p><a data-local-original="../资料归档/RoboMaster与测量工程/精选原件/OpenCR-Firmware/68ec75d8a400949580ecf263e0105ea9743b878e/turtlebot3/examples/turtlebot3_burger/turtlebot3_core/turtlebot3_core.ino.html#L500-L555" href="https://github.com/ROBOTIS-GIT/OpenCR/blob/68ec75d8a400949580ecf263e0105ea9743b878e/arduino/opencr_arduino/opencr/libraries/turtlebot3/examples/turtlebot3_burger/turtlebot3_core/turtlebot3_core.ino#L500-L555">calcOdometry</a>用IMU四元数取得航向，再用这一小段运动的中间航向把前进量分到x和y方向。以下复算把航向固定为零，所以只比较x。转弯时可在<a href="机器人硬件番外/整机板卡学习路线.html#burger-trip">整机第一课</a>比较里程计与陀螺仪，观察跨过±180°时的位置变化。相邻发布间隔设为33ms，3.24mm÷33ms约为0.0982m/s。这里的64个计数是给定样本，未用命令反推实测位置。</p>
 <h4>三　拔掉一条反馈记录，再对照三种输出</h4>
 <p>先连续看第1～5步。第3步只模拟一次右轮超时，第4步恢复两轮应答能力。观察主控是否真的再次发出位置请求。图中两条横线分别表示里程计累计值和由最后一对有效编码器数据累计的直行距离。</p>
 <div id="burger-lab"><label>观察步骤<select id="burger-step"></select></label><div class="burger-keys"><button type="button">上一步</button><button type="button">下一步</button></div>

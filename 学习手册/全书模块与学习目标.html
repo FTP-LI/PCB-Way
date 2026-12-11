@@ -45,7 +45,7 @@
 <p><strong>读完自查</strong>　选一个现象，写出已验证的最远节点和下一个能区分故障原因的观察点。</p>
 <nav><a href="10 RK3566与LPDDR4核心板验证.html">10 RK3566与LPDDR4核心板验证</a><a href="11 RK3588核心板或主控板.html#pixelcard">SuperPixel核心板与底板</a><a href="从原理图到首板验证的参考工程导读.html#hand">RK3566手持终端</a><a href="从原理图到首板验证的参考工程导读.html#cm5-hub">Radxa CM5 IO Board的USB集线器</a><a href="imrx的RK3588四层测试板.html">imrx的RK3588四层测试板</a></nav></section>
 <details id="robotics"><summary>机器人整机模块与主要目标</summary><h2>选学｜从电池插头到上位机记录</h2>
-<p>想按顺序学，先跟着<a href="机器人硬件番外/整机板卡学习路线.html">仓储底盘的整机路线</a>走一遍。复习时，先回答“换板判断”，再展开“对图自查”。先在图上找出起点和终点，说清一个设计取舍，再指出能区分两种解释的测点或代码位置。三项都能独立完成，再展开答案核对。各板来自独立工程，题设读数用于演算。</p>
+<p>先用<a href="机器人硬件番外/整机板卡学习路线.html#burger-trip">整机第一课</a>对照一次转弯的轮端与车身记录，再跟着<a href="机器人硬件番外/整机板卡学习路线.html">仓储底盘的整机路线</a>走一遍。复习时，先回答“换板判断”，再展开“对图自查”。先在图上找出起点和终点，说清一个设计取舍，再指出能区分两种解释的测点或代码位置。三项都能独立完成，再展开答案核对。各板来自独立工程，题设读数用于演算。</p>
 <nav class="course-index" aria-label="整机十个模块"><ol><li><a href="#assembly">装配、线束与保护</a></li><li><a href="#energy">供配电与储能</a></li><li><a href="#meter">功率测量</a></li><li><a href="#control">主控与扩展</a></li><li><a href="#bus">通信与调试</a></li><li><a href="#drive">轮端驱动与机械臂关节</a></li><li><a href="#motion">姿态与位置传感</a></li><li><a href="#computer">小电脑与载板</a></li><li><a href="#vision">视觉采集与帧同步</a></li><li><a href="#log">遥测记录与人机界面</a></li></ol></nav>
 <section id="assembly"><h3>1　装配、线束与保护</h3>
 <p><strong>主要目标</strong>　沿电池正极和回流线找到接触面，判断一处压降会影响哪些负载。</p><p>从北京工业大学PIP彩屏功率计的通流板开始，按插头、焊点、铜箔、分流器的顺序读，再对照外壳图看线束受力。</p>
