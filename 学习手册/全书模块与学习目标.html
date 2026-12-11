@@ -70,7 +70,7 @@
 <section id="drive"><h3>6　轮端驱动与机械臂关节</h3>
 <p><strong>主要目标</strong>　从六步换相读到相电流闭环，说明轮速与关节位置分别由什么反馈。</p><p>先在<a href="电调与FOC基础.html#six">电调与FOC基础</a>中看桥臂切换，再沿EVSPIN32G4的U相追到ADC。对比轮端编码器与机械臂关节的位置读回。</p>
 <nav aria-label="轮端驱动与机械臂关节首读"><a href="机器人硬件番外/底盘轮端与机械臂关节.html">进入底盘轮端与机械臂关节</a><a href="机器人硬件番外/整机板卡学习路线.html#drive">整机中的位置</a></nav>
-<details><summary>换板判断　另一块电调将分流电阻减半，放大倍数和ADC参考电压不变，同一电流的读数如何变化？</summary><p>扣除零点后，ADC增量减半。若软件仍沿用旧电阻值，估算电流只有原来的一半。读图时同时核对并联等效阻值、增益、零点和采样时刻。</p><nav aria-label="轮端驱动与机械臂关节工程对照"><a href="机器人硬件番外/EVSPIN32G4合封电调评估板.html">EVSPIN32G4合封电调评估板</a><a href="机器人硬件番外/MCF8316AEVM合封电调评估板.html">MCF8316AEVM合封电调评估板</a><a href="机器人硬件番外/南京邮电大学Potential战队N630电调.html">南京邮电大学Potential战队N630电调</a><a href="机器人硬件番外/底盘轮端与机械臂关节.html#odrive-foc">ODrive v3.5双轴FOC驱动板</a></nav></details></section>
+<details><summary>换板判断　另一块电调将分流电阻减半，放大倍数和ADC参考电压不变，同一电流的读数如何变化？</summary><p>扣除零点后，ADC增量减半。若软件仍沿用旧电阻值，估算电流只有原来的一半。读图时同时核对并联等效阻值、增益、零点和采样时刻。</p><nav aria-label="轮端驱动与机械臂关节工程对照"><a href="机器人硬件番外/EVSPIN32G4合封电调评估板.html">EVSPIN32G4合封电调评估板</a><a href="机器人硬件番外/MCF8316AEVM合封电调评估板.html">MCF8316AEVM合封电调评估板</a><a href="机器人硬件番外/南京邮电大学Potential战队N630电调.html">南京邮电大学Potential战队N630电调</a><a href="机器人硬件番外/底盘轮端与机械臂关节.html#odrive-foc">ODrive v3.5双轴FOC驱动板</a><a href="机器人硬件番外/底盘轮端与机械臂关节.html#sts3215-wire">SO-100夹爪位置与告警读回</a></nav></details></section>
 <section id="motion"><h3>7　姿态与位置传感</h3>
 <p><strong>主要目标</strong>　从传感器就绪信号追到首个有效样本，区分轮轴转动与车身转向。</p><p>在Pololu 3pi+32U4底盘上比较编码器计数与陀螺仪角速度，再到OmniSense 1辨认两条片选和两条中断线。</p>
 <nav aria-label="姿态与位置传感首读"><a href="机器人硬件番外/姿态与位置传感.html">进入姿态与位置传感</a><a href="机器人硬件番外/整机板卡学习路线.html#sense">整机中的位置</a></nav>
