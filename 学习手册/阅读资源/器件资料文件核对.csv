@@ -93,6 +93,8 @@
 主控与处理器,STM32L031G6U6,126,9726c48418e03f62aa3f094138a49d51338fc32fce2c4daa31a031d322853b60,https://www.st.com.cn/resource/en/datasheet/stm32l031g6.pdf,南工骁鹰U4，查UFQFPN28引脚及ADC。
 主控与处理器,i.MX8M Plus,114,cb9645d503df4c8ea68e1c0b48c7c2c5cb727e4dea0c8196d0170b995d67519e,https://community.nxp.com/pwmxy87654/attachments/pwmxy87654/imx-processors/216087/2/IMX8MPIEC_ProcessorDataSheet.pdf,工业级器件系列数据，先核订购型号与工作温度。
 主控与处理器,STM32F103CBT6,105,ceab0f159ae79118855c4af8043c900c85c41e3f61b413ab8c2891c50891d804,https://datasheet.lcsc.com/datasheet/pdf/4dd7e79f094d41768073483d41a1fcd2.pdf?productCode=C55506,EVSPIN32G4的U5。共用STM32F103xB系列手册，第96页表60中T为LQFP，U为另一种封装。
+感知、显示与接口,CH343P,11,44f7e8de3da27d0cf5c9a842e727a58c627380d13f33563c94e3a137ec7b5d4b,https://files.waveshare.com/upload/a/a3/CH343DS1-en.PDF,第2～3页按QFN16列核对USB数据线和异步串口方向。
+感知、显示与接口,SN75176AD,27,2babdfd0a4167c8cb4a22c52d8b0550895497d6610d82dc7dc0fc4bb953c15c9,https://www.ti.com/lit/ds/symlink/sn75176a.pdf,第3页按RE与DE的有效电平判断总线方向。
 感知、显示与接口,TJA1051T/3/1J,25,6637cd500dda3c1c951ce29bed7fe909f11f9a3bef64b096dbb486827add9f11,https://www.nxp.com/docs/en/data-sheet/TJA1051.pdf,先在订购表找到T/3，再核对VIO逻辑电源与CANH、CANL的引脚。
 感知、显示与接口,OPA2365AIDR,36,9a87d0790f4b118c78f8c2d81c1cd12298d5872fea272db93a419cd7b0084efa,https://www.ti.com.cn/lit/ds/symlink/opa2365.pdf,五邑大学IMCA控制器U31，SOIC-8双运放。核对反馈脚与输出脚。立创编号C130011。
 感知、显示与接口,SP3232EEA-L/TR,21,657cf6a156b351dec5c7cb18002c08dfb2817336a24bdb5009bfceb35fbd9ae7,https://www.maxlinear.com/ds/sp3222e_sp3232e.pdf,底板原理图BOM的U2，SSOP16。第5页查逻辑侧和线路侧引脚，第7页查电荷泵。立创编号C11124。
