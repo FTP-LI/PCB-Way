@@ -1396,6 +1396,15 @@
   },
   {
     "作者": "Texas Instruments",
+    "版本": "SLLU338图8-5",
+    "公开图件": "原图/MCF8316AEVM-MSP430.png",
+    "字节": 391281,
+    "SHA256": "fdb1eaf60e4219d307fcffc4bc666d8ec02559a75a5d7fa725195be6363bc042",
+    "来源": "https://www.ti.com/lit/ug/sllu338/sllu338.pdf#page=18",
+    "许可与下载": "原图版权归Texas Instruments。此项为原厂资料局部图，完整版及使用条款见TI发布文件。"
+  },
+  {
+    "作者": "Texas Instruments",
     "版本": "SLLU338图8-6",
     "公开图件": "原图/MCF8316AEVM-driver.png",
     "字节": 63510,
