@@ -14,8 +14,8 @@
   const count = document.getElementById('sheet-count');
   query.addEventListener('input', () => {
     const term = query.value.trim().toUpperCase();
-    const words = term.split(/\s+/).filter(Boolean);
-    const refsWanted = words.filter(word => /^(?:U|INAU|R|C|Q|D)\d+$/.test(word));
+    const words = term.replace(/(GREENTOR)(?=[\u4e00-\u9fff])/g, '$1 ').replace(/([\u4e00-\u9fff])(?=(?:INAU|CN|SW|U|R|C|Q|D)\d+\s*$)/, '$1 ').split(/\s+/).filter(Boolean);
+    const refsWanted = words.filter(word => /^(?:U|INAU|R|C|Q|D|CN|SW)\d+$/.test(word));
     const keywords = words.filter(word => !refsWanted.includes(word));
     let found = 0;
     for (const group of groups) {
