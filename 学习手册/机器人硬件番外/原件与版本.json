@@ -695,6 +695,15 @@
   {
     "作者": "Sirin／西浦太仓OmniX",
     "版本": "OmniSense 1，2026-11-19附件",
+    "字节": 117268,
+    "SHA256": "90b6f622102bb191a07f559a2f470adea66c54dffa90bb1b7712bdc346ad3af8",
+    "来源": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/cca6157e383a459f8becc9128ae4e2d51795063082559/SCH_Schematic2_2026-11-19.pdf",
+    "许可与下载": "CC BY-NC-SA 4.0。Sirin绘制，取电源底板P1上半页，裁去图框及空白。",
+    "公开图件": "原图/omnisense-power-p1.png"
+  },
+  {
+    "作者": "Sirin／西浦太仓OmniX",
+    "版本": "OmniSense 1，2026-11-19附件",
     "字节": 37192,
     "SHA256": "1fe7b317a7c1fd92b26eb7cc999f95765b8e83f0fcad1cf34b37dba17b54b5f8",
     "来源": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/16b5aa94b221435bba7753422676daa41795063084222/SCH_Schematic1_2026-11-19.pdf",
