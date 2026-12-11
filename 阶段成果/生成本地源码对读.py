@@ -61,7 +61,7 @@ def build(src, remote, lines, digest):
     raw=quote(os.path.relpath(src,dest.parent).replace(os.sep,'/'))
     version=re.search(r'/blob/([^/]+)/',remote)
     header=f"""<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{name}</title><style>{STYLE}</style>
-<header><h1>{name}</h1><a href="{raw}" target="_blank" rel="noopener">打开本机原件</a> · <a href="{escape(remote)}" target="_blank" rel="noopener">作者源码</a>
+<header><h1>{name}</h1><a href="{raw}" target="_blank" rel="noopener">打开本机原件</a> · <a href="{escape(remote)}" target="_blank" rel="noopener">作者资料</a>
 <details><summary>版本与SHA256</summary>{escape(version[1]) if version else ''}<br>{digest}<br>仅供本机对读，许可见作者原件。</details></header><main>"""
     body=''.join(f'<div id="L{i}"><a href="#L{i}">{i}</a><code>{escape(t)}</code></div>' for i,t in enumerate(lines,1))
     dest.write_text(header+body+'</main><script>'+SCRIPT+'</script></html>',encoding='utf8')

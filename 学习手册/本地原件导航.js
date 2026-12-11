@@ -166,8 +166,10 @@
       if (lines && element.href.startsWith(archive.href)) {
         if (element.pathname.endsWith(".html") && element.hash === lines) {
           enableCode(element,element.href);
-        } else if (!element.hash && !element.pathname.endsWith(".html")) {
-          const path = element.href.slice(archive.href.length);
+        } else if ((!element.hash || element.hash === lines) && !element.pathname.endsWith(".html")) {
+          const original = new URL(element.href);
+          original.hash = "";
+          const path = original.href.slice(archive.href.length);
           pending.push([element,new URL(path + ".html" + lines, readingCopies).href]);
         }
       }
