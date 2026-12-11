@@ -15,15 +15,25 @@
   query.addEventListener('input', () => {
     const term = query.value.trim().toUpperCase();
     const words = term.split(/\s+/).filter(Boolean);
+    const refsWanted = words.filter(word => /^(?:U|INAU|R|C|Q|D)\d+$/.test(word));
+    const keywords = words.filter(word => !refsWanted.includes(word));
     let found = 0;
     for (const group of groups) {
       let visible = 0;
       for (const row of group.querySelectorAll('li')) {
         const model = row.querySelector('strong').textContent.toUpperCase();
-        const board = row.querySelector('a[data-board]');
-        const name = board?.dataset.board.toUpperCase() || '';
-        const refs = board?.dataset.refs.split(' ') || [];
-        row.hidden = !words.every(word => model.includes(word) || name.includes(word) || refs.includes(word));
+        const boards = row.querySelectorAll('a[data-board]');
+        let matched = !refsWanted.length && keywords.every(word => model.includes(word));
+        for (const board of boards) {
+          const name = board.dataset.board.toUpperCase();
+          const refs = board.dataset.refs.split(' ');
+          // 板名和位号必须在同一块板上匹配。
+          const matches = refsWanted.every(ref => refs.includes(ref)) &&
+            keywords.every(word => model.includes(word) || name.includes(word));
+          board.hidden = !matches;
+          if (matches) matched = true;
+        }
+        row.hidden = !matched;
         if (!row.hidden) visible++;
       }
       group.hidden = !visible;
