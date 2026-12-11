@@ -28,7 +28,7 @@
           const name = board.dataset.board.toUpperCase();
           const refs = board.dataset.refs.split(' ');
           // 板名和位号必须在同一块板上匹配。
-          const matches = refsWanted.every(ref => refs.includes(ref)) &&
+          const matches = refsWanted.every(ref => refs.includes(ref) || board.dataset.lcsc === ref) &&
             keywords.every(word => model.includes(word) || name.includes(word));
           board.hidden = !matches;
           if (matches) matched = true;
