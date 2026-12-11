@@ -64,10 +64,34 @@ message-&gt;id = (uint16_t)((rir &gt;&gt; 21U) &amp; 0x7FFU);
 ui_set_page(message-&gt;data[1]);
 request_render(false);</code></pre>
 <p>对照Startup/startup_stm32f103xb.s第98行和Listings/PIP_PowerMeter.map，HEX在0x08000090处的向量值为0x080005AD，对应can_bus.o中的接收中断。最低位标记Thumb状态，代码起点为0x080005AC。0x0800582C处含版本字符串FW 1.9.13。页面表在0x0800A695，按地址读出6个字节，与Application/Src/ui.c第236～240行一致。页面编号定义见Application/Inc/ui.h第15～20行。</p>
-<p>逐地址核对Objects目录下同名AXF的装载段与HEX数据记录，两边均为59688字节，独有地址和同址不同值均为0。该结果验证随包产物的一致性。未独立重编，实物烧录版本仍需回读。代码目录另有文件名标为FW1.7.0的HEX，未用于这次比对。</p>
+<p>逐地址核对Objects目录下同名AXF的装载段与HEX数据记录，两边均为59688字节，独有地址和同址不同值均为0。该结果验证随包产物的一致性。独立重编结果见下方。实物烧录版本仍需回读。代码目录另有文件名标为FW1.7.0的HEX，未用于这次比对。</p>
 <p>本地版可直接使用本页同目录的PIP接收固件核对.py，在线版可<a href="PIP接收固件核对.py" download>下载装载地址核对脚本</a>。将作者压缩包解压后的“代码”目录作为参数。脚本只读取文件，输出SHA256、地址差异、向量和页面表。</p>
 <pre><code>python PIP接收固件核对.py "PIP彩屏功率计/代码"</code></pre>
-<p><a href="https://bbs.robomaster.com/article/1969272">北京工业大学PIP彩屏功率计作者发布帖</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Drivers/Src/can_bus.c">接收队列与中断</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Application/Src/app.c">命令分派与刷新</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Application/Inc/ui.h">页面枚举</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Application/Src/ui.c">页面表与绘制</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/CAN协议.md">原包协议</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Listings/PIP_PowerMeter.map">链接映射</a></p></details></section><section><h2>区分三个故障位置</h2><p>先看PB9活动，再检查CANH/CANL差分，最后用500kbit/s分析仪解码ID与DLC。收发器已供电并不保证通信已启用；can_bus_deinit()与菜单状态关联。状态字还携带测量有效位，收到0x300只是通信链可读，接收端仍须判断测量有效。</p><div><details><summary>Drivers/Src/can_bus.c · 第124行</summary><pre><code>void can_bus_deinit(void)
+<p><a href="https://bbs.robomaster.com/article/1969272">北京工业大学PIP彩屏功率计作者发布帖</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Drivers/Src/can_bus.c">接收队列与中断</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Application/Src/app.c">命令分派与刷新</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Application/Inc/ui.h">页面枚举</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Application/Src/ui.c">页面表与绘制</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/CAN协议.md">原包协议</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Listings/PIP_PowerMeter.map">链接映射</a></p></details><details id="pip-rebuild"><summary>独立重编　同一份源码为什么会有不同的中断地址？</summary>
+<p><strong>先分清三份证据。</strong>源码说明程序打算怎样处理报文，链接映射表（MAP）说明函数和数据放在哪里，HEX才给出要装载到各地址的字节。上一项核对的是作者随包的两份产物。这里从空输出目录开始，只复制源码、启动文件和链接配置，重新编译。</p>
+<h3>按作者配置读构建结果</h3>
+<p>以原包FW1.9.13的PIP_PowerMeter为目标。工程选择STM32F103C8，预处理宏为STM32F103xB，实际启动文件为startup_stm32f103xb.s。按Objects中的.dep文件核对，13个C文件采用C99、Cortex-M3、-O1、独立函数段、短枚举和短宽字符。作者记录的器件包为STM32F1xx_DFP 2.3.0，依赖清单里的器件头文件来自随包CMSIS。命令行构建沿用这些本地头文件，省去作者机器上的绝对搜索路径。汇编完成后，按.lnp规定的14个对象顺序和MDK-ARM目录中的.sct布局链接。</p>
+<p><strong>同版工具链。</strong>MDK5.36的Arm Compiler 6.16（armclang 5dfeb700、armlink 5dfeaa00）完成13个C文件和1个汇编文件的编译。Lite版链接器报告L6050U，代码段41866字节超过当前许可容量。已生成的MAP有4571行、446822字节，与作者MAP开头等长部分逐字节相同，覆盖符号表和内存布局，止于STACK行。接收向量指向0x080005AD，页面表仍在0x0800A695。后面的组件大小汇总未输出。需使用可链接该规模的6.16环境生成新HEX，才能核对完整镜像。</p>
+<p><strong>异版对照。</strong>同一工程使用MDK5.24的Arm Compiler 6.7完整重编。13个C目标文件的可分配段比较均有差异，启动汇编目标的可分配段一致。由此可将部分差异追到链接之前。下面按实际装载地址比较，未按HEX文本行比较。</p>
+<pre><code>                        原包6.16       重编6.7
+装载字节数               59688          60224
+初始栈顶                 0x20003278     0x20003280
+接收中断向量值           0x080005AD     0x08000585
+CAN页面表地址            0x0800A695     0x0800A8DD
+程序最后一个装载地址     0x0800E927     0x0800EB3F</code></pre>
+<p>共同地址中5772字节相同、53916字节不同，另有536字节只在6.7镜像出现。首个差异就在0x08000000。这个字存放初始栈顶。两份MAP的栈区都长1024字节，起点分别为0x20002E78和0x20002E80，所以栈顶也相差8字节。地址改变后，向量和引用这些地址的指令都可能变化。把两份页面表按符号各自定位，内容却同为<code>00 01 02 03 05 04</code>。这能验证页面顺序一致，不能把同址差异数直接解释成改动了多少行源码。</p>
+<details><summary>本地复核步骤与文件指纹</summary>
+<p>使用Windows和Python 3.10或更新版本。本地脚本与本页同目录，在线可<a href="PIP固件重编与比对.py" download>下载PIP固件重编与比对.py</a>。在脚本目录打开PowerShell，将前两个变量改为作者解压目录和本机已配置的工具目录，输出目录须为新路径。</p>
+<pre><code>$src = "D:\PIP彩屏功率计\代码"
+$bin = "C:\Keil_v5\ARM\ARMCLANG\bin"
+python .\PIP固件重编与比对.py "$src" "$bin" .\PIP独立构建</code></pre>
+<p>脚本默认要求6.16。使用MDK Lite时追加<code>--lite</code>。针对其他工具版本做对照时追加<code>--comparison</code>。脚本核对工程、分散加载文件、链接清单和依赖记录的SHA256，构建后报告地址差异。退出码0表示装载字节一致，2表示已生成HEX但存在差异。若链接失败，先看链接器诊断和实际输出的MAP长度。</p>
+<p>6.16本次生成的部分MAP的SHA256为<code>e56a883772ba6231c1e428055e057d9496d2753e474d94137cbafb1e0356e01a</code>。6.7对照HEX的SHA256为<code>7977ab4bf9fc7f7e0488489da0cb2b8ed933475ceca3be43f039a34b80c07d9b</code>。本机保留构建记录，工具链由Arm提供。</p></details></details>
+<details id="pip-settings"><summary>换板判断　两台仪表的程序相同，为什么只有一台开机发报？</summary>
+<p>先假定两台都已接入工作正常的总线。沿程序存储区找设置页，再回来看开机时的分支。STM32F103C8在这个工程中按64KiB闪存使用。Application/Inc/app_config.h第92～96行给出的末页地址是0x08000000＋0x10000−0x400＝0x0800FC00。PIP_PowerMeter.sct把程序区上限设成0xFC00字节，给设置留下独立的1KiB擦除页。原包HEX最后一个字节在0x0800E927，设置页内容不在这份HEX里。</p>
+<p>Drivers/Src/settings.c第168～213行检查标记、版本、校验和和参数范围。无效记录走默认值，CAN关闭。合法记录从版本7起用reserved[0]保存CAN开关。第266行把运行时选择写入待保存的记录，第305行起逐半字写入并回读核对。Application/Src/app.c第1378行先加载设置，第1402行仅在开关启用时调用can_bus_init()。</p>
+<p><strong>判断过程。</strong>先对齐两台设备的设置读取结果、g_settings.can_enabled和g_can_ready。前者关闭时查设置记录与默认值，前者打开而后者为假时查初始化。两者均为真再对照PB9、CANH与CANL。刷写后旧设置是否保留取决于实际擦除范围，需核对烧录记录或读回末页。只比较程序HEX无法确定现场的开关状态。</p>
+<p><a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/MDK-ARM/PIP_PowerMeter.sct">程序与设置分区</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Application/Inc/app_config.h">设置页地址</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Drivers/Src/settings.c">设置保存与读取</a> <a class="sheet-local" hidden href="../../资料归档/机器人硬件番外/北京工业大学PIP/RM2026/PIP彩屏功率计/代码/Application/Src/app.c">启动时的CAN开关</a></p></details></section><section><h2>区分三个故障位置</h2><p>先看PB9活动，再检查CANH/CANL差分，最后用500kbit/s分析仪解码ID与DLC。收发器已供电并不保证通信已启用；can_bus_deinit()与菜单状态关联。状态字还携带测量有效位，收到0x300只是通信链可读，接收端仍须判断测量有效。</p><div><details><summary>Drivers/Src/can_bus.c · 第124行</summary><pre><code>void can_bus_deinit(void)
 {
     uint32_t primask = __get_PRIMASK();
 
