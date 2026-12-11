@@ -238,5 +238,101 @@
     "sha256": "d0ac4be2ce014717f4f5eab9bacf222682f2d4d444681bf23e59ee307d285621",
     "access": "公开作者仓库，仅链接原件。",
     "local_path": "资料归档/03-STM32H7主控板/SkyPilot/ProPrj_SkyPilot_.epro2"
+  },
+  {
+    "file": "capture_v32.c",
+    "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
+    "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/drivers/media/platform/rockchip/isp/capture_v32.c",
+    "sha256": "b7faa9774f16cb0b9aa6b9ec5b1e8393eb7bda40cf6583a4ca9920dde68a3c45",
+    "access": "LuckfoxTECH公开SDK，许可按文件头和仓库逐件核对。本机归档，网页链接固定提交，不转存源文件。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/LuckfoxTECH/824b817f889c/capture_v32.c"
+  },
+  {
+    "file": "capture.c",
+    "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
+    "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/drivers/media/platform/rockchip/isp/capture.c",
+    "sha256": "319753a861940fe45e0619ecb21731b030a3cd7a194387822c96eb46da996594",
+    "access": "LuckfoxTECH公开SDK，许可按文件头和仓库逐件核对。本机归档，网页链接固定提交，不转存源文件。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/LuckfoxTECH/824b817f889c/capture.c"
+  },
+  {
+    "file": "hw.c",
+    "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
+    "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/drivers/media/platform/rockchip/isp/hw.c",
+    "sha256": "056061ac8e5ae6b020494cc77abc1ad22fd8c268d6cdd7a580d59f539fbfe958",
+    "access": "LuckfoxTECH公开SDK，许可按文件头和仓库逐件核对。本机归档，网页链接固定提交，不转存源文件。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/LuckfoxTECH/824b817f889c/hw.c"
+  },
+  {
+    "file": "Makefile",
+    "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
+    "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/drivers/media/platform/rockchip/isp/Makefile",
+    "sha256": "3cdabec2ab8d8763295104840ef95dd3accf3db5c301b7c45fc3c868f6f0bc4d",
+    "access": "LuckfoxTECH公开SDK，许可按文件头和仓库逐件核对。本机归档，网页链接固定提交，不转存源文件。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/LuckfoxTECH/824b817f889c/Makefile"
+  },
+  {
+    "file": "dev.c",
+    "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
+    "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/drivers/media/platform/rockchip/isp/dev.c",
+    "sha256": "ba184a6270665f1f315e518bfa2f46ee3a39a6f6653c24b99d9094de932e27d1",
+    "access": "LuckfoxTECH公开SDK，许可按文件头和仓库逐件核对。本机归档，网页链接固定提交，不转存源文件。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/LuckfoxTECH/824b817f889c/dev.c"
+  },
+  {
+    "file": "rv1106.dtsi",
+    "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
+    "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1106.dtsi",
+    "sha256": "d8b1e4f08b8b93480876c4281bbb78cbc9f28781b6b964ce77b4fad215031aa0",
+    "access": "LuckfoxTECH公开SDK，许可按文件头和仓库逐件核对。本机归档，网页链接固定提交，不转存源文件。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/LuckfoxTECH/824b817f889c/rv1106.dtsi"
+  },
+  {
+    "file": "rv1103.dtsi",
+    "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
+    "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1103.dtsi",
+    "sha256": "54a2d26f1657660d84bad1d4a17e710875f07cd0899968f776f9afc39a408fe4",
+    "access": "LuckfoxTECH公开SDK，许可按文件头和仓库逐件核对。本机归档，网页链接固定提交，不转存源文件。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/LuckfoxTECH/824b817f889c/rv1103.dtsi"
+  },
+  {
+    "file": "BoardConfig-SD_CARD-Buildroot-RV1103_Luckfox_Pico_Plus-IPC.mk",
+    "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
+    "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/project/cfg/BoardConfig_IPC/BoardConfig-SD_CARD-Buildroot-RV1103_Luckfox_Pico_Plus-IPC.mk",
+    "sha256": "a268e17194ff3c9213ea60882ced7ed25c8df79ab0b33fc49fd741e5ccac9d15",
+    "access": "LuckfoxTECH公开SDK，许可按文件头和仓库逐件核对。本机归档，网页链接固定提交，不转存源文件。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/LuckfoxTECH/824b817f889c/BoardConfig-SD_CARD-Buildroot-RV1103_Luckfox_Pico_Plus-IPC.mk"
+  },
+  {
+    "file": "BoardConfig-SPI_NAND-Buildroot-RV1103_Luckfox_Pico_Plus-IPC.mk",
+    "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
+    "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/project/cfg/BoardConfig_IPC/BoardConfig-SPI_NAND-Buildroot-RV1103_Luckfox_Pico_Plus-IPC.mk",
+    "sha256": "24b8bd9789c84b17b7f4d0348ab7c70498b7704f863f6dd7022ebee68ec97023",
+    "access": "LuckfoxTECH公开SDK，许可按文件头和仓库逐件核对。本机归档，网页链接固定提交，不转存源文件。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/LuckfoxTECH/824b817f889c/BoardConfig-SPI_NAND-Buildroot-RV1103_Luckfox_Pico_Plus-IPC.mk"
+  },
+  {
+    "file": "luckfox_rv1106_linux_defconfig",
+    "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
+    "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/configs/luckfox_rv1106_linux_defconfig",
+    "sha256": "01b7bde272d4b7245fa17d28aa301d3f80f3be0853cf964f91940c0b7ed6a7f9",
+    "access": "LuckfoxTECH公开SDK，许可按文件头和仓库逐件核对。本机归档，网页链接固定提交，不转存源文件。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/LuckfoxTECH/824b817f889c/luckfox_rv1106_linux_defconfig"
+  },
+  {
+    "file": "luckfox_rv1106_linux_tb_defconfig",
+    "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
+    "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/configs/luckfox_rv1106_linux_tb_defconfig",
+    "sha256": "43724105df925a9581acab54276e52ca820adc5a4293dfe016a39af47c6f9880",
+    "access": "LuckfoxTECH公开SDK，许可按文件头和仓库逐件核对。本机归档，网页链接固定提交，不转存源文件。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/LuckfoxTECH/824b817f889c/luckfox_rv1106_linux_tb_defconfig"
+  },
+  {
+    "file": "Kconfig",
+    "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
+    "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/drivers/media/platform/rockchip/isp/Kconfig",
+    "sha256": "c530203e994c6a049cb114c881e09eaeaf5045cd919aca90ad22ae2279b9b776",
+    "access": "LuckfoxTECH公开SDK，许可按文件头和仓库逐件核对。本机归档，网页链接固定提交，不转存源文件。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/LuckfoxTECH/824b817f889c/Kconfig"
   }
 ]
