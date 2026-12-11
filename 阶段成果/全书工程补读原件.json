@@ -4,209 +4,239 @@
     "version": "afaead09f394f29b4063571892ccd5c8d7da5daa",
     "source": "https://github.com/STMicroelectronics/STM32CubeH7/blob/afaead09f394f29b4063571892ccd5c8d7da5daa/Projects/STM32H743I-EVAL/Examples/FMC/FMC_SDRAM/Src/main.c",
     "sha256": "8a23ea21038a776edea28983ba111d2ca96080768b20c0c579f0ddacca661dcc",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/H743主程序.c"
   },
   {
     "file": "H747-CM7-Src-main.c",
     "version": "afaead09f394f29b4063571892ccd5c8d7da5daa",
     "source": "https://github.com/STMicroelectronics/STM32CubeH7/blob/afaead09f394f29b4063571892ccd5c8d7da5daa/Projects/STM32H747I-DISCO/Examples/LCD_DSI/LCD_DSI_CmdMode_DoubleBuffer/CM7/Src/main.c",
     "sha256": "40f1d5a548b56702482b29393c486895bdfc1fd05511cac1f63154c96fc1fd22",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/H747-CM7-Src-main.c"
   },
   {
     "file": "iMX8MPLUS-SOM_Rev_B.pdf",
     "version": "iMX8MPLUS-SOM_Rev_B.pdf",
     "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM/3cc892d6d7fd9b07d4f73590599c2081f3012c45/HARDWARE/iMX8MP-SOM-xGB-IND/iMX8MPLUS-SOM_Rev_B.pdf",
     "sha256": "1f2002e46123a48249b680cbf16260cf3ae21ea0a079f214b3f9462b5518b5a5",
-    "access": "公开原件，按作者入口访问；本次仅链接。"
+    "access": "公开原件，按作者入口访问；本次仅链接。",
+    "local_path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM/HARDWARE/iMX8MP-SOM-xGB-IND/iMX8MPLUS-SOM_Rev_B.pdf"
   },
   {
     "file": "iMX8MPLUS-SOM-EVB_Rev_B.pdf",
     "version": "iMX8MPLUS-SOM-EVB_Rev_B.pdf",
     "source": "https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B.pdf",
     "sha256": "8623d5676068894ec110430e85adc32ac248669ab6e95238abfc98eab9184123",
-    "access": "公开原件，按作者入口访问；本次仅链接。"
+    "access": "公开原件，按作者入口访问；本次仅链接。",
+    "local_path": "资料归档/04-瑞芯微与内存/OLIMEX开源核心板与底板/iMX8MP-SOM-EVB/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B.pdf"
   },
   {
     "file": "radxa_cm5_io_board_v2200_schematic.pdf",
     "version": "radxa_cm5_io_board_v2200_schematic.pdf",
     "source": "https://github.com/radxa/radxa-som-projects/blob/cf5a4b1984fb4321233d2439320bcaea05af4817/cm5/radxa-cm5-io-board/radxa_cm5_io_board_v2200_schematic.pdf",
     "sha256": "36c4fcd6e4112e1e9d2334db88a38c19c7cc427ba1ab53f1c78ab431b7433c48",
-    "access": "公开原件，按作者入口访问；本次仅链接。"
+    "access": "公开原件，按作者入口访问；本次仅链接。",
+    "local_path": "资料归档/04-瑞芯微与内存/Radxa CM5 IO Board/radxa_cm5_io_board_v2200_schematic.pdf"
   },
   {
     "file": "Luckfox-Pico.pdf",
     "version": "290cfa600f07b5aecf75cbe743c86e30ccfe1f9a",
     "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Luckfox-Pico.pdf",
     "sha256": "f38b3a6ec13bc8fc6793494bde3e8cc3004e004802ce7500fbf36aed79f6a254",
-    "access": "公开原件，按作者入口访问；本次仅链接。"
+    "access": "公开原件，按作者入口访问；本次仅链接。",
+    "local_path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico.pdf"
   },
   {
     "file": "rv1103g-luckfox-pico.dts",
     "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
     "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1103g-luckfox-pico.dts",
     "sha256": "a575e93bf225402e374f2492ee8f3209dcb2ffd0ba9aa0f4dbf7a7980a6e26d6",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/rv1103g-luckfox-pico.dts"
   },
   {
     "file": "rv1103-luckfox-pico-ipc.dtsi",
     "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
     "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1103-luckfox-pico-ipc.dtsi",
     "sha256": "a828cbd610c6527d0d353342f7b84253085d11d17f0f640e99572afaa1ef30a0",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/rv1103-luckfox-pico-ipc.dtsi"
   },
   {
     "file": "Luckfox-Pico-Mini.pdf",
     "version": "290cfa600f07b5aecf75cbe743c86e30ccfe1f9a",
     "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Luckfox-Pico-Mini.pdf",
     "sha256": "1568b63fed745d8862a664c5f17ef00050481985488f6e1451845af0147f6c45",
-    "access": "公开原件，按作者入口访问；本次仅链接。"
+    "access": "公开原件，按作者入口访问；本次仅链接。",
+    "local_path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-Mini.pdf"
   },
   {
     "file": "rv1103g-luckfox-pico-mini.dts",
     "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
     "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1103g-luckfox-pico-mini.dts",
     "sha256": "733d0d0e3cff1fcde77c1d0d772a3d7b40ca18878e1583b77fb3b0a73940c2bb",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/rv1103g-luckfox-pico-mini.dts"
   },
   {
     "file": "Luckfox-Pico-Plus.pdf",
     "version": "290cfa600f07b5aecf75cbe743c86e30ccfe1f9a",
     "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Luckfox-Pico-Plus.pdf",
     "sha256": "d8ba5f69360d764fbcc8a6c7d8005ccba2c72ef406ea4ee70683ac728ec573a6",
-    "access": "公开原件，按作者入口访问；本次仅链接。"
+    "access": "公开原件，按作者入口访问；本次仅链接。",
+    "local_path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-Plus.pdf"
   },
   {
     "file": "rv1103g-luckfox-pico-plus.dts",
     "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
     "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1103g-luckfox-pico-plus.dts",
     "sha256": "ab70c3f64fea0dc741429986e65fb7b19a7aff924cc9a0a65cda64c3818426ea",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/rv1103g-luckfox-pico-plus.dts"
   },
   {
     "file": "Luckfox-Pico-Pro-Max.pdf",
     "version": "290cfa600f07b5aecf75cbe743c86e30ccfe1f9a",
     "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Luckfox-Pico-Pro-Max.pdf",
     "sha256": "104607be125d631d426405552a9ed110c10501db6cc997951f0bb4fb151a5717",
-    "access": "公开原件，按作者入口访问；本次仅链接。"
+    "access": "公开原件，按作者入口访问；本次仅链接。",
+    "local_path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-Pro-Max.pdf"
   },
   {
     "file": "rv1106g-luckfox-pico-pro-max.dts",
     "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
     "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1106g-luckfox-pico-pro-max.dts",
     "sha256": "87dcb44cf88b33cfd8f65025297496075fa746096a5cea43b2ff51cfd97054a4",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/rv1106g-luckfox-pico-pro-max.dts"
   },
   {
     "file": "rv1106-luckfox-pico-pro-max-ipc.dtsi",
     "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
     "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1106-luckfox-pico-pro-max-ipc.dtsi",
     "sha256": "4d9cffbaed2ce8e38df7779413adc714d8105c936ad4fda93a2948bf4eeb0316",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/rv1106-luckfox-pico-pro-max-ipc.dtsi"
   },
   {
     "file": "Luckfox-Pico-Ultra-W.pdf",
     "version": "Luckfox-Pico-Ultra-W.pdf",
     "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Luckfox-Pico-Ultra-W.pdf",
     "sha256": "09f99cec95946c6cccc4397df5f6222b3bf68660016107e9858f8c13e89eff8c",
-    "access": "公开原件，按作者入口访问；本次仅链接。"
+    "access": "公开原件，按作者入口访问；本次仅链接。",
+    "local_path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-Ultra-W.pdf"
   },
   {
     "file": "rv1106g-luckfox-pico-ultra.dts",
     "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
     "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1106g-luckfox-pico-ultra.dts",
     "sha256": "a7496321e55c7cf6b43638fecddf929bf75284f2a81f7c7e769779fa41b21cb0",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/rv1106g-luckfox-pico-ultra.dts"
   },
   {
     "file": "rv1106-luckfox-pico-ultra-ipc.dtsi",
     "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
     "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1106-luckfox-pico-ultra-ipc.dtsi",
     "sha256": "473ec55480469a89a07149ad448aa327376227f103b600482549d60c91dc5930",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/rv1106-luckfox-pico-ultra-ipc.dtsi"
   },
   {
     "file": "Luckfox-Pico-Zero.pdf",
     "version": "Luckfox-Pico-Zero.pdf",
     "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Luckfox-Pico-Zero.pdf",
     "sha256": "faa5576083a301e233d083c11e47f2946c76b7fe102f9e3b6f07d2e6d2d1926b",
-    "access": "公开原件，按作者入口访问；本次仅链接。"
+    "access": "公开原件，按作者入口访问；本次仅链接。",
+    "local_path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-Zero.pdf"
   },
   {
     "file": "rv1106g-luckfox-pico-zero.dts",
     "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
     "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1106g-luckfox-pico-zero.dts",
     "sha256": "6835f425fde3177e5d4e268f24e25275216c81242a2ff6e960640a636b881d74",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/rv1106g-luckfox-pico-zero.dts"
   },
   {
     "file": "rv1106-luckfox-pico-zero-ipc.dtsi",
     "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
     "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1106-luckfox-pico-zero-ipc.dtsi",
     "sha256": "66353df7528261f3eff04fbc49554afffb278757ddfc9984fc48a3773ac87da7",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/rv1106-luckfox-pico-zero-ipc.dtsi"
   },
   {
     "file": "Luckfox-Pico-86-Panel.pdf",
     "version": "290cfa600f07b5aecf75cbe743c86e30ccfe1f9a",
     "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Luckfox-Pico-86-Panel.pdf",
     "sha256": "a002cb2fdb8736567be1ef54bcc5d8355766a578bb08ed748c4d6500bf597cd5",
-    "access": "公开原件，按作者入口访问；本次仅链接。"
+    "access": "公开原件，按作者入口访问；本次仅链接。",
+    "local_path": "资料归档/07-Rockchip RV与OpenIPC/Luckfox-Pico-86-Panel.pdf"
   },
   {
     "file": "rv1106g-luckfox-pico-86panel.dts",
     "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
     "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1106g-luckfox-pico-86panel.dts",
     "sha256": "a418348a3fc6851f0c9c13da832cc7750a218bf21e35dbb7d4c6c858a43ec452",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/rv1106g-luckfox-pico-86panel.dts"
   },
   {
     "file": "rv1106-luckfox-pico-86panel-ipc.dtsi",
     "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
     "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1106-luckfox-pico-86panel-ipc.dtsi",
     "sha256": "a6a78e194737ea98534e7caaf3c9feb6692ee19fcedb809f12416097d7003179",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/rv1106-luckfox-pico-86panel-ipc.dtsi"
   },
   {
     "file": "sc3336.c",
     "version": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
     "source": "https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/drivers/media/i2c/sc3336.c",
     "sha256": "1b70ba3939caee66563950fc4456056ab28e4bddf4d1739461fc7b619325b98c",
-    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。"
+    "access": "原仓库公开源文件，许可见文件头及上游仓库；本次仅链接。",
+    "local_path": "资料归档/机器人硬件番外/全书核对/sc3336.c"
   },
   {
     "file": "Core1106D.pdf",
     "version": "290cfa600f07b5aecf75cbe743c86e30ccfe1f9a",
     "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Core1106D.pdf",
     "sha256": "47e5b95dadb01fd80189971bf9c9acc4686c1f6a87af4cea1e460ba49d38b4e7",
-    "access": "公开原件，按作者入口访问；本次仅链接。"
+    "access": "公开原件，按作者入口访问；本次仅链接。",
+    "local_path": "资料归档/07-Rockchip RV与OpenIPC/Core1106D.pdf"
   },
   {
     "file": "Core1106.pdf",
     "version": "Core1106.pdf",
     "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/Core1106.pdf",
     "sha256": "96c7d4fabfbe92368cfa47adff624070d3965546be90905e5ada968e941fb892",
-    "access": "公开原件，按作者入口访问；本次仅链接。"
+    "access": "公开原件，按作者入口访问；本次仅链接。",
+    "local_path": "资料归档/07-Rockchip RV与OpenIPC/Core1106.pdf"
   },
   {
     "file": "86-Panel-Bottom-Board.pdf",
     "version": "290cfa600f07b5aecf75cbe743c86e30ccfe1f9a",
     "source": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/290cfa600f07b5aecf75cbe743c86e30ccfe1f9a/Hardware/Schematic/86-Panel-Bottom-Board.pdf",
     "sha256": "0914c9bf46a4719a21fee4b3fb90fe3b138bac7a3a8dfbce612c5e5a8d979be8",
-    "access": "公开原件，按作者入口访问；本次仅链接。"
+    "access": "公开原件，按作者入口访问；本次仅链接。",
+    "local_path": "资料归档/07-Rockchip RV与OpenIPC/86-Panel-Bottom-Board.pdf"
   },
   {
     "file": "README.md",
     "version": "70e4ff36885da60726ffcb331a8dd7c3c00d86cd",
     "source": "https://github.com/19379353560/skypilot/blob/70e4ff36885da60726ffcb331a8dd7c3c00d86cd/README.md",
     "sha256": "4d03a2be67abb31dce4d08c2c17ff93a9b1ef7c36540190f9344fa7b2efb3644",
-    "access": "公开作者仓库，仅链接原件。"
+    "access": "公开作者仓库，仅链接原件。",
+    "local_path": "资料归档/03-STM32H7主控板/SkyPilot/README.md"
   },
   {
     "file": "ProPrj_SkyPilot_.epro2",
     "version": "70e4ff36885da60726ffcb331a8dd7c3c00d86cd",
     "source": "https://github.com/19379353560/skypilot/blob/70e4ff36885da60726ffcb331a8dd7c3c00d86cd/ProPrj_SkyPilot_.epro2",
     "sha256": "d0ac4be2ce014717f4f5eab9bacf222682f2d4d444681bf23e59ee307d285621",
-    "access": "公开作者仓库，仅链接原件。"
+    "access": "公开作者仓库，仅链接原件。",
+    "local_path": "资料归档/03-STM32H7主控板/SkyPilot/ProPrj_SkyPilot_.epro2"
   }
 ]
