@@ -704,11 +704,20 @@
   {
     "作者": "Sirin／西浦太仓OmniX",
     "版本": "OmniSense 1，2026-11-19附件",
-    "字节": 37192,
-    "SHA256": "1fe7b317a7c1fd92b26eb7cc999f95765b8e83f0fcad1cf34b37dba17b54b5f8",
+    "字节": 64574,
+    "SHA256": "8e7aa44cb6401dd19811ef71c56f2af6f624569b643caed0c336e577844580a6",
     "来源": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/16b5aa94b221435bba7753422676daa41795063084222/SCH_Schematic1_2026-11-19.pdf",
     "许可与下载": "CC BY-NC-SA 4.0。PDF为作者原件，PNG为主板局部裁切。",
     "公开图件": "原图/omnisense-bmi088.png"
+  },
+  {
+    "作者": "Sirin／西浦太仓OmniX",
+    "版本": "OmniSense 1，2026-11-19附件",
+    "字节": 125133,
+    "SHA256": "7db3caeb38a670d4cdb9b5cc9af7a035850f85fb68eb6a4d13d9b6e0733e02d1",
+    "来源": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/16b5aa94b221435bba7753422676daa41795063084222/SCH_Schematic1_2026-11-19.pdf",
+    "许可与下载": "CC BY-NC-SA 4.0。PDF为作者原件，PNG为主板局部裁切。",
+    "公开图件": "原图/omnisense-g431.png"
   },
   {
     "作者": "Fjiqiren3／长安大学VGD",
