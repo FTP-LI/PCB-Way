@@ -2,10 +2,10 @@
 只读学习手册和原件。生成物只写入已排除发布的资料归档/源码对读目录。
 """
 from pathlib import Path
-from html import escape
+from html import escape, unescape
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote, quote
-import hashlib, json, os, re, shutil
+import argparse, hashlib, json, os, re, shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = ROOT / "资料归档"
@@ -66,13 +66,51 @@ def build(src, remote, lines, digest):
     body=''.join(f'<div id="L{i}"><a href="#L{i}">{i}</a><code>{escape(t)}</code></div>' for i,t in enumerate(lines,1))
     dest.write_text(header+body+'</main><script>'+SCRIPT+'</script></html>',encoding='utf8')
 
+def verify_text(views):
+    """核对阅读副本的整份逐行正文。原件与副本分开归档时按文件名找候选。"""
+    rows = re.compile(r'id="L(\d+)"[^>]*>(?:(?!</div>).)*?<code>(.*?)</code>')
+    by_name = {}
+    for view, source in views.items():
+        if not source.is_file():
+            by_name.setdefault(source.name, [])
+    if by_name:
+        for directory, _, files in os.walk(ARCHIVE):
+            for name in by_name.keys() & set(files):
+                by_name[name].append(Path(directory) / name)
+
+    for view, source in views.items():
+        matches = rows.findall(view.read_text("utf-8-sig"))
+        if not matches or any(int(n) != i for i, (n, _) in enumerate(matches, 1)):
+            raise ValueError(f"阅读副本行号不连续：{view}")
+        expected = [unescape(code) for _, code in matches]
+        candidates = [source] if source.is_file() else by_name[source.name]
+        for candidate in candidates:
+            data = candidate.read_bytes()
+            for encoding in ("utf-8-sig", "gbk", "latin1"):
+                try:
+                    actual = data.decode(encoding).splitlines()
+                except UnicodeDecodeError:
+                    continue
+                if actual == expected:
+                    break
+            else:
+                continue
+            break
+        else:
+            raise ValueError(f"找不到逐行相同的原件：{view}")
+
 def main():
+    arguments = argparse.ArgumentParser(description=__doc__)
+    arguments.add_argument("--verify-text", action="store_true", help="逐行比较所有被引用的离线副本与本机原件")
+    verify = arguments.parse_args().verify_text
     views={}
     old={}
+    chapters=0
     refs=0
     for chapter in sorted((ROOT/'学习手册').rglob('*.html')):
         parser=Sources(chapter)
         parser.feed(chapter.read_text('utf-8-sig'))
+        chapters += bool(parser.refs)
         for src,url,match,frag in parser.refs:
             refs+=1
             a=int(match[1]); b=int(match[2] or match[1])
@@ -99,6 +137,12 @@ def main():
     manifest={s.relative_to(ARCHIVE).as_posix():dict(source=v[0],lines=len(v[1]),sha256=v[2]) for s,v in views.items()}
     (OUTPUT/'索引.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf8')
     shutil.copyfile(ARCHIVE/'主要器件数据手册/本机归档标记.png',OUTPUT/'就绪.png')
+    if verify:
+        pairs = {view: view.with_suffix("") for view in old}
+        for source in views:
+            pairs[OUTPUT / (source.relative_to(ARCHIVE).as_posix() + ".html")] = source
+        verify_text(pairs)
+        print(f"已逐行比对{chapters}页引用的{len(pairs)}份阅读副本与本机原件。")
     print(f'已核对{refs}处行号，复用{len(old)}份已有阅读副本，生成{len(views)}份本机阅读副本。')
 
 if __name__=='__main__': main()
