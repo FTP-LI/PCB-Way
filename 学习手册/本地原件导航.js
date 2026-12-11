@@ -158,8 +158,11 @@
     for (const element of document.querySelectorAll('[data-local-original]')) {
       const attribute = ({ IMG: 'src', OBJECT: 'data', A: 'href' })[element.tagName];
       if (!attribute) continue;
-      const lines = element.tagName === "A" && /^#L\d+(?:-L\d+)?$/.test(element.hash) && element.hash;
+      const publicFragment = element.tagName === "A" ? element.hash : "";
       element.setAttribute(attribute, element.dataset.localOriginal);
+      // Some vendors publish source as a ZIP. Its line reference lives on the local HTML copy.
+      const fragment = publicFragment || (element.tagName === "A" ? element.hash : "");
+      const lines = /^#L\d+(?:-L\d+)?$/.test(fragment) && fragment;
       if (lines && element.href.startsWith(archive.href)) {
         if (element.pathname.endsWith(".html") && element.hash === lines) {
           enableCode(element,element.href);
