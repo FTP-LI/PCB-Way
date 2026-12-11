@@ -162,6 +162,7 @@
 电机与功率测量,NTMFS4935NT1G,9,912cc8db8d6ed9db48d8ee7dbd3471329c425deef67fd9bd80bd3e084101473e,https://www.onsemi.com/pdf/datasheet/ntmfs4935n-d.pdf,ODrive默认原图第2～4页。手册第1页核对SO-8 FL封装与30V漏源极限。
 电机与功率测量,NTMFS5C628NLT1G,8,efde04b287b544d6207f1c9cad3c533f5ebfc95131653cdf3ee0c358e214534c,https://www.onsemi.com/pdf/datasheet/ntmfs5c628nl-d.pdf,ODrive的48V装配变体。第1页查60V漏源极限，第5页核对DFN5、丝印5C628L与包装后缀。
 电机与功率测量,A3906SESTR-T,13,916d81e36178b48c5966079655d9a42e3a4b8aaba6ca4c833f9129d9a31a95de,https://www.allegromicro.com/-/media/files/datasheets/a3906-datasheet.pdf,在第12页沿OLLO_SLEEP、输入和输出读双桥驱动。第2页订购表指定20引脚裸露焊盘QFN，板上温升还取决于散热铜面。
+存储,W25N01GVZEIG,70,29164f8de953e6539d6b0878bfc80b8008a27de94fca2f094df5a5daf7612517,https://cdn.sparkfun.com/assets/5/a/c/1/3/W25N01GVZEIGIT_datasheet.pdf,第39～40页对读页装载、忙标志与缓冲读取，第68页核对ZE封装和默认缓冲模式。
 存储,CXDB5CCAM-ML,88,8537f33f945cbfed9097de92216f7de0e782679c7d15f1dc16a39a7fe765d3df,https://item.szlcsc.com/21938038.html,本机资料带保密标记；公开入口为对应器件目录。
 存储,H9HCNNNBKUMLXR-NEE,251,32d382918c9c3dceb3c53d119b791fd5f8321519144caa85db771b039c3b3e03,https://www.lcsc.com/product-detail/C21912322.html,本机资料带保密标记；公开入口为对应器件目录。
 存储,K4F6E3S4HM-MGCJ,104,ce8a2dc20689c981cf83793453779968185dc9abdead9604db079550c450364d,https://atta.szlcsc.com/upload/public/pdf/source/20211010/C2842431_A328B906CB34274324FEAF2767916DBD.pdf,先核供电电压和组织容量，再对照引脚与读写时序。
