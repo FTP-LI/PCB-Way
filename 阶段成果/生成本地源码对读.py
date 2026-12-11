@@ -46,9 +46,9 @@ class Sources(HTMLParser):
         d=dict(attrs)
         if tag!='a' or not d.get('data-local-original'):return
         remote=urlsplit(d.get('href',''))
-        match=PATTERN.fullmatch(remote.fragment)
-        if not match:return
         local=urlsplit(d['data-local-original'])
+        match=PATTERN.fullmatch(remote.fragment or local.fragment)
+        if not match:return
         src=(self.chapter.parent / unquote(local.path)).resolve()
         if not src.is_relative_to(ARCHIVE) or not src.is_file():raise ValueError(src)
         if remote.scheme!='https':raise ValueError(remote)
@@ -85,12 +85,18 @@ def main():
                 continue
             if src not in views:
                 data=src.read_bytes()
-                lines=data.decode('utf-8-sig').splitlines()
+                try:
+                    source_text = data.decode('utf-8-sig')
+                except UnicodeDecodeError:
+                    # The CH32V203 DAPLink descriptor uses GBK for its comments.
+                    source_text = data.decode('gbk')
+                lines = source_text.splitlines()
                 digest=hashlib.sha256(data).hexdigest()
-                views[src]=(url,len(lines),digest)
-                build(src,url,lines,digest)
-            if views[src][0]!=url or b>views[src][1]:raise ValueError((src,url,a,b))
-    manifest={s.relative_to(ARCHIVE).as_posix():dict(source=v[0],lines=v[1],sha256=v[2]) for s,v in views.items()}
+                views[src]=(url,lines,digest)
+            if views[src][0]!=url or b>len(views[src][1]):raise ValueError((src,url,a,b))
+    for src,(url,lines,digest) in views.items():
+        build(src,url,lines,digest)
+    manifest={s.relative_to(ARCHIVE).as_posix():dict(source=v[0],lines=len(v[1]),sha256=v[2]) for s,v in views.items()}
     (OUTPUT/'索引.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf8')
     shutil.copyfile(ARCHIVE/'主要器件数据手册/本机归档标记.png',OUTPUT/'就绪.png')
     print(f'已核对{refs}处行号，复用{len(old)}份已有阅读副本，生成{len(views)}份本机阅读副本。')
