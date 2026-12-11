@@ -1,5 +1,6 @@
 (() => {
   const root = document.documentElement;
+  const handbook = new URL('../', document.currentScript.src);
   const key = 'pcb-way-reading-theme';
   let theme = 'dark';
   try {
@@ -13,7 +14,8 @@
     bar.className = 'reader-bar';
     const route = document.createElement('a');
     route.href = document.querySelector('script[data-route-home]').dataset.routeHome;
-    route.textContent = 'PCB-Way / 学习路线';
+    const routePage = decodeURIComponent(new URL(route.href).pathname.split('/').pop());
+    route.textContent = routePage.replace(/\.html$/, '');
     const label = document.createElement('label');
     label.append('阅读主题');
     const choice = document.createElement('select');
@@ -29,10 +31,10 @@
     const navigation = document.createElement('nav');
     navigation.setAttribute('aria-label', '站点导航');
     const library = document.createElement('a');
-    library.href = new URL('工程与资料库.html', route.href).href;
+    library.href = new URL('工程与资料库.html', handbook).href;
     library.textContent = '工程与资料库';
     const home = document.createElement('a');
-    home.href = new URL('../index.html', route.href).href;
+    home.href = new URL('../index.html', handbook).href;
     home.textContent = '手册首页';
     navigation.append(home, route, library);
     bar.append(navigation, label);
