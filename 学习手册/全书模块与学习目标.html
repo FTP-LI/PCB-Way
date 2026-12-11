@@ -86,7 +86,7 @@
 <section id="log"><h3>10　遥测记录与人机界面</h3>
 <p><strong>主要目标</strong>　区分采样、绘屏、介质提交和主机读回，判断能否认定同一条记录。</p><p>先在北京工业大学PIP彩屏功率计看采样与刷新，再在西浦太仓OmniX战队SirinEmbedOS中沿主机请求和NOR记录页分别追踪。</p>
 <nav aria-label="遥测记录与人机界面首读"><a href="机器人硬件番外/遥测记录与人机界面.html">进入遥测记录与人机界面</a><a href="机器人硬件番外/整机板卡学习路线.html#record">整机中的位置</a></nav>
-<details><summary>换板判断　主机请求号和日志序号相同，能证明读到了这次请求对应的记录吗？</summary><p>两种编号由不同环节产生。应核对请求游标、返回序号、时间戳、类型、有效长度、载荷和页校验。模拟NOR可以验证存储逻辑，仍需同版USB业务处理器及同次通信记录才能确认端到端对应。</p><nav aria-label="遥测记录与人机界面工程对照"><a href="机器人硬件番外/遥测记录与人机界面.html#cursor-example">SirinEmbedOS游标与记录序号</a></nav></details></section>
+<details><summary>换板判断　主机请求号和日志序号相同，能证明读到了这次请求对应的记录吗？</summary><p>两种编号由不同环节产生。应核对请求游标、返回序号、时间戳、类型、有效长度、载荷和页校验。模拟NOR可以验证存储逻辑，仍需同版USB业务处理器及同次通信记录才能确认端到端对应。</p><nav aria-label="遥测记录与人机界面工程对照"><a href="机器人硬件番外/遥测记录与人机界面.html#cursor-example">SirinEmbedOS游标与记录序号</a><a href="机器人硬件番外/遥测记录与人机界面.html#nor-recycle">循环覆盖与断电恢复</a></nav></details></section>
 </details>
 <details><summary>工程选读与资料覆盖</summary>
 <p>同一模块常有多块板可比较。以下入口保留原章节的原图、源码定位与资料说明。</p>

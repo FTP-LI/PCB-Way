@@ -68,5 +68,41 @@ int main(void) {
     assert(record.sequence == 16 && record.timestamp_us == 1016);
     assert(SRNOS_BlackboxRingReadAfter(&remounted,16,&record) == SRNOS_BLACKBOX_EMPTY);
     puts("record 17 body present, commit FF FF FF FF; after remount: cursor 15 -> 16, cursor 16 -> EMPTY");
+    /* Continue on a copy so the service test can reuse the original fixture. */
+    static unsigned char saved[sizeof flash], damaged[sizeof flash];
+    memcpy(saved,flash,sizeof flash);
+    interrupted_address = 0;
+    for (unsigned i=18; i<=31; ++i) {
+        assert(SRNOS_BlackboxRingAppend(&remounted,7,1000+i,data,sizeof data,&sequence)==SRNOS_BLACKBOX_OK);
+        assert(sequence==i);
+        if (i==18) {
+            assert(SRNOS_BlackboxRingReadAfter(&remounted,16,&record)==SRNOS_BLACKBOX_OK);
+            assert(record.sequence==18 && record.timestamp_us==1018);
+        }
+        if (i==30) {
+            assert(SRNOS_BlackboxRingReadAfter(&remounted,0,&record)==SRNOS_BLACKBOX_OK);
+            assert(record.sequence==1 && record.timestamp_us==1001);
+        }
+    }
+    SRNOS_BlackboxRing recycled = {0};
+    assert(SRNOS_BlackboxRingMount(&recycled,&io,&cfg)==SRNOS_BLACKBOX_OK);
+    assert(SRNOS_BlackboxRingReadAfter(&recycled,0,&record)==SRNOS_BLACKBOX_OK);
+    assert(record.sequence==16 && record.timestamp_us==1016);
+    assert(SRNOS_BlackboxRingReadAfter(&recycled,30,&record)==SRNOS_BLACKBOX_OK);
+    assert(record.sequence==31 && record.timestamp_us==1031);
+    const unsigned char *latest=flash+offset(0x101100,256);
+    assert(!memcmp(latest,"SBR1",4) && latest[4]==31 && !memcmp(latest+32,data,sizeof data));
+    puts("cursor 16 -> 18; cursor 0 before recycling -> 1, after remount -> 16; cursor 30 -> 31 at 0x101100");
+    /* Clear one set bit of the newest sector header only. */
+    unsigned char *header=flash+offset(0x101000,256);
+    assert(header[0]);
+    header[0] &= header[0]-1;
+    memcpy(damaged,flash,sizeof flash);
+    SRNOS_BlackboxRing broken = {0};
+    assert(SRNOS_BlackboxRingMount(&broken,&io,&cfg)==SRNOS_BLACKBOX_CORRUPT);
+    assert(!memcmp(damaged,flash,sizeof flash));
+    puts("newest header damaged: CORRUPT; all 12288 bytes unchanged by mount");
+    memcpy(flash,saved,sizeof flash);
+    interrupted_address = next_page+28;
     return 0;
 }
