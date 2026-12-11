@@ -16,7 +16,30 @@
 缓冲区下标　　　　 0　　　　 1　　　　 2
 规则序列第2项　ADC1 IN0　 ADC2 IN1　 ADC3 IN2
 缓冲区下标　　　　 3　　　　 4　　　　 5</pre>
-<p>再看<code>motor/mcpwm_foc.c</code>第414～446行。DMA目的地为ADC_Value，按半字存放，三ADC规则同步且采用DMA模式1。回到头文件第49～54行，实际宏把SENS放在3～5，CURR放在0～2。最后用<code>hwconf/hw.h</code>第336～341行确认GET_CURRENT1读取ADC_IND_CURR1。沿写入端和读取端各走一遍，两端都指向下标0。</p></details><details hidden class="sheet-local"><summary>同版源码　ADC序列、DMA与索引</summary><pre id="n630-rank"></pre></details><h3>从原始码回到安培</h3><p>在mcpwm_foc_adc_int_handler()中依次看curr0取值、减去foc_offsets_current[0]、乘FAC_CURRENT1。零点误差引入固定偏差，分流值或增益错误引入随电流增长的比例误差。沿前文10A算例，可用同相加载前后约620码的理论差值检查数量级。实际采样相位、噪声和电流方向仍需带时间戳的台架记录。</p><p><a data-local-original="../../资料归档/机器人硬件番外/三板固件/N630作者/motor/mcpwm_foc.c" data-local-label="取码、减零点与换算（第3020行）" href="https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/motor/mcpwm_foc.c#L3020">取码、减零点与换算</a> · <a data-local-original="../../资料归档/机器人硬件番外/三板固件/N630作者/conf_general.h" data-local-label="通道标度（第123行）" href="https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/conf_general.h#L123">通道标度</a></p><h3>进入Clarke变换前，三路原码还保留着吗？</h3>
+<p>再看<code>motor/mcpwm_foc.c</code>第414～446行。DMA目的地为ADC_Value，按半字存放，三ADC规则同步且采用DMA模式1。回到头文件第49～54行，实际宏把SENS放在3～5，CURR放在0～2。最后用<code>hwconf/hw.h</code>第336～341行确认GET_CURRENT1读取ADC_IND_CURR1。沿写入端和读取端各走一遍，两端都指向下标0。</p></details><details hidden class="sheet-local"><summary>同版源码　ADC序列、DMA与索引</summary><pre id="n630-rank"></pre></details><h3>从原始码回到安培</h3><p>在mcpwm_foc_adc_int_handler()中依次看curr0取值、减去foc_offsets_current[0]、乘FAC_CURRENT1。零点误差引入固定偏差，分流值或增益错误引入随电流增长的比例误差。沿前文10A算例，可用同相加载前后约620码的理论差值检查数量级。实际采样相位、噪声和电流方向仍需带时间戳的台架记录。</p><p><a data-local-original="../../资料归档/机器人硬件番外/三板固件/N630作者/motor/mcpwm_foc.c" data-local-label="取码、减零点与换算（第3020行）" href="https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/motor/mcpwm_foc.c#L3020">取码、减零点与换算</a> · <a data-local-original="../../资料归档/机器人硬件番外/三板固件/N630作者/conf_general.h" data-local-label="通道标度（第123行）" href="https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/conf_general.h#L123">通道标度</a></p><details id="n630-zero-track"><summary>零电流时仍偏20码，固件怎样更新基线？</summary>
+<p>从R24两端压差为零开始想。U5的参考端把输出移到半电源附近，转换后的原码还会带上模拟链路的偏移。先确认程序从这笔原码中减去了哪个数。两个N630目标的公共板型头把<code>MCCONF_FOC_OFFSETS_CAL_MODE</code>设为4，默认配置函数把它写入<code>foc_offsets_cal_mode</code>。二进制的4是100，第0位为0，第2位为1。按这份默认配置，启动分支跳过逐相取均值，进入<code>MC_STATE_OFF</code>后才按下式缓慢更新各相的零点。判断一块已使用的板，先读回当前配置。<a href="https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/hwconf/630/hw_630_core.h#L159-L164" data-local-original="../../资料归档/机器人硬件番外/三板固件/N630作者/hwconf/630/hw_630_core.h">N630公共默认值</a> · <a href="https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/confgenerator.c#L809-L816" data-local-original="../../资料归档/机器人硬件番外/逐版原件/njupt-robomasters/630/9178e8fac420/confgenerator.c">默认值写入配置</a> · <a href="https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/motor/mcpwm_foc.c#L486-L500" data-local-original="../../资料归档/机器人硬件番外/三板固件/N630作者/motor/mcpwm_foc.c">启动校准的第0位判断</a> · <a href="https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/motor/mcpwm_foc.c#L560-L571" data-local-original="../../资料归档/机器人硬件番外/三板固件/N630作者/motor/mcpwm_foc.c">跳过校准后的线程启动</a></p>
+<p><code>新零点＝旧零点＋0.0001×（当前原码−旧零点）</code>。三相各自更新。定时线程调用<code>timer_update()</code>，随后请求休眠1ms。更新次数由线程执行和电机状态共同决定。进入运行态后，即使采样有变化，这个停机分支也不再跟随，以免把工作电流逐步扣掉。<a href="https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/util/utils_math.h#L100" data-local-original="../../资料归档/机器人硬件番外/逐版原件/njupt-robomasters/630/9178e8fac420/util/utils_math.h">低通更新宏</a> · <a href="https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/motor/mcpwm_foc.c#L4160-L4165" data-local-original="../../资料归档/机器人硬件番外/三板固件/N630作者/motor/mcpwm_foc.c">停机与第2位的双重条件</a> · <a href="https://github.com/njupt-robomasters/630/blob/9178e8fac4209e49989565b160a6c7611e0ae7bd/motor/mcpwm_foc.c#L4173-L4199" data-local-original="../../资料归档/机器人硬件番外/三板固件/N630作者/motor/mcpwm_foc.c">定时线程节拍</a></p>
+<p>给定A相原码始终为2068、初始零点为2048，B、C相独立。下面逐次按单精度浮点数运算，沿用每码约16.12mA的标度。观察把电机状态切到运行后，同样次数的调用还能消除多少偏差。</p>
+<div id="n630-offset-example"><label>假设的电机状态 <select><option value="off">停机，允许更新零点</option><option value="run">运行，保留已有零点</option></select></label> <label>从初值开始的调用次数 <select><option>0</option><option>1</option><option selected>1000</option><option>10000</option></select></label><p><output aria-live="polite">零点2049.920码，剩余18.080码，折合0.291A。</output></p></div>
+<p>读图时可先遮住结果。若停机更新1000次后直接进入运行态，下一次原码仍为2068，沿本页公式应读到约0.291A。台架核对时要同时保存原始ADC、当时的零点和电机状态，才能区分模拟偏移与真实负载电流。算例只给定了原码，没有测量R24上的电流。</p>
+</details><script>(() => {
+ const panel = document.getElementById('n630-offset-example');
+ const [state, calls] = panel.querySelectorAll('select');
+ const round = Math.fround;
+ function renderOffset() {
+   let offset = 2048;
+   if (state.value === 'off') {
+     for (let i = 0; i < Number(calls.value); i++) {
+       offset = round(offset - round(round(0.0001) * round(offset - 2068)));
+     }
+   }
+   const delta = 2068 - offset;
+   const amps = delta * 3.3 / (4095 * 0.001 * 50);
+   panel.querySelector('output').textContent = '零点' + offset.toFixed(3) + '码，剩余' + delta.toFixed(3) + '码，折合' + amps.toFixed(3) + 'A。';
+ }
+ panel.addEventListener('change', renderOffset);
+ renderOffset();
+})();</script><h3>进入Clarke变换前，三路原码还保留着吗？</h3>
 <p><code>motor/mcpwm_foc.c</code>第3032～3045行先把取码结果存到<code>m_currents_adc</code>，再减各自零点，将差值存到<code>ADC_curr_raw</code>。后者名称中虽有raw，数值已去零点。第3058行才乘以安培换算系数。按<code>conf_general.h</code>第122～125行和默认校准系数1，每码对应3.3÷4095÷（0.001×50）≈16.12mA，620码约为9.99A。</p>
 <details><summary>读图推理　有三只分流器，为什么控制器可能只采用两相实测值？</summary>
 <p>先区分硬件数量和运行模式。第3070～3096行在三分流器配置下先允许完整Clarke变换。若当前模式为<code>HIGH_CURRENT</code>，程序改用另两相推算幅值严格最大的一相。依据是三线电机在忽略漏电时满足iA＋iB＋iC＝0。当一相逼近测量量程，另外两相可提供独立估计。</p>
