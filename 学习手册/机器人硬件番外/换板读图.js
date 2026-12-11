@@ -5,7 +5,30 @@
   const picker = root.querySelector('.board-tools select');
   const key = root.querySelector('.board-key');
   const response = root.querySelector('output');
+  const checks = cases.map(item => item.querySelector('.board-choice'));
+  checks.forEach(box => {
+    if (!box) return;
+    box.hidden = false;
+    const buttons = [...box.querySelectorAll('button')];
+    const note = box.querySelector('[role="status"]');
+    buttons.forEach(button => button.addEventListener('click', () => {
+      buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+      const correct = button.hasAttribute('data-supported');
+      note.textContent = (correct ? '判断与记录相符。' : '再核对一次。') + box.dataset.reason;
+      box.querySelector('.board-next details').open = false;
+      box.querySelector('.board-next').hidden = !correct;
+    }));
+  });
+  function clearChecks() {
+    checks.forEach(box => {
+      if (!box) return;
+      box.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', 'false'));
+      box.querySelector('[role="status"]').textContent = '';
+      box.querySelector('.board-next').hidden = true;
+    });
+  }
   function reset() {
+    clearChecks();
     cases.forEach((item, i) => {
       item.hidden = i !== picker.selectedIndex;
       item.querySelectorAll('details').forEach(d => d.open = false);
@@ -20,7 +43,7 @@
   key.addEventListener('toggle', () => {
     const active = cases[picker.selectedIndex];
     if (key.open) {
-      const count = active.querySelectorAll('details[open]').length;
+      const count = active.querySelectorAll(':scope > details[open]').length;
       response.textContent = count ? '已展开'+count+'组证据。请逐项核对自己的推理。' : '可以先回到原图选择测点，再核对推理。';
     } else response.textContent = '';
   });
