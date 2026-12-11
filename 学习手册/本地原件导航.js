@@ -1,6 +1,5 @@
 // 本地完整资料库使用随工程归档的文件，公开副本使用页面中的发布方链接。
 (() => {
-  if (location.protocol !== "file:") return;
   const script = document.currentScript;
   function showSheet(event) {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
@@ -13,13 +12,13 @@
       <strong style="margin-right:auto"></strong><a target="_blank" rel="noopener">打开原件</a>
       <button type="button">放大</button><button type="button">缩小</button><button type="button">关闭</button>
       </div><div style="height:72vh;overflow:auto;overscroll-behavior:contain;background:#edf1f4"><img style="display:block;margin:auto;width:100%;max-width:none;height:auto"></div>`;
-    const title = link.textContent.trim();
+    const title = link.textContent.trim() || link.querySelector("img")?.alt || "原图";
     dialog.setAttribute("aria-label", title);
     dialog.querySelector("strong").textContent = title;
     dialog.querySelector("a").href = link.href;
     const img = dialog.querySelector("img");
     img.alt = title;
-    img.onerror = () => img.replaceWith("本机未找到预览图，请选择“打开原件”。");
+    img.onerror = () => img.replaceWith("预览图未加载，请选择“打开原件”。");
     img.src = link.dataset.sheetPreview;
     let scale = 1;
     const [plus, minus, close] = dialog.querySelectorAll("button");
@@ -43,6 +42,12 @@
     dialog.showModal();
     close.focus();
   }
+  for (const link of document.querySelectorAll("a[data-figure-preview]")) {
+    link.dataset.sheetPreview = link.href;
+    link.setAttribute("aria-haspopup", "dialog");
+    link.addEventListener("click", showSheet);
+  }
+  if (location.protocol !== "file:") return;
   const probe = new Image();
   probe.onload = () => {
     for (const element of document.querySelectorAll('[data-local-original]')) {
