@@ -21,7 +21,18 @@
 <ol class="course-list"><li><strong>测电流。</strong>电流流过1mΩ分流器时，10A只产生10mV压差。放大50倍后，相对零点的变化是0.5V。程序还要减去零点偏置，保留方向。</li>
 <li><strong>把电流转到转子坐标。</strong>三线电机同一时刻满足Ia+Ib+Ic=0。若测得Ib=3A、Ic=−1A，则Ia=−2A。以ODrive的约定，Clarke变换得Iα=Ia、Iβ=(Ib−Ic)/√3≈2.31A。Park变换随转子电角旋转坐标；电角为零时，Id=−2A、Iq≈2.31A。</li>
 <li><strong>把误差转回电压。</strong>若目标Iq为3A，当前误差约0.69A。PI的比例项响应当前偏差，积分项累积持续偏差；输出是电压请求。逆Park变换回到静止坐标，空间矢量调制用母线电压和可用开关时间合成平均电压，下一轮再测电流。</li></ol>
-<details><summary>读完自查：电流读数正确，转矩方向仍异常，该核对什么？</summary><p>核对电机相序、相电流符号、转子电角度的正方向及零位。相同的三相电流在不同参考角下会得到不同的Id与Iq。</p></details></section>
+<details id="sample-angle"><summary>跟着代码算一次：为什么电流样本还要带时间戳？</summary>
+<p>在纸上画一根向上的电流箭头，设静止坐标中的Iα＝0A、Iβ＝4A。转子电角为0°时，d轴向右、q轴向上，因而Id＝0A、Iq＝4A。现在保持这组采样值，单独改变计算使用的角度，就能看出角度误差会怎样进入电流环。</p>
+<p>沿用前面的7对极、600转/分，假设匀速正转。若使用的电角比采样时刻超前100µs，就会多转7×600÷60×360°×0.0001＝2.52°。按下方代码，Id＝4sin(2.52°)≈0.176A，Iq＝4cos(2.52°)≈3.996A。若Id目标为0A，调节器此时会试图消除约0.176A的表观偏差。这组数是坐标变换算例。</p>
+<p>在ODrive的<code>FieldOrientedController::get_alpha_beta_output</code>中，先找到控制状态的时刻<code>ctrl_timestamp_</code>，再看下面两次角度计算。时间戳相减得到计时器刻度，除以时钟频率得到秒，再乘电角速度得到这段时间内的电角变化。</p>
+<pre style="overflow-x:auto"><code>// foc.cpp，第100行，换算到电流采样时刻
+float I_phase = phase + phase_vel *
+    ((float)(int32_t)(i_timestamp_ - ctrl_timestamp_) / (float)TIM_1_8_CLOCK_HZ);
+// 第163行，换算到输出时刻
+float pwm_phase = phase + phase_vel *
+    ((float)(int32_t)(output_timestamp - ctrl_timestamp_) / (float)TIM_1_8_CLOCK_HZ);</code></pre>
+<p>第一次用采样时刻的角度分解已测电流，第二次用输出时刻的角度把调制指令转回静止坐标。读日志时，可把电流样本、角度估计及其时间戳放到同一时间轴上，按相同符号约定重算Id、Iq。源码给出了时间补偿的计算方法；实际延迟要由对应板卡的记录确定。<a href="https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/foc.cpp#L97-L167">ODrive固件fw-v0.5.6的采样与输出变换</a></p></details>
+<details><summary>读完自查：电流读数正确，转矩方向仍异常，该核对什么？</summary><p>核对电机相序、相电流符号、转子电角度的正方向及零位。用同一采样时刻的电角度重算Id与Iq，区分固定的零位偏差与随转速变化的时间偏差。</p></details></section>
 <section id="ev-read"><h2>读图实战　一次电流反馈怎样回到桥臂</h2><p>先读EVSPIN32G4。它把控制器和栅极驱动装在一起，同时保留外置功率管和分流器。沿原图可以分别找到改变电流的开关、观察电流的元件，以及决定何时采样的程序。</p><figure><a href="机器人硬件番外/原图/EVSPIN32G4-phase-u.png"><img loading="lazy" src="机器人硬件番外/原图/EVSPIN32G4-phase-u.png" alt="EVSPIN32G4的U相桥臂（UM2850，第22页），点击打开原图"></a><figcaption>EVSPIN32G4的U相桥臂（UM2850，第22页）</figcaption></figure><p><strong>第一步，沿粗电流回路找测点。</strong>从U相端向下追到Q4，再到并联的R31、R32，最后回到地。两只10mΩ并联得到5mΩ。只有当电流经过这条低侧支路时，分流器上的压差才代表该段电流。Q1导通而Q4关断时，不能仅由这两只电阻的瞬时压差推算U相全部电流。</p><figure><a href="机器人硬件番外/原图/EVSPIN32G4-feedback.png"><img loading="lazy" src="机器人硬件番外/原图/EVSPIN32G4-feedback.png" alt="U相采样与TP7（UM2850，第23页），点击打开原图"></a><figcaption>U相采样与TP7（UM2850，第23页）</figcaption></figure>
 <p><strong>第二步，读幅值，也读时刻。</strong>沿VSHUNT1P及回线找到差分放大器，再到TP7和PA2。假定支路电流为10A，电阻两端为50mV；放大约7.33倍后，输出相对零点变化约0.367V。在3.3V参考的12位ADC上，相当于约455个计数。开关刚翻转时，放大器输出还可能在过渡；程序用TIM1的CH4比较事件触发ADC，目的是在已知的PWM位置取样。判断这一位置是否有效，须同时看低侧导通区间和TP7的稳定区间。</p>
 <p><strong>第三步，从计数回到车轮转矩。</strong>社区工程的<code>ADC1_2_IRQHandler</code>读取注入转换结果，按“零点计数减当前计数”恢复带符号电流。<code>FOC_MainControl</code>结合电角度计算Id、Iq，将Iq与转矩请求对应的目标值比较；调节器输出电压，经调制写回TIM1的三相比较值。车轮负载改变后，要到下一次有效采样，程序才能看到新占空比产生了多少电流。</p>
