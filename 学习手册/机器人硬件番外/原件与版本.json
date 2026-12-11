@@ -1348,5 +1348,149 @@
     "SHA256": "fb6ffc56ef42a9a240b6917f14a3d64a587c79c7fecb187783bb168295f43861",
     "来源": "https://raw.githubusercontent.com/wuhuzzk/RM2025_SuperCapController_G4_FMAC/1908d68ed5500c1513111b13af4cce7488d30a84/Image/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202025-06-26%20165011.png",
     "许可与下载": "作者工程公开图件，仅链接上游，完整图片本机查阅。"
+  },
+  {
+    "作者": "STMicroelectronics",
+    "版本": "EVSPIN32G4 · UM2850第21页局部",
+    "公开图件": "原图/EVSPIN32G4-buck.png",
+    "字节": 8039,
+    "SHA256": "4fbc2e94fa15ebf3ae1065a33d94b286c7f2727e19b462d64dcee7a861048eee",
+    "来源": "https://www.st.com/resource/en/user_manual/um2850-getting-started-with-the-evspin32g4-evspin32g4nh-stmicroelectronics.pdf#page=21",
+    "许可与下载": "原图版权归STMicroelectronics。此项为手册局部图，完整手册与使用条款请查原厂来源。"
+  },
+  {
+    "作者": "STMicroelectronics",
+    "版本": "EVSPIN32G4 · UM2850第22页局部",
+    "公开图件": "原图/EVSPIN32G4-phase-u.png",
+    "字节": 59894,
+    "SHA256": "de9858dca78f69f181234c4f488c56b61d6b9a8c68d8819ee53fefb175808bab",
+    "来源": "https://www.st.com/resource/en/user_manual/um2850-getting-started-with-the-evspin32g4-evspin32g4nh-stmicroelectronics.pdf#page=22",
+    "许可与下载": "原图版权归STMicroelectronics。此项为手册局部图，完整手册与使用条款请查原厂来源。"
+  },
+  {
+    "作者": "STMicroelectronics",
+    "版本": "EVSPIN32G4 · UM2850第23页局部",
+    "公开图件": "原图/EVSPIN32G4-feedback.png",
+    "字节": 30526,
+    "SHA256": "8cfb72040b287e580d85852a1627ec59d1876aaebbfc6ab3695e023f671908c5",
+    "来源": "https://www.st.com/resource/en/user_manual/um2850-getting-started-with-the-evspin32g4-evspin32g4nh-stmicroelectronics.pdf#page=23",
+    "许可与下载": "原图版权归STMicroelectronics。此项为手册局部图，完整手册与使用条款请查原厂来源。"
+  },
+  {
+    "作者": "Texas Instruments",
+    "版本": "SLLU338图8-1",
+    "公开图件": "原图/MCF8316AEVM-supply.png",
+    "字节": 42487,
+    "SHA256": "d625d3d742ebed7915c5d7c3c11d19e8fa8bac3fe7de81fe0269a78e459955bf",
+    "来源": "https://www.ti.com/lit/ug/sllu338/sllu338.pdf#page=16",
+    "许可与下载": "原图版权归Texas Instruments。此项为原厂资料局部图，完整版及使用条款见TI发布文件。"
+  },
+  {
+    "作者": "Texas Instruments",
+    "版本": "SLLU338图8-6",
+    "公开图件": "原图/MCF8316AEVM-driver.png",
+    "字节": 63510,
+    "SHA256": "a00b3afb4826b8f0b98d24b5462951b141bc601adc0da1e2b95483b4127bf8a4",
+    "来源": "https://www.ti.com/lit/ug/sllu338/sllu338.pdf#page=18",
+    "许可与下载": "原图版权归Texas Instruments。此项为原厂资料局部图，完整版及使用条款见TI发布文件。"
+  },
+  {
+    "作者": "Texas Instruments",
+    "版本": "SLLU338图8-9",
+    "公开图件": "原图/MCF8316AEVM-speed.png",
+    "字节": 34793,
+    "SHA256": "9f2b10aa0f37b10ab367cb4f4ca8cab98d2596cea46c5c17214802a3280e5a23",
+    "来源": "https://www.ti.com/lit/ug/sllu338/sllu338.pdf#page=20",
+    "许可与下载": "原图版权归Texas Instruments。此项为原厂资料局部图，完整版及使用条款见TI发布文件。"
+  },
+  {
+    "作者": "Texas Instruments",
+    "版本": "ZHCSOS0C图8-2",
+    "公开图件": "原图/MCF8316AEVM-start.png",
+    "字节": 121158,
+    "SHA256": "1120e798f9c9f3071045cee48d9ff8344fca4414c5cb8278dbe301af643b5324",
+    "来源": "https://www.ti.com.cn/cn/lit/ds/symlink/mcf8316a.pdf#page=152",
+    "许可与下载": "原图版权归Texas Instruments。此项为原厂资料局部图，完整版及使用条款见TI发布文件。"
+  },
+  {
+    "作者": "五邑大学IMCA战队",
+    "版本": "1908d68ed5500c1513111b13af4cce7488d30a84 · 主拓扑U7标注图",
+    "公开图件": "原图/imca-u7.png",
+    "字节": 61210,
+    "SHA256": "ef74af88f6499d7ed0ae0928b92eecf0b43fa1fe438e7eab2bc869dc73094fab",
+    "来源": "https://github.com/wuhuzzk/RM2025_SuperCapController_G4_FMAC/blob/1908d68ed5500c1513111b13af4cce7488d30a84/Hardware/RM2025_%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E6%8E%A7%E5%88%B6%E5%99%A8_IMCA.eprj",
+    "许可与下载": "作者仓库附GNU GPL v3许可。原理图标注及图像整理见本手册，原始工程与作者图件见固定提交。"
+  },
+  {
+    "作者": "五邑大学IMCA战队",
+    "版本": "1908d68ed5500c1513111b13af4cce7488d30a84 · 主拓扑U10标注图",
+    "公开图件": "原图/imca-u10.png",
+    "字节": 57587,
+    "SHA256": "a939467184cbea04069ab8ec36671e00e6f58f73c0801bd67c247e5ac081762f",
+    "来源": "https://github.com/wuhuzzk/RM2025_SuperCapController_G4_FMAC/blob/1908d68ed5500c1513111b13af4cce7488d30a84/Hardware/RM2025_%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E6%8E%A7%E5%88%B6%E5%99%A8_IMCA.eprj",
+    "许可与下载": "作者仓库附GNU GPL v3许可。原理图标注及图像整理见本手册，原始工程与作者图件见固定提交。"
+  },
+  {
+    "作者": "五邑大学IMCA战队",
+    "版本": "1908d68ed5500c1513111b13af4cce7488d30a84 · 测量页U29标注图",
+    "公开图件": "原图/imca-u29.png",
+    "字节": 74758,
+    "SHA256": "e2977f23dfb103b42763d923e3cbb6ac81414500c3781fa78c8903588bd0149c",
+    "来源": "https://github.com/wuhuzzk/RM2025_SuperCapController_G4_FMAC/blob/1908d68ed5500c1513111b13af4cce7488d30a84/Hardware/RM2025_%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E6%8E%A7%E5%88%B6%E5%99%A8_IMCA.eprj",
+    "许可与下载": "作者仓库附GNU GPL v3许可。原理图标注及图像整理见本手册，原始工程与作者图件见固定提交。"
+  },
+  {
+    "作者": "五邑大学IMCA战队",
+    "版本": "1908d68ed5500c1513111b13af4cce7488d30a84 · 作者采样位置图",
+    "公开图件": "原图/imca-sampling-topology.png",
+    "字节": 17341,
+    "SHA256": "2c9d9f975301b481df496dc00380198551b2488f9f17133372af83756a49a9b1",
+    "来源": "https://github.com/wuhuzzk/RM2025_SuperCapController_G4_FMAC/blob/1908d68ed5500c1513111b13af4cce7488d30a84/Image/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202025-06-07%20201610.png",
+    "许可与下载": "作者仓库附GNU GPL v3许可。原理图标注及图像整理见本手册，原始工程与作者图件见固定提交。"
+  },
+  {
+    "作者": "五邑大学IMCA战队",
+    "版本": "1908d68ed5500c1513111b13af4cce7488d30a84 · 作者OPA环路图",
+    "公开图件": "原图/imca-opa-topology.png",
+    "字节": 36523,
+    "SHA256": "e8bf366a916bfe79b1919ac1b3c1bad060ef56ba14fe695cc95863bf6a44426c",
+    "来源": "https://github.com/wuhuzzk/RM2025_SuperCapController_G4_FMAC/blob/1908d68ed5500c1513111b13af4cce7488d30a84/Image/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202025-06-08%20214013.png",
+    "许可与下载": "作者仓库附GNU GPL v3许可。原理图标注及图像整理见本手册，原始工程与作者图件见固定提交。"
+  },
+  {
+    "作者": "ODrive Robotics / Oskar Weigl",
+    "版本": "v3.5 · 079f30ac58f193226fcc552e4d6ba24553027ee1 · 完整原理图",
+    "公开图件": "原图/ODrive-v3.5.pdf",
+    "字节": 1487829,
+    "SHA256": "28e49793f5d6b3e228287c4789fdb367ed09a1605dbf53d8627e741f0673489d",
+    "来源": "https://github.com/odriverobotics/ODriveHardware/blob/079f30ac58f193226fcc552e4d6ba24553027ee1/v3/v3.5docs/schematic_v3.5.pdf",
+    "许可与下载": "作者硬件仓库采用MIT许可，随图保留ODriveHardware-LICENSE.txt。"
+  },
+  {
+    "作者": "ODrive Robotics / Oskar Weigl",
+    "版本": "v3.5 · 079f30ac58f193226fcc552e4d6ba24553027ee1 · M0功率级局部",
+    "公开图件": "原图/ODrive-v3.5-MotorCell.png",
+    "字节": 175324,
+    "SHA256": "4a91ee536f0e833a3e8d117246d78c39f12ac017e0ac1f328fc7d388499e9049",
+    "来源": "https://github.com/odriverobotics/ODriveHardware/blob/079f30ac58f193226fcc552e4d6ba24553027ee1/v3/v3.5docs/schematic_v3.5.pdf",
+    "许可与下载": "作者硬件仓库采用MIT许可，随图保留ODriveHardware-LICENSE.txt。"
+  },
+  {
+    "作者": "ODrive Robotics / Oskar Weigl",
+    "版本": "v3.5 · 079f30ac58f193226fcc552e4d6ba24553027ee1 · 母线分压局部",
+    "公开图件": "原图/ODrive-v3.5-母线分压.png",
+    "字节": 13525,
+    "SHA256": "1f82afb4aed77ae0dee49c8f73f95965a0e39a4ebfa847636aaa079a13908d5b",
+    "来源": "https://github.com/odriverobotics/ODriveHardware/blob/079f30ac58f193226fcc552e4d6ba24553027ee1/v3/v3.5docs/schematic_v3.5.pdf",
+    "许可与下载": "作者硬件仓库采用MIT许可，随图保留ODriveHardware-LICENSE.txt。"
+  },
+  {
+    "作者": "TheRobotStudio",
+    "版本": "141aea7bcac2744d92998e30268c413202a56f96 · SO-100主从臂照片",
+    "公开图件": "原图/SO100-Leader-And-Follower.jpg",
+    "字节": 1457001,
+    "SHA256": "cb00f62f6e09071053eec02a1bd70bdb45663a4116a947c952554fd4bb5a91c6",
+    "来源": "https://github.com/TheRobotStudio/SO-ARM100/blob/141aea7bcac2744d92998e30268c413202a56f96/media/Leader_And_Follower_SO100.jpg",
+    "许可与下载": "作者仓库采用Apache License 2.0，随图保留SO100-LICENSE.txt。"
   }
 ]
