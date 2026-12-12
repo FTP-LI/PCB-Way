@@ -67,7 +67,7 @@
   // Preserve chapter navigation. Resolve the image at click time for offline copies and board selectors.
   for (const image of document.querySelectorAll("img")) {
     const anchor = image.closest("a[href]");
-    const original = anchor && (anchor.href === image.src || /\.pdf$/i.test(anchor.pathname));
+    const original = anchor && (anchor.classList.contains("lab-figure") || anchor.href === image.src || /\.pdf$/i.test(anchor.pathname));
     let trigger = anchor;
     if (!original) {
       trigger = document.createElement("button");

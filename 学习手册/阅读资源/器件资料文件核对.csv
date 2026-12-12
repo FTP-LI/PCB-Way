@@ -95,6 +95,9 @@
 主控与处理器,STM32L031G6U6,126,9726c48418e03f62aa3f094138a49d51338fc32fce2c4daa31a031d322853b60,https://www.st.com.cn/resource/en/datasheet/stm32l031g6.pdf,南工骁鹰U4，查UFQFPN28引脚及ADC。
 主控与处理器,i.MX8M Plus,114,cb9645d503df4c8ea68e1c0b48c7c2c5cb727e4dea0c8196d0170b995d67519e,https://community.nxp.com/pwmxy87654/attachments/pwmxy87654/imx-processors/216087/2/IMX8MPIEC_ProcessorDataSheet.pdf,工业级器件系列数据，先核订购型号与工作温度。
 主控与处理器,STM32F103CBT6,105,ceab0f159ae79118855c4af8043c900c85c41e3f61b413ab8c2891c50891d804,https://datasheet.lcsc.com/datasheet/pdf/4dd7e79f094d41768073483d41a1fcd2.pdf?productCode=C55506,EVSPIN32G4的U5。共用STM32F103xB系列手册，第96页表60中T为LQFP，U为另一种封装。
+感知、显示与接口,MCP4725A1T-E/CH,50,746d95dfdaaf0a9da4698e2c0a201ac2736d8589a752ab0dcd903f4a1603077d,https://ww1.microchip.com/downloads/en/DeviceDoc/22039d.pdf,第13页查引脚，第19页查电源参考，第23页查写命令。
+感知、显示与接口,ADS1115IDGST,57,eefff4d412ce2dcd7e659f47238edc9b2fa02e5971f2625af730502033701834,https://www.ti.com/lit/ds/symlink/ads1115.pdf,第15页查电压步长，第26页查配置，第43页查订货与顶标。16位对照选型。
+感知、显示与接口,ADS1015IDGST,50,4617aa3843b16d23264f5eff63b90b1afffefff7af97ae29f0eb8c5a153156d4,https://www.ti.com/lit/ds/symlink/ads1015.pdf,第11页查量程，第19页查左对齐，第39页查顶标。原图U1的标注型号。
 感知、显示与接口,CH343P,11,44f7e8de3da27d0cf5c9a842e727a58c627380d13f33563c94e3a137ec7b5d4b,https://files.waveshare.com/upload/a/a3/CH343DS1-en.PDF,第2～3页按QFN16列核对USB数据线和异步串口方向。
 感知、显示与接口,SN75176AD,27,2babdfd0a4167c8cb4a22c52d8b0550895497d6610d82dc7dc0fc4bb953c15c9,https://www.ti.com/lit/ds/symlink/sn75176a.pdf,第3页按RE与DE的有效电平判断总线方向。
 感知、显示与接口,TJA1051T/3/1J,25,6637cd500dda3c1c951ce29bed7fe909f11f9a3bef64b096dbb486827add9f11,https://www.nxp.com/docs/en/data-sheet/TJA1051.pdf,先在订购表找到T/3，再核对VIO逻辑电源与CANH、CANL的引脚。

@@ -1,0 +1,120 @@
+{
+  "项目": "Adafruit模拟给定与采集",
+  "提交": {
+    "Adafruit-MCP4725-PCB": "0c89d205fcd7d0a1269a4f57c5cdfa0ce09e54dd",
+    "ADS1X15-Breakout-Board-PCBs": "5aa7dbfdd92692a7751740b0f622606c2ff9ca55",
+    "Adafruit_MCP4725": "705778cc8f1918880063b07547e78c6ded409a88",
+    "Adafruit_ADS1X15": "3d16518ab00f9f2f05473fc46930a312e72af685"
+  },
+  "核验": "以固定提交和本机PDF为准。驱动与板图独立发布，ADS1115板图的U1标注ADS1015IDGST，实装待核。",
+  "文件": [
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/Adafruit-MCP4725-PCB.zip",
+      "来源": "https://codeload.github.com/adafruit/Adafruit-MCP4725-PCB/zip/0c89d205fcd7d0a1269a4f57c5cdfa0ce09e54dd",
+      "SHA256": "1ddabf236a6df90ba1223734903a445ee59b9320a454e4679207736f87f6ab04",
+      "许可与限制": "CC BY-SA 3.0，作者要求保留说明及署名。本机保留仓库原包。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/ADS1X15-Breakout-Board-PCBs.zip",
+      "来源": "https://codeload.github.com/adafruit/ADS1X15-Breakout-Board-PCBs/zip/5aa7dbfdd92692a7751740b0f622606c2ff9ca55",
+      "SHA256": "f6a32a349e970e6809073eee65052a0e850da11410758342b687a80757d4c743",
+      "许可与限制": "所查提交中未列独立许可证。本机留存，线上链接发布方。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/Adafruit_MCP4725.zip",
+      "来源": "https://codeload.github.com/adafruit/Adafruit_MCP4725/zip/705778cc8f1918880063b07547e78c6ded409a88",
+      "SHA256": "17a436edc8acaae238ce621ddf712d33600760b4daf7d79a8a13d14699c1fc3a",
+      "许可与限制": "BSD，保留作者声明与许可。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/Adafruit_ADS1X15.zip",
+      "来源": "https://codeload.github.com/adafruit/Adafruit_ADS1X15/zip/3d16518ab00f9f2f05473fc46930a312e72af685",
+      "SHA256": "8a080f28200e984c143025edd6cf6e46f7f1994ff672da9010b990f7433f156e",
+      "许可与限制": "BSD，保留作者声明与许可。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/Adafruit-MCP4725-PCB/0c89d205fcd7/Adafruit MCP4725 Original.sch",
+      "来源": "https://github.com/adafruit/Adafruit-MCP4725-PCB/blob/0c89d205fcd7d0a1269a4f57c5cdfa0ce09e54dd/Adafruit%20MCP4725%20Original.sch",
+      "SHA256": "fce5265e86de3e35fde8e4f4139a7503fa317b82a8248e9350d72e3375ddc570",
+      "许可与限制": "CC BY-SA 3.0，作者要求保留说明及署名。本机保留仓库原包。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/Adafruit-MCP4725-PCB/0c89d205fcd7/Adafruit MCP4725 Original.brd",
+      "来源": "https://github.com/adafruit/Adafruit-MCP4725-PCB/blob/0c89d205fcd7d0a1269a4f57c5cdfa0ce09e54dd/Adafruit%20MCP4725%20Original.brd",
+      "SHA256": "9bcb8df67a0654acab11b0ab08343ba37c7aeb0100aa8119139f83d66b65374b",
+      "许可与限制": "CC BY-SA 3.0，作者要求保留说明及署名。本机保留仓库原包。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/ADS1X15-Breakout-Board-PCBs/5aa7dbfdd926/Adafruit ADS1115 ADC STEMMA QT.sch",
+      "来源": "https://github.com/adafruit/ADS1X15-Breakout-Board-PCBs/blob/5aa7dbfdd92692a7751740b0f622606c2ff9ca55/Adafruit%20ADS1115%20ADC%20STEMMA%20QT.sch",
+      "SHA256": "688028449e956a43698f2611d99fe95f0387ab9215d0b29c5c39edc7fb6832e1",
+      "许可与限制": "所查提交中未列独立许可证。本机留存，线上链接发布方。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/ADS1X15-Breakout-Board-PCBs/5aa7dbfdd926/Adafruit ADS1115 ADC STEMMA QT.brd",
+      "来源": "https://github.com/adafruit/ADS1X15-Breakout-Board-PCBs/blob/5aa7dbfdd92692a7751740b0f622606c2ff9ca55/Adafruit%20ADS1115%20ADC%20STEMMA%20QT.brd",
+      "SHA256": "bdbfce2bca2b78ef24887f2fa0efb9d6b124c98c7596133bd8e6dd1a309705f2",
+      "许可与限制": "所查提交中未列独立许可证。本机留存，线上链接发布方。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/DAC.png",
+      "来源": "https://cdn-learn.adafruit.com/assets/assets/000/036/265/large1024/components_schem.png",
+      "SHA256": "b9e5718f03bae7b42ab971bb260269d4d37bad30ffebfbfb2d149e94b7d2418d",
+      "许可与限制": "作者下载页所附图片，仅在本机存档。网页引用作者服务器原文件。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/ADS.png",
+      "来源": "https://cdn-learn.adafruit.com/assets/assets/000/112/763/large1024/arduino_compatibles_schem.png",
+      "SHA256": "18b0907c0b9471ac9200f967e2e70c417d0754118e5a28968ce5859b1390834b",
+      "许可与限制": "作者下载页所附图片，仅在本机存档。网页引用作者服务器原文件。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/Adafruit_MCP4725/705778cc8f19/examples/trianglewave/trianglewave.ino",
+      "来源": "https://github.com/adafruit/Adafruit_MCP4725/blob/705778cc8f1918880063b07547e78c6ded409a88/examples/trianglewave/trianglewave.ino",
+      "SHA256": "9c48702ebf35393ffff21da827ac33c0e39e0f3942858cf74bdac2f298db896d",
+      "许可与限制": "BSD，保留作者声明与许可。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/Adafruit_MCP4725/705778cc8f19/Adafruit_MCP4725.cpp",
+      "来源": "https://github.com/adafruit/Adafruit_MCP4725/blob/705778cc8f1918880063b07547e78c6ded409a88/Adafruit_MCP4725.cpp",
+      "SHA256": "59b67a38ea32375bc50fe02dcc5025ca806efbe04be4d1e1ca10d6fb52e5b69d",
+      "许可与限制": "BSD，保留作者声明与许可。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/Adafruit_MCP4725/705778cc8f19/Adafruit_MCP4725.h",
+      "来源": "https://github.com/adafruit/Adafruit_MCP4725/blob/705778cc8f1918880063b07547e78c6ded409a88/Adafruit_MCP4725.h",
+      "SHA256": "c4a1e5997941039a973358cdbc15cf3ae23f288af33b509a994eead3c78318b9",
+      "许可与限制": "BSD，保留作者声明与许可。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/Adafruit_ADS1X15/3d16518ab00f/examples/singleended/singleended.ino",
+      "来源": "https://github.com/adafruit/Adafruit_ADS1X15/blob/3d16518ab00f9f2f05473fc46930a312e72af685/examples/singleended/singleended.ino",
+      "SHA256": "5452c1f654e10a69778459e0089ca23125225d73d58fd3b45f8d872b30ed3053",
+      "许可与限制": "BSD，保留作者声明与许可。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/Adafruit_ADS1X15/3d16518ab00f/Adafruit_ADS1X15.cpp",
+      "来源": "https://github.com/adafruit/Adafruit_ADS1X15/blob/3d16518ab00f9f2f05473fc46930a312e72af685/Adafruit_ADS1X15.cpp",
+      "SHA256": "6945d58e17a6950e7ec464a3a0b378702d945d6ee395152f881fc4b3894aea51",
+      "许可与限制": "BSD，保留作者声明与许可。"
+    },
+    {
+      "文件": "资料归档/主要器件数据手册/感知、显示与接口/MCP4725A1T-E-CH.pdf",
+      "来源": "https://ww1.microchip.com/downloads/en/DeviceDoc/22039d.pdf",
+      "SHA256": "746d95dfdaaf0a9da4698e2c0a201ac2736d8589a752ab0dcd903f4a1603077d",
+      "许可与限制": "原厂资料仅本机查阅，公开手册链接原厂。"
+    },
+    {
+      "文件": "资料归档/主要器件数据手册/感知、显示与接口/ADS1115IDGST.pdf",
+      "来源": "https://www.ti.com/lit/ds/symlink/ads1115.pdf",
+      "SHA256": "eefff4d412ce2dcd7e659f47238edc9b2fa02e5971f2625af730502033701834",
+      "许可与限制": "原厂资料仅本机查阅，公开手册链接原厂。"
+    },
+    {
+      "文件": "资料归档/主要器件数据手册/感知、显示与接口/ADS1015IDGST.pdf",
+      "来源": "https://www.ti.com/lit/ds/symlink/ads1015.pdf",
+      "SHA256": "4617aa3843b16d23264f5eff63b90b1afffefff7af97ae29f0eb8c5a153156d4",
+      "许可与限制": "原厂资料仅本机查阅，公开手册链接原厂。"
+    }
+  ]
+}
