@@ -142,6 +142,7 @@
 电机与功率测量,HoSS3920-5W-2mR-1%,3,f02aeb0b3858b460197fefe7d90bc242ed80c7df5817c2873817bf6e7871e64a,https://atta.szlcsc.com/upload/public/pdf/source/20221229/71430F215AD36D7DFAC7F0FBA6A12997.pdf,PIP分流器R5。第2页查2mΩ规格和外形，第3页查温度降额。
 电机与功率测量,CSD18540Q5B,13,2e43c4a2ac82af8a089be0a9e413282326f8d7857254ac07390b458deca854e0,https://www.ti.com.cn/lit/ds/symlink/csd18540q5b.pdf,用实际栅压查导通电阻，再对照栅极电荷与热阻。
 电机与功率测量,DRV8301DCA,41,a076588a46178d215b3172f60dfa2635bf31869b3722086ac77bd713203bdd52,https://www.ti.com.cn/lit/ds/symlink/drv8301.pdf,对照功能框图、引脚及电气特性的测试条件。
+电机与功率测量,NCP15XH103F03RC,4,a3ef3fbba79f812941b1588f21f3f7dcb4cb910e76859a39de9c1155d407b371,https://uploadcdn.oneyac.com/attachments/files/brand_pdf/murata/NCP15XH103F03RC.pdf,ODrive v3.5的R12。第2页核对25℃阻值和工作电流，第3页看阻温曲线。
 电机与功率测量,DRV5013,38,028def6db9cfe1676847716ae9c03ea015e9599da735f0b0c8240ed168eaf829,https://www.ti.com/lit/ds/symlink/drv5013.pdf,Pololu左轮霍尔器件参考。第3页DBZ封装为SOT-23，2脚开漏输出。图注只给示例型号。
 电机与功率测量,SN74LVC1G58,44,2b10b07daec2d7c6422eed5dc5ce3e2b030c802c5cdc96a7a9a1a493cc222480,https://www.ti.com/lit/ds/symlink/sn74lvc1g58.pdf,Pololu左轮异或门参考。第3页查引脚，第11页图7-6查异或接法。实装厂牌与封装待核。
 电机与功率测量,TPS2113A,31,a29cac2ebea4a1042942d89b6c2735f950cbe9372c4253a76154caecc469f7b2,https://www.ti.com/lit/ds/symlink/tps2113a.pdf,Pololu控制板R40、R42与R41。第4页核对切换迟滞，第7页查选择逻辑和引脚。

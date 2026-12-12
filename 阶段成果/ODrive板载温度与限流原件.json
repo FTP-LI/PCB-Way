@@ -1,0 +1,105 @@
+{
+  "项目": "ODrive v3.5板载温度与电流上限",
+  "硬件提交": "079f30ac58f193226fcc552e4d6ba24553027ee1",
+  "固件": "fw-v0.5.6",
+  "固件提交": "a308314ed2ca613164b81e7bbdfacc53cd1859ff",
+  "授权": "ODriveHardware与ODrive采用MIT许可。原图裁自作者PDF，授权见原图/ODriveHardware-LICENSE.txt。固件链接到作者仓库，算法独立复算。器件PDF限本机查阅，公开版链接资料来源。",
+  "限制": "v3.5docs未列装配BOM。温度推演使用教学码值，未采集实板波形。村田资料为2020年存档，第4页为分销商附页。",
+  "文件": [
+    {
+      "路径": "资料归档/机器人硬件番外/ODrive/hw-index/ODriveHardware-079f30ac58f1.zip",
+      "来源": "https://codeload.github.com/odriverobotics/ODriveHardware/zip/079f30ac58f193226fcc552e4d6ba24553027ee1",
+      "SHA256": "bfd72539bb8a5db05e9b7c7a20594d9bc9e0a6c100e065097b0d7b0444aded02"
+    },
+    {
+      "路径": "资料归档/机器人硬件番外/ODrive/MotorCell.SchDoc",
+      "来源": "https://github.com/odriverobotics/ODriveHardware/blob/079f30ac58f193226fcc552e4d6ba24553027ee1/v3/MotorCell.SchDoc",
+      "SHA256": "bc41a4c24e3b255111786a9f40cc6356698c5c1cd5ace293515844b8a3e09b52"
+    },
+    {
+      "路径": "资料归档/机器人硬件番外/ODrive/CHANGELOG.md",
+      "来源": "https://github.com/odriverobotics/ODriveHardware/blob/079f30ac58f193226fcc552e4d6ba24553027ee1/v3/CHANGELOG.md",
+      "SHA256": "ece45cfdb954368be2cc05dedac8db3a74b7d65a1d934149da62bd407995789a"
+    },
+    {
+      "路径": "学习手册/机器人硬件番外/原图/ODrive-v3.5.pdf",
+      "来源": "https://github.com/odriverobotics/ODriveHardware/blob/079f30ac58f193226fcc552e4d6ba24553027ee1/v3/v3.5docs/schematic_v3.5.pdf",
+      "SHA256": "28e49793f5d6b3e228287c4789fdb367ed09a1605dbf53d8627e741f0673489d"
+    },
+    {
+      "路径": "资料归档/主要器件数据手册/电机与功率测量/NCP15XH103F03RC.pdf",
+      "来源": "https://uploadcdn.oneyac.com/attachments/files/brand_pdf/murata/NCP15XH103F03RC.pdf",
+      "SHA256": "a3ef3fbba79f812941b1588f21f3f7dcb4cb910e76859a39de9c1155d407b371"
+    },
+    {
+      "路径": "资料归档/主要器件数据手册/主控与处理器/STM32F405RGT6.pdf",
+      "来源": "https://datasheet.lcsc.com/datasheet/pdf/75003a9f5e1e0bf6bd13f6df77b2d757.pdf?productCode=C2054141",
+      "SHA256": "1356a8eec66c7d484090f6f3548f29bb32805165ed645386aa0a32f8fec84646"
+    },
+    {
+      "路径": "学习手册/机器人硬件番外/原图/ODrive-v3.5-NTC.png",
+      "来源": "https://github.com/odriverobotics/ODriveHardware/blob/079f30ac58f193226fcc552e4d6ba24553027ee1/v3/v3.5docs/schematic_v3.5.pdf",
+      "SHA256": "b0bc8119290d5a49b01ff63296a450c2651cae1083ed27d7e76da93d882e4a12"
+    },
+    {
+      "路径": "学习手册/机器人硬件番外/原图/ODrive-v3.5-TEMP.png",
+      "来源": "https://github.com/odriverobotics/ODriveHardware/blob/079f30ac58f193226fcc552e4d6ba24553027ee1/v3/v3.5docs/schematic_v3.5.pdf",
+      "SHA256": "0e03ad2afb7fb99fdb02e8a54105ab68a62047fd74b572c26fb27089713c8625"
+    },
+    {
+      "路径": "学习手册/机器人硬件番外/原图/ODrive-v3.5-PC5.png",
+      "来源": "https://github.com/odriverobotics/ODriveHardware/blob/079f30ac58f193226fcc552e4d6ba24553027ee1/v3/v3.5docs/schematic_v3.5.pdf",
+      "SHA256": "c1c1322cfb13c3de9a55980d1a1e66ade6d83652335af2ba59678a5dbb3fa4ab"
+    },
+    {
+      "路径": "资料归档/机器人硬件番外/ODrive/verified/Firmware/Board/v3/board.cpp",
+      "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/Board/v3/board.cpp",
+      "SHA256": "fa842f1fc607981455df93a06b1aa7a54497c4fd517e78a1382c4a44ea3a85d3"
+    },
+    {
+      "路径": "资料归档/机器人硬件番外/ODrive/verified/Firmware/MotorControl/low_level.cpp",
+      "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/low_level.cpp",
+      "SHA256": "d690dbc0e3a69420e8b072b4921f5f728b3c8dac402db8b6275e6f8358d04c73"
+    },
+    {
+      "路径": "资料归档/机器人硬件番外/ODrive/verified/Firmware/MotorControl/utils.hpp",
+      "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/utils.hpp",
+      "SHA256": "2c15f5f6a6c5c02de838c974585000881352402222bc7d69e654e808a06f064e"
+    },
+    {
+      "路径": "资料归档/机器人硬件番外/ODrive/verified/Firmware/Board/v3/Inc/main.h",
+      "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/Board/v3/Inc/main.h",
+      "SHA256": "f3c7cba11387ed85b48026bbd009023c4590a7e0609e74f9c925a4b2e187c350"
+    },
+    {
+      "路径": "资料归档/机器人硬件番外/ODrive/verified/Firmware/Board/v3/Inc/board.h",
+      "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/Board/v3/Inc/board.h",
+      "SHA256": "3da115764404b949d2f63cec046f123190e7dd1ccab60b7c55c17fd3f271cdcb"
+    },
+    {
+      "路径": "资料归档/机器人硬件番外/ODrive/verified/Firmware/MotorControl/thermistor.cpp",
+      "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/thermistor.cpp",
+      "SHA256": "eff2d890ec0b9da2d7f9690b2b10b0751f8bb0fd2a4231f4bf6cc01da6ade4d6"
+    },
+    {
+      "路径": "资料归档/机器人硬件番外/ODrive/verified/Firmware/MotorControl/main.cpp",
+      "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/main.cpp",
+      "SHA256": "a95a46df0fe0909d74f27bf96577293539caceb6eb12be5a65c617465c2d49ad"
+    },
+    {
+      "路径": "资料归档/机器人硬件番外/ODrive/verified/Firmware/MotorControl/axis.cpp",
+      "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/axis.cpp",
+      "SHA256": "103b8ab437e7a8992d06281e0be0dd40aa3119101ec62ad3c9b734c2968f2ce1"
+    },
+    {
+      "路径": "资料归档/机器人硬件番外/ODrive/verified/Firmware/MotorControl/thermistor.hpp",
+      "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/thermistor.hpp",
+      "SHA256": "91bc822648d517fcf601ff9a9f192d4f01b3e5202fca20f616f40d7782abe550"
+    },
+    {
+      "路径": "资料归档/机器人硬件番外/ODrive/verified/Firmware/MotorControl/motor.cpp",
+      "来源": "https://github.com/odriverobotics/ODrive/blob/a308314ed2ca613164b81e7bbdfacc53cd1859ff/Firmware/MotorControl/motor.cpp",
+      "SHA256": "4c40244fe98416390ce6ac63a50cb67ac2747a4a113a546f524b991bcf3c110b"
+    }
+  ]
+}

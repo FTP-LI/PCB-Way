@@ -115,7 +115,7 @@
 <h2>从换相到电流闭环</h2>
 <p>先从<a href="电调与FOC基础.html#bridge">半桥</a>画出一条绕组电流回路。沿<a href="电调与FOC基础.html#six">六步换相</a>找出每步通电的两相，再看<a href="电调与FOC基础.html#loop">电流环</a>怎样根据转子角度调整下一拍电压。</p>
 <p>在<a href="电调与FOC基础.html#ev-read">EVSPIN32G4评估板</a>上指认低侧分流器、放大器输出和ADC触发时刻。解释为什么有电流时也可能读到零，以及为什么换算参数会改变保护判断。</p>
-<p><strong>读完自查</strong>　换到<a href="电调与FOC基础.html#transfer">ODrive双通道采样图</a>，用两路有效读数重建第三相。再判断某一路转换尚未完成时，程序能否采用这一组数据。</p>
+<p><strong>读完自查</strong>　换到<a href="电调与FOC基础.html#transfer">ODrive双通道采样图</a>，用两路有效读数重建第三相。再判断某一路转换尚未完成时，程序能否采用这一组数据。完成后对照<a href="电调与FOC基础.html#thermal-case">ODrive v3.5板载温度与限流</a>，区分电流上限、给定和实测值。</p>
 <p>继续查阅<a href="电调与FOC基础.html#cases">四块电调的工程对读</a>，比较片内与外置功率桥，再核对板型配置和发布固件。</p></details>
 <details><summary>工程选读与资料覆盖</summary>
 <p>同一模块常有多块板可比较。以下入口保留原章节的原图、源码定位与资料说明。</p>
