@@ -19,3 +19,8 @@
 
 .hardware code { overflow-wrap:anywhere; }
 .hardware p { overflow-wrap:anywhere; }
+
+.hardware .first-reading{border-inline-start:3px solid var(--line);padding-inline-start:1em}
+.hardware .first-review{border-block:1px solid var(--line);padding-block:1rem;margin-block:1.6rem}
+.hardware .first-review h2{margin-top:0;font-size:1.25rem}
+.hardware .first-review nav{margin-top:1rem}
