@@ -2,9 +2,10 @@
   const root = document.documentElement;
   const handbook = new URL('../', document.currentScript.src);
   const key = 'pcb-way-reading-theme';
-  let theme = 'dark';
+  const guide = document.currentScript.hasAttribute('data-guide');
+  let theme = 'light';
   try {
-    if (localStorage.getItem(key) === 'light') theme = 'light';
+    if (localStorage.getItem(key) === 'dark') theme = 'dark';
   } catch {}
   root.dataset.theme = theme;
 
@@ -12,10 +13,6 @@
     const host = document.querySelector('main') || document.body;
     const bar = document.createElement('div');
     bar.className = 'reader-bar';
-    const route = document.createElement('a');
-    route.href = document.querySelector('script[data-route-home]').dataset.routeHome;
-    const routePage = decodeURIComponent(new URL(route.href).pathname.split('/').pop());
-    route.textContent = routePage.replace(/\.html$/, '');
     const label = document.createElement('label');
     label.append('阅读主题');
     const choice = document.createElement('select');
@@ -28,6 +25,18 @@
       try { localStorage.setItem(key, choice.value); } catch {}
     });
     label.append(choice);
+    if (guide) {
+      const links = host.querySelector(':scope > nav:first-child');
+      if (links) bar.append(links);
+      else bar.classList.add('theme-only');
+      bar.append(label);
+      host.prepend(bar);
+      return;
+    }
+    const route = document.createElement('a');
+    route.href = document.querySelector('script[data-route-home]').dataset.routeHome;
+    const routePage = decodeURIComponent(new URL(route.href).pathname.split('/').pop());
+    route.textContent = routePage.replace(/\.html$/, '');
     const navigation = document.createElement('nav');
     navigation.setAttribute('aria-label', '站点导航');
     const library = document.createElement('a');
