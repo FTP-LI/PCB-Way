@@ -67,7 +67,7 @@
 <details><summary>核对路径、设计取舍与验证方法</summary><p><strong>沿图追踪</strong>　第1页U13的数据经Q10送到主控SDI。写卡时看J6的DAT3/CS与CMD/SDI，主控从SDO送出数据，卡从DAT0/SDO返回。IMU与卡分别受片选和电源控制。</p><p><strong>如何验证</strong>　独立供电便于按需启用器件，也使采样成功和写卡成功成为两个检查点。同步看卡电源、片选与数据，再核对sensorDataFile.write()的返回长度和sync()结果。重新打开文件后按时间和载荷找同一条记录，才能核对持久化结果。</p><a href="机器人硬件系统与开源工程导读.html#openlog-capture">查阅SparkFun OpenLog Artemis记录链的工程依据</a></details></details></section>
 </details>
 <details id="pcb-course"><summary>主控与高速PCB</summary>
-<h2>从工程识图到处理器首板</h2>
+<h2>从工程识图到处理器首板</h2><p>顺读请从<a href="01 原件与学习手册怎么配合.html">第01章</a>起，按<a href="高速PCB设计学习路线.html">十一章的先后顺序</a>学习。下方按七个主题归纳读图目标，供复习时查阅。</p>
 <nav aria-label="从工程识图到处理器首板"><a href="#sources">工程识图与版本</a><a href="#fabrication">制造工艺与生产输出</a><a href="#mcu">主控供电、复位与外设</a><a href="#fmc">外部SDRAM与显示缓冲</a><a href="#constraints">高速约束、内存选型与扇出</a><a href="#bringup">处理器载板与启动</a><a href="#rkverification">RK3566与RK3588首板验证</a></nav>
 <section id="sources"><h3>工程识图与版本</h3>
 <p><strong>主要目标</strong>　能从一条网络名找到器件的两个引脚，并指出所用板版。</p>
