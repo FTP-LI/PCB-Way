@@ -6,7 +6,14 @@
   if(DRV_SetDeglitch(DRV_I2C_LOGIC_VDS_P_DEG_0) != DRV_OK)  // deglitch 4us
     return DRV_ERROR;
   // lock and clear faults</code></pre><small>lunakiller · <a data-local-original="../../资料归档/机器人硬件番外/逐版原件/lunakiller/EVSPIN32G4_FOC/434cb587829e/Drivers/FOC_MRAS/STSPIN32G4/stspin32g4.c.html#L46" href="https://github.com/lunakiller/EVSPIN32G4_FOC/blob/434cb587829e6a0e5299bf128e7083bc9fd1a7ad/Drivers/FOC_MRAS/STSPIN32G4/stspin32g4.c#L46">Drivers/FOC_MRAS/STSPIN32G4/stspin32g4.c，第46～51行</a> · <a data-local-original="../../资料归档/机器人硬件番外/逐版原件/lunakiller/EVSPIN32G4_FOC/434cb587829e/LICENSE.html" href="https://github.com/lunakiller/EVSPIN32G4_FOC/blob/434cb587829e6a0e5299bf128e7083bc9fd1a7ad/LICENSE">GPL-3.0</a></small></details></section>
-<section id="bridge"><h2>三、沿一相读完栅极驱动和外置MOSFET</h2><div class="circuit-reading" id="design-bridge"><h4>从电机的电感看栅极为什么不能只追求快</h4><p>电机绕组通电后储存磁能。让Q1关断，电流仍要沿允许的路径续流，桥臂中点会迅速改变电位。控制器只给出导通时刻，驱动级还要在有限时间内搬运栅极电荷。STSPIN32G4把控制和驱动放进一个封装，功率管留在板外，因此可以按电机电流、母线电压和散热选择外管。</p><p>沿R13读到Q1时，把栅极看成需要反复充放电的负载。缩短充放电时间可以减少电压和电流同时较大的过渡损耗，也会加快中点跳变。回路寄生电感产生的尖峰和采样端的扰动都会随之加重。相同导通电阻的两颗MOSFET，若栅极电荷不同，原来的驱动和采样时刻就需要重新核对。</p><p>再回到TIM1和TP7。先标出低侧电流经过分流器的时段，再扣除切换、放大器恢复和ADC采集所需时间，剩下的才是这一相可用的窗口。占空比接近极限时窗口会缩短。若偏差集中在某些扇区，把触发点和TP7波形叠在一起，再读软件选择哪两相进行重建。</p></div><div class="experiment" data-sim="sample" id="exp-sample">
+<section id="bridge"><h2>三、沿一相读完栅极驱动和外置MOSFET</h2><div class="circuit-reading" id="design-bridge"><h4>从电机的电感看栅极为什么不能只追求快</h4><p>电机绕组通电后储存磁能。让Q1关断，电流仍要沿允许的路径续流，桥臂中点会迅速改变电位。控制器只给出导通时刻，驱动级还要在有限时间内搬运栅极电荷。STSPIN32G4把控制和驱动放进一个封装，功率管留在板外，因此可以按电机电流、母线电压和散热选择外管。</p><p>沿R13读到Q1时，把栅极看成需要反复充放电的负载。缩短充放电时间可以减少电压和电流同时较大的过渡损耗，也会加快中点跳变。回路寄生电感产生的尖峰和采样端的扰动都会随之加重。相同导通电阻的两颗MOSFET，若栅极电荷不同，原来的驱动和采样时刻就需要重新核对。</p><p>再回到TIM1和TP7。先标出低侧电流经过分流器的时段，再扣除切换、放大器恢复和ADC采集所需时间，剩下的才是这一相可用的窗口。占空比接近极限时窗口会缩短。若偏差集中在某些扇区，把触发点和TP7波形叠在一起，再读软件选择哪两相进行重建。</p></div>
+<details class="evidence-test"><summary>工程判断　集成驱动器外面的MOSFET怎样选？</summary>
+<p>在EVSPIN32G4图上，把栅极充放电支路与漏源通流支路分开。导通损耗取决于工作温度下的导通电阻和有效值电流，驱动功率还与总栅电荷及开关频率有关。</p>
+<p class="ev-condition"><strong>教学工况</strong>　假定单管电流有效值5A，导通电阻8mΩ，栅电荷40nC，驱动10V，每秒完整开关20000次。</p>
+<p>先选一个观察位置，说明你预期看到什么，再展开两项结果核对。</p>
+<details><summary>只比较导通电阻</summary><p>单管的有效值已经计入关断时段时，导通损耗约0.20W。若有效值仅在导通区间统计，还需乘相应时间比例。</p></details>
+<details><summary>再算栅极驱动功率</summary><p>单管每秒需要约40nC×10V×20000＝8mW的栅极驱动能量折合功率。这部分由驱动回路分担。交叠开关损耗和温升要用转换波形与热路径另算。</p></details></details>
+<div class="experiment" data-sim="sample" id="exp-sample">
 <div class="sim-kicker">交互实验　/　采样余量</div><h4>占空比升高，为什么采样余量消失</h4><p>假定低侧导通区间连续。逐步加大高侧占空比，观察还剩多少时间容纳一次转换。</p>
 <details><summary>原理推导与选型取舍</summary><p>若整周期T，高侧占比D，理论低侧时间T(1−D)。扣除换相、放大器建立和采样所需总时间才是净余量。STSPIN32G4配外置开关便于选功率等级，低侧采样却受导通路径约束。</p></details>
 <details><summary>沿原件复核参数</summary><p>UM2850第22页沿Q4到并联的R31、R32，再看TP7。与TIM1比较事件和两路ADC初始化对读。设定的频率和时间预算为教学输入，实际中心对齐、采样扇区和分段方式会改变可用窗口。</p><div class="sim-backlinks"><a href="#sense">分流器与采样</a><a href="#reconstruct">电流重建</a></div></details>

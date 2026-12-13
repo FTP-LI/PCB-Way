@@ -7,11 +7,12 @@ parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--src',type=Path,default=here.parent/'资料归档/机器人硬件番外/西浦太仓OmniX/SirinEmbedOS')
 parser.add_argument('--save',type=Path,help='新建目录保存成功场景的原始数据')
 parser.add_argument('--cc',default='gcc')
+parser.add_argument('--revision', choices=['7458c3af','1753dfb1'], default='7458c3af')
 args=parser.parse_args()
 if not __debug__:raise SystemExit("请保留Python断言")
 root=args.src.resolve()
 cc=shutil.which(args.cc)
-if not cc:raise SystemExit("请使用--cc指定GCC")
+if not cc:raise SystemExit("请使用--cc指定GCC或Zig")
 os.environ['PATH']=str(Path(cc).resolve().parent)+os.pathsep+os.environ['PATH']
 spec=importlib.util.spec_from_file_location('model',here/'SirinEmbedOS异步读回.py')
 model=importlib.util.module_from_spec(spec)
@@ -45,15 +46,20 @@ expected={
     "Tools/CmdLineTool/src/srneos/usb.py": "662fceabee647ce1667f528ce23401d9585b73044f6240290104a9003c309b55",
     "Tools/SirinLink/imu_telemetry.py": "0462ad269ee55d40cd2dd7176f79d0d45c1623a20f98cf2629cc2f672eb87ed4"
 }
+if args.revision=='1753dfb1':
+    expected.update({
+        "Source/Services/SirinLink/Codec/Link.c": "56a99684a365e913fb024551f623ad011b3667e89afc63b77b86e1619f62fd25",
+        "Source/Services/SirinLink/Codec/link_internal.h": "acbac254d3a79dd81c100b5e80d8ed9ed5783fa01eda2f1fccf7ab4b9c148c2d"
+})
 for path,digest in expected.items():
-    if sha(root/path)!=digest:raise SystemExit(f'请核对7458c3af源码 {path}')
+    if sha(root/path)!=digest:raise SystemExit(f'请核对{args.revision}源码 {path}')
 def compile_model(folder):
     lines=(service/'blackbox.c').read_bytes().decode().splitlines(True)
     parts=[lines[9:25],lines[28:45],lines[101:142],lines[208:259]]
     shutil.copyfile(here/'SirinEmbedOS日志页对读.c',folder/'pages.c')
     (folder/'bridge.c').write_text(model.STUBS+''.join(map(''.join,parts))+adapter.read_text('utf8'),encoding='utf8')
     units=[service/'blackbox_ring.c',root/'Source/Core/CRC32.c',codec/'COBS.c',codec/'Protocol.c',codec/'Link.c',folder/'bridge.c']
-    subprocess.run([cc,'-std=c11','-O2','-I'+str(root/'Include'),'-I'+str(service),'-I'+str(codec),*units,'-o',folder/'read.exe'],check=True,cwd=folder)
+    subprocess.run([cc,*(['cc'] if Path(cc).stem.lower()=='zig' else []),'-std=c11','-O2','-UNDEBUG',*(['-DSIRIN_TX_META'] if args.revision=='1753dfb1' else []),'-I'+str(root/'Include'),'-I'+str(service),'-I'+str(codec),*units,'-o',folder/'read.exe'],check=True,cwd=folder)
 
 class Port:
     def __init__(self,folder,mode):
@@ -66,7 +72,7 @@ class Port:
         print('\n'.join(p.stdout.decode().splitlines()[-2:]))
         raw=(f/'rx.bin').read_bytes()
         first,second=raw[:len(raw)//2],raw[len(raw)//2:]
-        assert first==second
+        assert first and first==second, 'missing or inconsistent response'
         self.parts=[first[:7],first[7:]]
         return len(data)
     @property

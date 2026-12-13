@@ -696,6 +696,19 @@ document.addEventListener('DOMContentLoaded',()=>{
  });
  const check=make('details','lesson-exit');
  check.append(make('summary','','读到哪里可以停？'),make('p','',row.exit));
+ const cases=[...document.querySelectorAll('details.evidence-test')];
+ if(cases.length){
+  const list=make('ul','lesson-cases');
+  cases.forEach((test,i)=>{
+   if(!test.id)test.id='lesson-judgment-'+(i+1);
+   const li=make('li',''),target=make('a','',test.querySelector('summary').textContent);
+   target.href='#'+test.id;
+   target.addEventListener('click',()=>{for(let n=test;n;n=n.parentElement)if(n.matches('details'))n.open=true});
+   li.append(target);list.append(li);
+   if(location.hash===target.hash)target.click();
+  });
+  check.append(list);
+ }
  const link=make('a','','下一节　'+row.next.split('/').pop().replace(/\.html$/,''));
  link.href=row.next;check.append(link);lead.append(intro,steps,check);
  h.after(lead);

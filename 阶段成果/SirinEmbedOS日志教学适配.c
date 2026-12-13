@@ -11,7 +11,15 @@ static bool trace_read(void *ctx,uint32_t address,void *dst,size_t n){
     return read_page(ctx,address,dst,n);
 }
 static FILE *out;
-static SRNOS_SirinLinkCoreTxResult transmit(void *ctx,const uint8_t *data,size_t n){
+static SRNOS_SirinLinkCoreTxResult transmit(void *ctx,
+#ifdef SIRIN_TX_META
+    uint8_t kind, uint8_t service, uint8_t message,
+#endif
+    const uint8_t *data,size_t n){
+#ifdef SIRIN_TX_META
+    assert(kind==1 && service==0 && message==0);
+    fprintf(stderr,"TX kind=%u service=%u message=%u\n",(unsigned)kind,(unsigned)service,(unsigned)message);
+#endif
     assert(fwrite(data,1,n,out)==n);
     ++submits;
     return SRNOS_SIRIN_LINK_TX_ACCEPTED;

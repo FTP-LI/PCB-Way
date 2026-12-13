@@ -22,7 +22,14 @@ details.addEventListener('toggle',()=>{if(!details.open||details.querySelector('
 <p>第二行的两个3D含义不同。前一个由地址0x1E左移后加读位得到，由主控发出。后一个由磁力计返回，表示身份。若只收到地址应答，后续没有足够的数据，程序仍会判为失败。这里按源码推演，实际字节间隔与上升沿需同时抓取两侧总线。</p></details>
 <details><summary>换板判断　只看到第一枚器件的访问，就能判定磁力计损坏吗？</summary><p>先检查第一笔写寄存器号是否成功、读回长度是否为1、身份值是否为0x69。任一项不满足，逻辑与就会提前结束，第二笔访问根本没有发出。只有确认主控发出了磁力计地址，再检查该地址的应答与返回字节。</p></details>
 </section><section><h2>区分配置频率与读出频率</h2><p>enableDefault()给CTRL1_XL写0x30，选择52Hz、±2g；CTRL2_G写0x50，选择208Hz、±245°/s。CTRL3_C的地址自增允许连续读取三个轴的低、高字节。四次循环读取的数值相同，可能只是循环快于转换。先检查gyroDataReady()，再从readGyro()读六字节，并给有效样本记录主机时间。</p><div><a data-local-original="../../资料归档/机器人硬件番外/Pololu/3pi-plus-32u4/src/Pololu3piPlus32U4IMU.cpp" href="https://github.com/pololu/pololu-3pi-plus-32u4-arduino-library/blob/f178eca84ec75782729539372e06b993f7aa6215/src/Pololu3piPlus32U4IMU.cpp">Pololu3piPlus32U4IMU.cpp · enableDefault()、gyroDataReady()、readGyro()</a></div></section>
-<section id="first-sample"><h2>从一个就绪位读到三个有符号数</h2><div class="circuit-reading" id="design-first-sample"><h4>选量程之前，分清转了多快和总共转了多少</h4><p>编码器数轮轴转过的格数，陀螺仪量车身绕自身轴的角速度。轮胎打滑时，前者仍可增加，后者可能接近零。要用陀螺仪得到转角，需要从每笔角速度中扣除静止偏置，再乘这一笔所覆盖的时间并相加。很小的偏置持续积累，也会让静止的车看起来在转。</p><p>LSM6DS33把角速度量化成有符号数。提高量程可以容纳更快的转向，同样位数下每码覆盖的角速度也变大。提高输出速率能描出更短的动作，却要求主控更及时地读取。这里有两个独立选择，前者决定怎样解释原码，后者决定相邻新样本之间隔多久。</p><p>先在原图找两线总线，再从configureForTurnSensing跟到就绪判断。重复读取旧样本会造成虚假的采样密度，漏读又会丢掉快速变化。比较车轮与机体时，先统一坐标正方向和起止时刻，再看静止偏置和有无削顶。两路都正常后，差值才适合用来分析打滑。</p></div><div class="experiment" data-sim="gyro" id="exp-gyro">
+<section id="first-sample"><h2>从一个就绪位读到三个有符号数</h2><div class="circuit-reading" id="design-first-sample"><h4>选量程之前，分清转了多快和总共转了多少</h4><p>编码器数轮轴转过的格数，陀螺仪量车身绕自身轴的角速度。轮胎打滑时，前者仍可增加，后者可能接近零。要用陀螺仪得到转角，需要从每笔角速度中扣除静止偏置，再乘这一笔所覆盖的时间并相加。很小的偏置持续积累，也会让静止的车看起来在转。</p><p>LSM6DS33把角速度量化成有符号数。提高量程可以容纳更快的转向，同样位数下每码覆盖的角速度也变大。提高输出速率能描出更短的动作，却要求主控更及时地读取。这里有两个独立选择，前者决定怎样解释原码，后者决定相邻新样本之间隔多久。</p><p>先在原图找两线总线，再从configureForTurnSensing跟到就绪判断。重复读取旧样本会造成虚假的采样密度，漏读又会丢掉快速变化。比较车轮与机体时，先统一坐标正方向和起止时刻，再看静止偏置和有无削顶。两路都正常后，差值才适合用来分析打滑。</p></div>
+<details class="evidence-test"><summary>工程判断　陀螺仪有偏置，还是样本被重复使用？</summary>
+<p>从数据就绪到寄存器突发读，再到姿态积分，给每笔样本同时保留采集时刻和处理时刻。用程序循环周期代替实际采样间隔，会把队列等待误认为旋转时间。</p>
+<p class="ev-condition"><strong>教学工况</strong>　静止时持续读到0.5°/s，10秒后积分约5°。</p>
+<p>先选一个观察位置，说明你预期看到什么，再展开两项结果核对。</p>
+<details><summary>看三轴数值是否重复</summary><p>量化后的相同码可能来自不同样本。重复值本身不能证明SPI没有更新。</p></details>
+<details><summary>对齐就绪沿和采集序号</summary><p>若每次就绪都有新序号，静止均值约0.5°/s足以解释漂移。若序号停止而积分继续，先处理旧样本，再估计零偏。</p></details></details>
+<div class="experiment" data-sim="gyro" id="exp-gyro">
 <div class="sim-kicker">交互实验　/　累计角度误差</div><h4>静止时差几码，十秒后会偏多少</h4><p>只保留一个恒定残差，观察时间与航向漂移的关系。</p>
 <details><summary>原理推导与选型取舍</summary><p>用角速度乘采样间隔再逐笔累加。若每次都带相同偏置b，总误差为b×灵敏度×总时长。提高采样频率能缩小离散步长，无法自动消掉恒定零偏。</p></details>
 <details><summary>沿原件复核参数</summary><p>沿Pololu三轴六字节读取到转向示例。后写入的CTRL2_G＝0x7C对应本例0.07°/s每码，不能沿用较早的量程。演示静止校准后仍剩固定码差，忽略温变和随机噪声。</p><div class="sim-backlinks"><a href="#first-sample">六字节读取</a><a href="#turn-window">积分窗口</a></div></details>

@@ -113,3 +113,13 @@ html[data-theme] .home-route li{display:grid;grid-template-columns:3rem 1fr;gap:
 html[data-theme] .home-route li:before{counter-increment:unit;content:counter(unit,decimal-leading-zero);font:normal 1.65rem/1.35 Georgia,serif;color:var(--link)}
 html[data-theme] .home-route strong{display:block;font-size:1.12rem;margin-bottom:.27rem}
 @media(max-width:700px){html[data-theme] .home-route li{grid-template-columns:1.9rem 1fr;gap:.65rem}html[data-theme] .home-tools a{flex-basis:100%}html[data-theme] .home-tools a+a{border-inline-start:none;border-block-start:1px solid var(--line)}}
+
+html[data-theme] details.evidence-test{display:block;text-align:left;border:1px solid var(--line);border-left:3px solid var(--link);background:var(--surface);margin:1rem 0;padding:.8rem 1rem;line-height:1.8;box-shadow:none;overflow-wrap:anywhere}
+html[data-theme] .evidence-test details{display:block;border:none;border-top:1px solid var(--line);background:transparent;margin:.5rem 0 0;padding:.65rem 0 .1rem;box-shadow:none}
+html[data-theme] details.evidence-test summary{display:list-item;cursor:pointer;font-size:1rem;line-height:1.65;text-align:left;font-weight:600;color:var(--link);background:transparent;padding:0}
+html[data-theme] .evidence-test p{color:var(--ink);line-height:1.8;margin:.65rem 0}
+html[data-theme] .evidence-test p.ev-condition{background:var(--tint);padding:.55rem .85rem}
+html[data-theme] .lesson-cases{list-style:none;margin:0 0 .7rem;padding:0}
+html[data-theme] .lesson-cases li{padding:.22rem 0;margin:0;line-height:1.6}
+html[data-theme] .lesson-cases a{white-space:normal;overflow-wrap:anywhere;font-size:.94rem}
+html[data-theme] .evidence-test{scroll-margin-top:5rem}
