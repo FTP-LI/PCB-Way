@@ -72,6 +72,11 @@ int main(){
       std::printf("%04X ADS1115 %d %.6f ADS1015 %d %.6f\n",raw,n,adc.computeVolts(n),m,other.computeVolts(m));
   }
   assert(adc.readADC_SingleEnded(4)==0);
+  adc.startADCReading(ADS1X15_REG_CONFIG_MUX_DIFF_0_1, false);
+  assert(regs[1]==0x8380 && !adc.conversionComplete() && adc.conversionComplete());
+  adc.startADCReading(ADS1X15_REG_CONFIG_MUX_DIFF_0_1, true);
+  assert(regs[1]==0x8280 && regs[3]==0x8000 && regs[2]==0);
+  std::puts("ADS1115 AIN0-AIN1 GAIN_ONE: single 8380 continuous 8280 Hi 8000 Lo 0000");
   std::puts("PASS DAC=4096 x 2 ADC=65536 x 2");
 }
 """

@@ -1528,5 +1528,95 @@
     "SHA256": "cb00f62f6e09071053eec02a1bd70bdb45663a4116a947c952554fd4bb5a91c6",
     "来源": "https://github.com/TheRobotStudio/SO-ARM100/blob/141aea7bcac2744d92998e30268c413202a56f96/media/Leader_And_Follower_SO100.jpg",
     "许可与下载": "作者仓库采用Apache License 2.0，随图保留SO100-LICENSE.txt。"
+  },
+  {
+    "作者": "Adafruit",
+    "版本": "MCP23017扩展板图",
+    "本地归档": "Adafruit/MCP23017/schematic.png",
+    "字节": 38963,
+    "SHA256": "d0008f1693286823772dade08e21b3469ea4d22d10676a93fada639329f3fa43",
+    "来源": "https://cdn-learn.adafruit.com/assets/assets/000/109/792/original/adafruit_products_mcp23017schem.png?1647544296",
+    "许可与下载": "作者学习页原图，仅链接与本机查阅。"
+  },
+  {
+    "作者": "Microchip",
+    "版本": "DS20001952D",
+    "本地归档": "Adafruit/MCP23017/chip.pdf",
+    "字节": 1019348,
+    "SHA256": "63cb5f2bec44434cdeeada1790d0316c9dc06b33febb489ad87bb0e2d540496a",
+    "来源": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf",
+    "许可与下载": "原厂手册，限本机查阅。"
+  },
+  {
+    "作者": "Adafruit",
+    "版本": "f73186f1b593f7a5a3e710d9ced889005b580c38",
+    "本地归档": "Adafruit/MCP23017/Adafruit MCP23017 GPIO Expander.sch",
+    "字节": 439583,
+    "SHA256": "aa22d501fc859b9b84afd9e765e7f25371efaa13a8670c1735d16ceb37d8df67",
+    "来源": "https://github.com/adafruit/Adafruit-MCP23017-PCB/blob/f73186f1b593f7a5a3e710d9ced889005b580c38/Adafruit%20MCP23017%20GPIO%20Expander.sch",
+    "许可与下载": "PCB按CC BY-SA 3.0，保留README与许可。"
+  },
+  {
+    "作者": "Adafruit",
+    "版本": "f73186f1b593f7a5a3e710d9ced889005b580c38",
+    "本地归档": "Adafruit/MCP23017/Adafruit MCP23017 GPIO Expander.brd",
+    "字节": 282694,
+    "SHA256": "f9a6331254fd36dfc499e143c33ba0d3ec2940aff86b7c56213042c7645a36a7",
+    "来源": "https://github.com/adafruit/Adafruit-MCP23017-PCB/blob/f73186f1b593f7a5a3e710d9ced889005b580c38/Adafruit%20MCP23017%20GPIO%20Expander.brd",
+    "许可与下载": "PCB按CC BY-SA 3.0，保留README与许可。"
+  },
+  {
+    "作者": "Adafruit",
+    "版本": "9e67e3732d1af68d8894b2f98c57bd9efa54027c",
+    "本地归档": "Adafruit/MCP23017/mcp23xxx_interrupt.ino",
+    "字节": 2006,
+    "SHA256": "d22ff1afa14de3f5bd9785d8f3df91cdc2f015a2a45d535013d3a3d78751d283",
+    "来源": "https://github.com/adafruit/Adafruit-MCP23017-Arduino-Library/blob/9e67e3732d1af68d8894b2f98c57bd9efa54027c/examples/mcp23xxx_interrupt/mcp23xxx_interrupt.ino",
+    "许可与下载": "驱动按BSD许可，完整声明见库内license.txt。"
+  },
+  {
+    "作者": "Adafruit",
+    "版本": "9e67e3732d1af68d8894b2f98c57bd9efa54027c",
+    "本地归档": "Adafruit/MCP23017/Adafruit_MCP23X17.cpp",
+    "字节": 3886,
+    "SHA256": "170b27e71f5756e214b12c7a4da2ee74e5abca85e83d69bdc892db25e03a1725",
+    "来源": "https://github.com/adafruit/Adafruit-MCP23017-Arduino-Library/blob/9e67e3732d1af68d8894b2f98c57bd9efa54027c/src/Adafruit_MCP23X17.cpp",
+    "许可与下载": "驱动按BSD许可，完整声明见库内license.txt。"
+  },
+  {
+    "作者": "Adafruit",
+    "版本": "9e67e3732d1af68d8894b2f98c57bd9efa54027c",
+    "本地归档": "Adafruit/MCP23017/Adafruit_MCP23XXX.cpp",
+    "字节": 11280,
+    "SHA256": "6421bcc348c371357ebf57ecb2b1e6adbcdc795ec3f937a8d541c9b415428a6f",
+    "来源": "https://github.com/adafruit/Adafruit-MCP23017-Arduino-Library/blob/9e67e3732d1af68d8894b2f98c57bd9efa54027c/src/Adafruit_MCP23XXX.cpp",
+    "许可与下载": "驱动按BSD许可，完整声明见库内license.txt。"
+  },
+  {
+    "作者": "Adafruit",
+    "版本": "f73186f1b593f7a5a3e710d9ced889005b580c38",
+    "本地归档": "Adafruit/MCP23017/board.zip",
+    "字节": 1154174,
+    "SHA256": "83f120804812cb8cd172a592070a71f2724a10391c66bdc2bb739843e4c1deeb",
+    "来源": "https://codeload.github.com/adafruit/Adafruit-MCP23017-PCB/zip/refs/heads/main",
+    "许可与下载": "PCB按CC BY-SA 3.0，保留README与许可。"
+  },
+  {
+    "作者": "Adafruit",
+    "版本": "9e67e3732d1af68d8894b2f98c57bd9efa54027c",
+    "本地归档": "Adafruit/MCP23017/lib.zip",
+    "字节": 18333,
+    "SHA256": "2e32f38a113ba8bc2c0d2ae48703154aa0111580a1c87f3c35ccce7f74e58813",
+    "来源": "https://codeload.github.com/adafruit/Adafruit-MCP23017-Arduino-Library/zip/refs/heads/master",
+    "许可与下载": "驱动按BSD许可，完整声明见库内license.txt。"
+  },
+  {
+    "作者": "Adafruit",
+    "版本": "9e67e3732d1af68d8894b2f98c57bd9efa54027c",
+    "本地归档": "Adafruit/MCP23017/Adafruit_MCP23XXX.h",
+    "字节": 2838,
+    "SHA256": "eb11a77d6220a8d9a2205c6499fe8a93ee6f00693b597b07e4e0f70382aaa922",
+    "来源": "https://github.com/adafruit/Adafruit-MCP23017-Arduino-Library/blob/9e67e3732d1af68d8894b2f98c57bd9efa54027c/src/Adafruit_MCP23XXX.h",
+    "许可与下载": "驱动按BSD许可，完整声明见库内license.txt。"
   }
 ]

@@ -18,6 +18,7 @@
 连接与外围,XT30PW-M30.G.Y,3,db3ebbe3384b13e0b8d856a1d80261bb44a959c89a5d599e6523ba7868bc5523,https://datasheet.lcsc.com/datasheet/pdf/f40c503d729038bd14858056d73ccb74.pdf?productCode=C431092,先对公母端与焊脚尺寸，再查额定电流及测试条件。
 连接与外围,XT60PW-F,2,c9e1f23a1f0786a6c91f3d447581274a7cf32cbbcb8dfbe9127a3ed114b68e49,https://akizukidenshi.com/goodsaffix/XT60PW.pdf,先对公母端与焊脚尺寸，再查额定电流及测试条件。
 连接与外围,XT60PW-M,2,699cc46c9bacbd3ec9ab771749bdecc3f49385f7210bc0930bec11bbe4a65e4e,https://www.rcscomponents.kiev.ua/datasheets/XT60PW%20SPEC.pdf,先对公母端与焊脚尺寸，再查额定电流及测试条件。
+连接与外围,MCP23017,40,63cb5f2bec44434cdeeada1790d0316c9dc06b33febb489ad87bb0e2d540496a,https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf,Adafruit扩展板IC1。第17～18页核对BANK，第23～25页比较端口与捕获寄存器。
 供配电与保护,DMN26D0UFB4,7,0424fbbb4f1ec31be56da2258151ba93712261760757114e18ea029eb5e2a07a,https://media.digikey.com/pdf/Data%20Sheets/Diodes%20PDFs/DMN26D0UFB4_Rev14-3_Dec2022.pdf,南工骁鹰载板无线禁用、USB检测、风扇测速和状态灯支路。第2页按实际栅源电压查导通电阻。
 供配电与保护,AON7264E,6,577dd1daef82662353475240869df5acbcf2c32e09d011e8e6f3f0a0ef6e8483,https://www.aosmd.com/sites/default/files/res/datasheets/AON7264E.pdf,南工骁鹰载板Q10。第1页核对DFN3×3引脚和不同栅压下的导通电阻。
 供配电与保护,TPD4E02B04DQA,25,e2d3d781fe75b7e5476be9f01e7a34ef257c44a87be80ef851c6b9b49e083298,https://www.ti.com/lit/ds/symlink/tpd4e02b04.pdf,第3页区分保护通道、接地脚和可用于直通布线的NC焊盘。

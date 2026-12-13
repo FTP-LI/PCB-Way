@@ -1,0 +1,35 @@
+/* 章节正文与同页图解共用阅读色板。 */
+html body .circuit-reading {
+  margin: 1.25rem 0 1.6rem;
+  padding: 1rem 0 .95rem;
+  max-width: 45rem;
+  min-width: 0;
+  border-block: 1px solid var(--line,#baccc3);
+  color: var(--ink,#233932);
+  overflow-wrap: anywhere;
+  scroll-margin-top: 5rem;
+}
+html body .circuit-reading h4 {
+  margin: 0 0 .65rem;
+  color: var(--link,#14534c);
+  font-size: 1.08rem;
+  font-weight: 650;
+  letter-spacing: .015em;
+  line-height: 1.55;
+}
+html body .circuit-reading p,html body .port-study li {
+  font-size: 1rem;
+  line-height: 1.88;
+  margin: .6em 0;
+  color: inherit;
+  text-wrap: pretty;
+}
+html body .circuit-reading p:last-child {margin-bottom:0}
+html body .port-study {scroll-margin-top:5rem;overflow-wrap:anywhere}
+html body .port-study img {max-width:100%;height:auto}
+html body .port-study ol {padding-inline-start:1.6em}
+@media(max-width:560px){
+  html body .circuit-reading {padding-block:.8rem;margin:1rem 0}
+  html body .circuit-reading p,html body .port-study li {line-height:1.78}
+}
+@media print{.circuit-reading h4{break-after:avoid}.circuit-reading p{widows:2;orphans:2}}

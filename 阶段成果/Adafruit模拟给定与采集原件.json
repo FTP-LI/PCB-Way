@@ -115,6 +115,18 @@
       "来源": "https://www.ti.com/lit/ds/symlink/ads1015.pdf",
       "SHA256": "4617aa3843b16d23264f5eff63b90b1afffefff7af97ae29f0eb8c5a153156d4",
       "许可与限制": "原厂资料仅本机查阅，公开手册链接原厂。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/Adafruit_ADS1X15/3d16518ab00f/examples/nonblocking/nonblocking.ino",
+      "来源": "https://github.com/adafruit/Adafruit_ADS1X15/blob/3d16518ab00f9f2f05473fc46930a312e72af685/examples/nonblocking/nonblocking.ino",
+      "SHA256": "aa4b5fa1d695eb75771ae0db5dbcd8b4e77b221aaad855bf24008c5b2cabef7e",
+      "许可与限制": "BSD，保留作者声明与许可。"
+    },
+    {
+      "文件": "资料归档/机器人硬件番外/Adafruit/Adafruit_ADS1X15/3d16518ab00f/examples/continuous/continuous.ino",
+      "来源": "https://github.com/adafruit/Adafruit_ADS1X15/blob/3d16518ab00f9f2f05473fc46930a312e72af685/examples/continuous/continuous.ino",
+      "SHA256": "6ef7027488418a6b9cc3de6bdc2d4c507427074dfe71bad70d8f2ef2a4c7b19e",
+      "许可与限制": "BSD，保留作者声明与许可。"
     }
   ]
 }
