@@ -6,7 +6,20 @@
 
 [从原理图到第一条波形](../学习手册/阅读资源/SPICE/仿真软件实操.html)用ODrive v3.5的母线分压器演示探针、工作点、瞬态、参数扫描和小信号幅频分析。[起步包](../学习手册/阅读资源/SPICE/starter/PCB-Way-SPICE.zip)包含一张原理图和五份网表。桌面ngspice47对270pF、370pF和740pF三档分别运行瞬态与交流分析。网页取瞬态时间点间隔5ns，交流每十倍频程100点。截止频率取自每十倍频程200点的原始分析，并按−3.0103dB插值。
 
-[仿真软件实操点验.py](仿真软件实操点验.py)从首页检查起步包和探针，随后对11组实验逐项下载两种格式的网表。它用ngspice47执行原生网表并将wave.dat导入原页，用同一求解器检查LTspice文本版的通用电路与测量指令。后者只验证共用语法和电路数值。LTspice图形界面与专用.step扫描尚未实机运行。
+[仿真软件实操点验.py](仿真软件实操点验.py)从首页进入实操页和8个章节，检查起步包、探针、18张截图及11组对照包，核对下载网表与包内原件的字节和SHA256。程序分别调用LTspice与ngspice，验证日志读数与wave.dat回读，并检查390和1240像素宽度。
+
+[LTspice与ngspice实机对照.py](LTspice与ngspice实机对照.py)对原理图和起步网表分别运行瞬态、交流与电容扫描。LTspice按.step三步执行，ngspice单独替换三档电容。270pF交流增益在1001个频点按相同定义归一化，截止频率均为648.409kHz。桌面程序来自[ADI官方下载页](https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html)，安装文件LTspice64.msi的SHA256为`33b68384da4b8133c31867097374a1dab3e7b86040544a0d2f2e5ca7385e2e20`，Windows验证签名人为Analog Devices International UC。可执行文件产品版本为26.2.1.3，输出日志标记为26.2.1。安装程序和带本机路径的日志留在本地。
+
+[逐通道对照数据](../学习手册/阅读资源/SPICE/ltspice/comparison.csv)记录11组“对照情景”共31个通道。用LTspice日志的.meas与ngspice同刻插值做光标比较。以.tran首个间隔的4倍为目标网格间距，将时间窗等分，从第一个正时刻到终点对两份原始波形线性插值，记录最大绝对差、对应时刻和差值有效值。脚本检查光标差与网格最大差均小于各行显示单位的0.001。电压通道最大网格差为栅极电压的0.1941mV，安培计量通道为三相C相电流的0.3550mA。控制实验沿用相同指令回放。网格间的开关沿峰值、控制固件和实板精度另行验证。
+
+在本地资料库中准备Python、NumPy、Playwright与Chrome，先执行首页点验，再做桌面对照。脚本在资料归档/SPICE实验/tools中定位ngspice_con.exe，按Windows用户或系统安装目录定位LTspice.exe。原始结果位于资料归档/SPICE实验/实时仿真/软件实操/实机/compare。第二条命令支持用`--lt`和`--ng`传入可执行文件路径。
+
+```powershell
+python -X utf8 "阶段成果/仿真软件实操点验.py"
+python -X utf8 "阶段成果/LTspice与ngspice实机对照.py"
+python -X utf8 "阶段成果/仿真软件实操点验.py" --online
+python -X utf8 "阶段成果/LTspice与ngspice实机对照.py" --source pages
+```
 
 ## 自由调参与控制实验
 

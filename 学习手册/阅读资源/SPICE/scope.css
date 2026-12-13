@@ -66,3 +66,15 @@ html[data-theme] .sp-lab .rt-source text{font:14px system-ui;fill:var(--ink)}
 html[data-theme] .sp-lab .desktop-signals{padding:.65rem .9rem;color:var(--link);background:var(--page);font-size:.92rem}
 html[data-theme] .sp-lab .desktop-panel input[type=file]{display:block;width:100%;max-width:100%;margin:.6rem 0;color:var(--ink);font-size:.92rem}
 html[data-theme] .sp-lab .desktop-panel input::file-selector-button{background:var(--tint);color:var(--link);border:1px solid var(--line);font:inherit;padding:.4rem .8rem;border-radius:3px;margin-right:.6rem;cursor:pointer}
+
+.lt-shot{max-width:100%;margin:1.1rem auto;text-align:center}
+.lt-shot img{display:block;width:auto;max-width:100%;height:auto;margin:auto;border:1px solid var(--line);box-sizing:border-box;cursor:zoom-in}
+.lt-shot figcaption{margin-top:.45rem;font-size:.88rem;color:var(--ink)}
+
+html[data-theme] .sp-lab[data-mode=archive] .lt-case{display:none}
+html[data-theme] .sp-lab .lt-case{min-width:0;overflow-wrap:anywhere;margin-top:.8rem;border-top:1px solid var(--line)}
+html[data-theme] .sp-lab .lt-scroll{overflow-x:auto;max-width:100%}
+html[data-theme] .sp-lab .lt-scroll table{display:table;width:100%;font:inherit;font-size:.88rem;font-variant-numeric:tabular-nums;white-space:nowrap;border-collapse:collapse}
+html[data-theme] .sp-lab .lt-scroll :is(th,td){padding:.45rem .65rem;text-align:right;border-bottom:1px solid var(--line)}
+html[data-theme] .sp-lab .lt-scroll th:first-child{text-align:left}
+html[data-theme] .sp-lab .lt-scroll thead{background:var(--tint)}

@@ -47,3 +47,9 @@ html[data-theme] .software a.start{color:var(--surface);background:var(--link)}
 .software [data-node] rect{fill:transparent;stroke:var(--link);stroke-dasharray:4 3;cursor:pointer}
 .software [data-node]:is(.selected,:hover,:focus) rect{fill:var(--link);fill-opacity:.12;stroke-width:2;stroke-dasharray:none}
 #practice{scroll-margin-top:3.75rem}
+
+.lt-shot{max-width:100%;margin:1.1rem auto;text-align:center}
+.lt-shot img{display:block;width:auto;max-width:100%;height:auto;margin:auto;border:1px solid var(--line);box-sizing:border-box;cursor:zoom-in}
+.lt-shot figcaption{margin-top:.45rem;font-size:.88rem;color:var(--ink)}
+.software .lt-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.4rem;align-items:center}
+@media(max-width:720px){.software .lt-pair{display:block}}

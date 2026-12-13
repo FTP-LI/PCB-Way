@@ -1,10 +1,11 @@
 """Run from PCB-Way repository root. Pass --online for the published handbook."""
-import json,sys,hashlib,subprocess,re,zipfile
+import io,csv,runpy,json,sys,hashlib,subprocess,re,zipfile
 from pathlib import Path
 root=Path.cwd()
 archive=root/'资料归档/SPICE实验'
 sys.path.insert(0,str(root/'资料归档/机器人硬件番外/验页工具'))
 from playwright.sync_api import sync_playwright
+native=runpy.run_path(str(Path(__file__).with_name('LTspice与ngspice实机对照.py')))
 web='--online' in sys.argv
 dst=archive/'实时仿真/软件实操'/('pages' if web else 'offline')
 dst.mkdir(parents=True,exist_ok=True)
@@ -48,10 +49,15 @@ def check_schematic(asc,net):
  assert len(device)==4
  for name,(pts,val) in device.items():
   assert ' '.join([name,*[nets[v] for v in pts],val]) in net.splitlines()
+def images(loc,n):
+ imgs=loc.locator('.lt-shot img')
+ assert imgs.count()==n
+ assert imgs.evaluate_all('async els=>{for(const i of els)i.loading="eager";await Promise.all(els.map(e=>e.decode()));return els.every(e=>e.naturalWidth>200&&e.src===e.parentElement.href)}')
 def tutorial():
  p.goto(entry,wait_until='domcontentloaded')
  p.locator('a[href$="仿真软件实操.html"]').first.click()
  p.wait_for_selector('#chart svg')
+ images(p,7)
  data=receive(p.locator('a[download]').first)
  kit=dst/'PCB-Way-SPICE.zip';kit.write_bytes(data)
  with zipfile.ZipFile(kit) as z:
@@ -97,15 +103,27 @@ def chapter(j):
  for tab in box.locator('.rt-tabs button:not([data-mode=archive])').all():
   tab.click();k=box.get_attribute('data-mode')
   box.locator('.sp-view button').first.click()
-  if not desk.evaluate('e=>e.open'):desk.locator('summary').click()
+  if not desk.evaluate('e=>e.open'):desk.locator(':scope > summary').click()
   folder=dst/k
   ng=receive(desk.locator('button').nth(0));lt=receive(desk.locator('button').nth(1))
   assert b'.control' in ng and b'.control' not in lt and b'.meas TRAN probe1' in lt
+  panel=desk.locator('.lt-case[data-case="'+k+'"]')
+  assert desk.locator('.lt-case:visible').count()==1 and panel.is_visible()
+  panel.locator('summary').click()
+  images(panel,1)
+  with zipfile.ZipFile(io.BytesIO(receive(panel.locator('a[download]').first))) as z:
+   assert z.read(k+'.cir')==lt and z.read('ng.cir')==ng and z.read(k+'.plt').decode('utf-16').startswith('[Transient Analysis]')
+  rows=[r for r in list(csv.reader(io.StringIO(receive(panel.locator('a[download]').last).decode('utf-8-sig')))) if r[1]==k]
+  assert panel.locator('tbody tr').count()==len(rows)>0
+  assert all(r[-2:]==[hashlib.sha256(a).hexdigest() for a in (lt,ng)] for r in rows)
   run(folder,'ng.cir',ng)
-  log=run(folder,'converted.cir',lt)
-  probes=[float(v) for v in re.findall(r'probe\d+\s+=\s+([0-9.e+-]+)',log)]
+  (folder/'converted.cir').write_bytes(lt)
+  assert b'plotwinsize=0' in lt
+  _,log=native['desktop'](native['findlt'](),folder,'converted.cir')
+  probes=[float(v) for v in re.findall(r'probe\d+: .*?=([0-9.e+-]+) at',log)]
   expected=box.locator('.sp-values span').evaluate_all('els=>els.map(e=>parseFloat(e.textContent))')
   assert len(probes)==len(expected) and all(abs(a-b)<.02 for a,b in zip(probes,expected)),(k,probes,expected)
+  assert len(probes)==len(rows) and all(abs(float(r[5])-a)<1e-6 for r,a in zip(rows,probes))
   picker=desk.locator('input[type=file]')
   picker.set_input_files(dict(name='bad.dat',mimeType='text/plain',buffer=b'time bad\n0 0\n1 1\n'))
   p.wait_for_function("document.querySelector('.desktop-panel [role=status]').textContent.includes('列名不符')")
@@ -116,6 +134,7 @@ def chapter(j):
   for w in [390,1240]:
    p.set_viewport_size(dict(width=w,height=940))
    assert box.evaluate("e=>e.scrollWidth-e.clientWidth<2&&document.documentElement.scrollWidth-innerWidth<2")
+  if k=='kelvin':panel.screenshot(path=str(dst/'kelvin-panel.png'))
   records.append([k,hashlib.sha256(ng).hexdigest(),hashlib.sha256(lt).hexdigest(),probes,note])
  report.extend(records)
 with sync_playwright() as pw:

@@ -202,7 +202,10 @@
       const at=(+slider.value*d.stop/d.n*({ns:1e-9,'µs':1e-6,ms:.001}[d.unit])).toExponential(11);
       const measures=d.signals.map((s,i)=>'.meas TRAN probe'+(i+1)+' FIND '+(s[2]==='v(b,c)'?'v(monitor_bc)':s[2])+' AT='+at);
       const tap=key==='foc'?'Eline monitor_bc 0 b c 1\n':'';
-      save('LTspice.cir',model+tap+'.'+tran+'\n'+measures.join('\n')+'\n.end\n');
+      // DCR is already represented by explicit resistors. A second series term changes milliohm sensing.
+      const circuit=model.replace(/^L[^\r\n]+/gmi,line=>/\bRser\s*=/i.test(line)?line:line+' Rser=0');
+      const options='.options plotwinsize=0'+(key==='kelvin'?' method=gear':'')+'\n';
+      save('LTspice.cir',circuit+tap+options+'.'+tran+'\n'+measures.join('\n')+'\n.end\n');
     };
     importer.onchange=async()=>{
       const file=importer.files[0];if(!file)return;

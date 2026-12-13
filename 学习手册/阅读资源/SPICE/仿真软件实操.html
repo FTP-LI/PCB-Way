@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>仿真软件实操｜从原理图到第一条波形</title>
-<link rel="stylesheet" href="../导学.css"><link rel="stylesheet" href="../reader.css"><link rel="stylesheet" href="learn.css">
+<link rel="stylesheet" href="../导学.css"><link rel="stylesheet" href="../reader.css"><link rel="stylesheet" href="learn.css?lt=1">
 <script src="../reader.js" data-guide></script><script defer src="lab-data.js"></script><script defer src="learn.js"></script></head>
 <body><main class="guide software"><nav><a href="../../../index.html">手册首页</a>　<a href="../../全书模块与学习目标.html#spice">SPICE实验目录</a></nav>
 <header><div class="eyebrow">硬件读图基础　/　软件实操</div>
@@ -34,8 +34,10 @@
 <p>第一次使用桌面软件，可以先选下面一条路线。想学画图、放探针与观察多条曲线，先读LTspice。想复算手册各篇的网表，直接读ngspice。只使用浏览器也可进入<a href="../../硬件读图基础.html#spice-divider">母线分压实时实验</a>。</p></section>
 <section id="lt"><h2>二、用LTspice画图与放探针</h2>
 <p>Windows电脑从<a href="https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html">Analog Devices官方下载页</a>选择对应系统架构的安装程序。安装完成后启动LTspice。先把起步包解压到可写目录，保留原件，在工作副本上练习。以下按Windows界面说明，菜单名称随版本可能有差异。</p>
+<p class="note">以下截图取自Windows版LTspice26.2.1。首次启动等元件库解包完成。用齿轮打开Settings，图纸线条偏细时可把Schematic中的Pen thickness和Waveforms中的Data trace width设为3。点任一截图可查看大图。</p>
 <h3>1　先打开已有原理图</h3>
 <p>选择File → Open，打开<a href="starter/divider-lt.asc" download>divider-lt.asc</a>。对照上图找BUS、PIN和地。右键单击R6检查值为<code>10k</code>，C1应为<code>270p</code>。图纸下方有一条瞬态指令和两条自动测量指令。</p>
+<figure class="lt-shot"><a href="ltspice/schematic.jpg" target="_blank" rel="noopener"><img src="ltspice/schematic.jpg" alt="母线分压原理图" loading="lazy"></a><figcaption>母线分压原理图</figcaption></figure>
 <details><summary>从空白页重画一次</summary>
 <ol><li>选择File → New Schematic。在元件选择器中找到独立电压源<code>voltage</code>，再放置两只电阻和一只电容。按Esc结束当前放置操作。右键修改器件值和位号。</li>
 <li>选Wire画线。把电源正端接R6上端，R6下端同时接R7与C1的上端。三条回路线连在一起，使用Ground放置参考地。交叉的导线需要确认是否真的连接，尤其要核对PIN的分支点。</li>
@@ -47,14 +49,18 @@
 R6 bus pin 10k
 R7 pin 0 1k
 C1 pin 0 270p</pre></details>
+<div class="lt-pair"><figure class="lt-shot"><a href="ltspice/settings.jpg" target="_blank" rel="noopener"><img src="ltspice/settings.jpg" alt="瞬态分析设置" loading="lazy"></a><figcaption>瞬态分析设置</figcaption></figure><div><h3>运行前检查三个时间框</h3><p>点绿色三角左侧的分析设置图标。Stop time填2u，Time to start saving data填0，Maximum Timestep填1n。10ns的输入斜坡至少分成10个间隔，才能看清电容刚开始充电的过程。保留初始工作点，图底部应有<code>.tran 0 2u 0 1n</code>。</p></div></div>
 <h3>2　运行并观察</h3>
 <ol><li>选择Simulate → Run。若出现空白波形窗，回到原理图区，用电压探针点击PIN的导线。曲线应从2V开始上升。再点BUS能看到输入。两者量级不同，若中点看起来近似水平，右键单击纵轴检查显示范围，或用Plot Settings → Add Plot Pane分窗观察。</li>
 <li>测R6压降时，在BUS线上按下左键，拖到PIN再松开。结果应是<code>V(bus,pin)</code>。直接点击R6器件本体可看电流。电流方向随器件引脚顺序而定。稳态约2mA，正负号要对照参考方向。</li>
 <li>单击波形窗上方的曲线名称启用游标，拖到400ns附近。再看110ns的读数。此时输入已经达到24V，输出仍很接近2V。缩放时在波形区框选上升沿。</li></ol>
+<figure class="lt-shot"><a href="ltspice/transient.jpg" target="_blank" rel="noopener"><img src="ltspice/transient.jpg" alt="PIN节点瞬态响应" loading="lazy"></a><figcaption>PIN节点瞬态响应</figcaption></figure>
 <h3>3　用指令取数</h3>
-<p>在空白图上可用SPICE Directive放置下列测量指令。起步原理图已经包含它们。运行后按Ctrl+L打开SPICE Error Log，找<code>v400</code>和<code>v2us</code>。前者是在指定时间点取值，后者用于检查较晚的读数。</p>
+<p>在空白图上可用SPICE Directive放置下列测量指令。起步原理图已经包含它们。运行后按Ctrl+L打开SPICE Output Log，找<code>v400</code>和<code>v2us</code>。前者是在指定时间点取值，后者用于检查较晚的读数。</p>
 <div class="cmd"><pre>.meas TRAN v400 FIND V(pin) AT=400n
 .meas TRAN v2us FIND V(pin) AT=2u</pre><button>复制指令</button></div>
+<p>本次实机运行原理图和文本版各得到2024个时间点。两者在400ns均读到2.127153V，在2µs均读到2.181737V。ngspice47对应为2.127153V和2.181738V。先确认单位，再看末位差异。</p><pre>v400: V(pin)=2.12715315819 at 4e-07
+v2us: V(pin)=2.18173742294 at 2e-06</pre>
 <p>也可打开纯文本<a href="starter/divider-lt.cir" download>divider-lt.cir</a>运行，在波形窗使用Add Trace输入<code>V(pin)</code>。文本文件没有可点击的原理图。用它与图形版本交叉检查，能区分接线错误与显示问题。</p>
 <p class="note">配套资料　<a href="https://www.analog.com/en/resources/media-center/videos/series/ltspice-basics-video-series.html">ADI原理图与波形入门</a>　<a href="https://www.analog.com/en/resources/technical-articles/2017/09/14/04/06/ltspice-using-meas-and-step-commands-to-calculate-efficiency.html">ADI自动测量说明</a></p></section>
 <section id="ng"><h2>三、用ngspice运行网表</h2>
@@ -95,18 +101,24 @@ Select-String -LiteralPath '.\changed.log' -Pattern 'v400','v2us','aborted','err
 <p>LTspice打开<a href="starter/sweep-lt.cir" download>sweep-lt.cir</a>。文件把C1写成<code>{ctotal}</code>，再用下列指令按顺序运行三次。也可在原理图副本中替换C1的值，添加同一条指令后运行。</p>
 <div class="cmd"><pre>.step param ctotal list 270p 370p 740p</pre><button>复制指令</button></div>
 <p>添加<code>V(pin)</code>，点曲线标签放置游标，用上下方向键在三条扫描结果之间切换。右键游标可查本次参数，Ctrl+L查看逐次测量结果。<a href="https://www.analog.com/en/resources/technical-articles/ltspice-using-the-step-command-to-perform-repeated-analysis.html">ADI参数扫描示例</a>展示了操作过程。</p>
+<p>点绿色三角，再单击黑色波形区让它获得焦点。选择Plot Settings → Add trace，在底部Expression(s) to add输入<code>V(pin)</code>。截图中的上、中、下三条曲线分别对应270pF、370pF和740pF。</p><figure class="lt-shot"><a href="ltspice/sweep.jpg" target="_blank" rel="noopener"><img src="ltspice/sweep.jpg" alt="电容参数扫描" loading="lazy"></a><figcaption>电容参数扫描</figcaption></figure><div class="lt-pair"><figure class="lt-shot"><a href="ltspice/steps.jpg" target="_blank" rel="noopener"><img src="ltspice/steps.jpg" alt="扫描步选择" loading="lazy"></a><figcaption>扫描步选择</figcaption></figure><div><h3>辨认每条曲线</h3><p>用Plot Settings → Select Steps打开列表。先单选第3步确认最慢的一条，再用Select All恢复。Ctrl+L后找Measurement: v400，按步号读三行。把<code>7.4e-10</code>法拉乘以10¹²即740pF。</p><p>LTspice在400ns依次得到2.127153V、2.106176V和2.064546V。把三档与下方ngspice表逐行核对，留意四舍五入。</p></div></div>
 <p>手册中C1固定270pF，滑块调整额外电容。要得到这三条曲线，滑块对应0、100、470pF。两者相加后才是<code>ctotal</code>。</p>
 <h3>交流扫描　哪里开始跟不上输入</h3>
 <p>把母线直流值设为22V，交流小信号幅度设为1。选择AC分析，按十倍频程扫描，每十倍频程取200点，从1kHz到100MHz。LTspice打开<a href="starter/ac-lt.cir" download>ac-lt.cir</a>，运行后添加<code>V(pin)/V(bus)</code>，查看增益的dB刻度。ngspice在刚才的目录运行下列命令。</p>
+<div class="lt-pair"><figure class="lt-shot"><a href="ltspice/trace.jpg" target="_blank" rel="noopener"><img src="ltspice/trace.jpg" alt="传递函数输入" loading="lazy"></a><figcaption>传递函数输入</figcaption></figure><div><h3>识别两条纵轴</h3><p>在下方输入框填入比值，上方筛选框留空。实线看左轴增益，虚线看右轴相位。把游标放到相位约−45°处，再看左轴是否约−23.84dB。输入源的AC 1指定小信号幅度，直流22V用于确定工作点。</p></div></div><figure class="lt-shot"><a href="ltspice/ac.jpg" target="_blank" rel="noopener"><img src="ltspice/ac.jpg" alt="分压器幅相响应" loading="lazy"></a><figcaption>分压器幅相响应</figcaption></figure>
 <div class="cmd"><pre>&amp; $ng -n -b -o ac.log ac-ng.cir
 Select-String -LiteralPath '.\ac.log' -Pattern 'fc'
 Get-Content -LiteralPath '.\response.dat' -TotalCount 4</pre><button>复制命令</button></div>
 <p>分压器低频增益为1/11，换成分贝约−20.83dB。LTspice的原始增益再下降3.01dB，约−23.84dB时到达截止频率。ngspice示例与本页幅频图先把增益乘11，在0dB附近起步，所以读−3.01dB。两个判据指向同一频率。</p>
 <p>从电容向回看，将理想电压源短路，得到R6与R7并联约909.1Ω。时间常数τ＝(R6∥R7)C，截止频率fc＝1/(2πτ)。270pF对应245.45ns和约648.4kHz。对照上方“交流幅频”，游标只落在离散频点，日志会在相邻点之间插值。</p>
+<p>两套软件各取1001个频点。把LTspice的复数结果换成20log₁₀|11V(pin)/V(bus)|，与ngspice的归一化曲线分别在截止点相邻两点间按频率线性插值，均得648.409kHz。本次交流对照用270pF。下表另外两档截止频率由ngspice单独计算。</p>
 <div class="card"><b>结果核对</b><p class="note">下列数据来自ngspice47批处理。时间读数取中点对地电压，频率取归一化增益下降3.0103dB的位置。</p><div style="overflow:auto"><table><thead><tr><th>总电容</th><th>400ns</th><th>2µs</th><th>截止频率</th></tr></thead><tbody><tr><td>270pF</td><td>2.12715V</td><td>2.18174V</td><td>648.409kHz</td></tr><tr><td>370pF</td><td>2.10618V</td><td>2.18117V</td><td>473.163kHz</td></tr><tr><td>740pF</td><td>2.06455V</td><td>2.17095V</td><td>236.582kHz</td></tr></tbody></table></div></div>
+<p>在divider-lt.cir副本把最大步长从1ns减到0.5ns后，本次LTspice在400ns的电压由2.12715316V变为2.12715304V，差约0.12µV。这个量反映这次分压计算对步长的敏感性。</p>
 <details><summary>为什么要把最大步长减半再跑一次</summary><p>将瞬态命令的最后一个<code>1n</code>改成<code>0.5n</code>。控制段中是<code>tran 1n 2u 0 0.5n</code>。比较同一时刻的电压，不能简单比较两个文件的第400行。若重点是开关尖峰，应在尖峰附近单独比较峰值和持续时间。缩小步长能检查数值敏感性，缺失的寄生参数仍需补入电路。</p></details></section>
 <section id="readback"><h2>五、把软件操作带回工程</h2>
 <p>在对应实验设置参数，先看即时曲线，再点“用ngspice复算”。网页首次从npm读取引擎包，完整本地资料库直接使用离线包。页面中的实线会换成网表求解结果。若想用桌面软件复算，展开“桌面软件与波形回读”。</p>
+<details><summary>复现11组桌面对照</summary><ol><li>从下方列表进入工程，进入实时调参或对应控制模式，点“对照情景”。保持游标不动。展开“桌面软件与波形回读”，再打开“LTspice实机对照”。</li><li>先用包内同名.cir和.plt复现截图，再自行导出当前网表。LTspice直接运行.cir。ngspice使用独立的ng.cir。回读只选后者生成的wave.dat。</li><li>用日志probe行核对固定时刻，再比较整段波形。各求解器自选步长，不能按行号相减。表中从终止时间除以网格点数所得的第一个正时刻开始取样，避免把UIC初始化记录当成真实电压。峰值附近还应缩小步长和网格间隔。</li></ol>
+<p>LTspice导出时用<code>.options plotwinsize=0</code>关闭波形压缩。电感用<code>Rser=0</code>，串联损耗按独立电阻计入。只在开尔文实验采用<code>method=gear</code>，该页有逐项对照。<a href="ltspice/comparison.csv" download>下载11组逐通道结果</a>，含光标差、共同网格最大差、差值有效值与网表SHA256。</p></details>
 <ol><li>选择ngspice时，下载网表并在单独文件夹中保存为<code>case.cir</code>。文件已含控制段，直接执行下方命令。确认日志跑到预期终点，再在原页选取<code>wave.dat</code>。选择LTspice时，先把游标移到要测的时刻，再下载LTspice文本版，打开并运行，从Add Trace选择同页列出的测量表达式。三相实验额外使用单位增益差分监视节点monitor_bc，自动测量它相当于读取V(b,c)。两种网表的分析指令不同。</li>
 <li>保留相同参数和实验模式，核对首行列名、时间单位、初始条件和电流方向。导出的CSV使用图上单位，不能当作ngspice的原始wave.dat导入。导入只在本机浏览器读取文件。</li>
 <li>对Buck闭环、超级电容双向充放电和FOC电流环，要先在网页改控制参数，再导出本次指令。桌面仿真重放的是这一串指令。直接改网表电感时，控制器不会自动算出另一套指令。</li></ol>
@@ -129,11 +141,14 @@ R35 amp pin 100
 C29 pin 0 4.7n</pre>
 <p>这份原厂PSpice模型在桌面ngspice47中使用兼容模式。在独立测试目录的<code>.spiceinit</code>中写入<code>set ngbehavior=psa</code>，运行时去掉<code>-n</code>以读取该设置。先用3.3V供电、12V共模和6mV差分输入核对OUT约1.95V，再接回工程信号。网页“原厂模型对照”保留对应测试条件。</p></details></section>
 <section id="check"><h2>六、从日志和读数定位问题</h2>
+<details><summary>波形窗全黑，或图形与新参数不符</summary><p>先看横轴是否到达2µs。原理图点击PIN导线，文本版用Plot Settings → Add trace。切换交流与瞬态时请用不同文件名，旧的同名.plt可能沿用线性轴或旧表达式。把网表单独复制到新目录再运行。绘图残影可在波形窗按F5重画。</p></details>
+<details><summary>交流图没有增益，或只得到一条扫描线</summary><p>交流源需含<code>AC 1</code>，扫频上限写<code>100Meg</code>。扫电容时只保留瞬态分析，检查C1值为<code>{ctotal}</code>且参数名一致。若日志有三步而画面只有一条，进入Select Steps恢复全选。</p></details>
+<details><summary>日志出现未知指令，或找不到probe读数</summary><p>含.control和wrdata的文件交给ngspice。LTspice使用带.meas的网表，先运行再看SPICE Output Log。起步文件的名称是v400与v2us，工程文件才用probe编号。移动网页游标后重新下载，核对AT后面的秒数。</p></details>
 <details><summary>软件打开了文件，运行后没有波形</summary><p>先区分原理图与文本网表。检查是否有有效的.tran或.ac，打开错误日志确认求解完成。图形界面需要选择要画的节点。批处理需要wrdata或其他输出命令才会留下相应文件。检查输出时间，排除上次运行遗留的数据。</p></details>
 <details><summary>出现“singular matrix”或浮空节点</summary><p>先找日志点名的节点。查地符号是否接在返回路径上，电源负端有没有悬空。直流工作点中电容相当于开路，检查该节点是否仍有直流通路。应根据真实偏置路径修正电路。</p></details>
 <details><summary>出现“unknown subckt”或找不到模型</summary><p>检查.include的路径与文件扩展名。X开头的实例最后引用的是子电路名字，与模型文件名可能不同。核对端口数和顺序，再确认模型使用的方言及兼容模式。</p></details>
 <details><summary>日志写有“timestep too small”，仍生成了数据文件</summary><p>先核对文件最后时刻与目标终点。记录失败节点和时刻，检查理想源冲突、零时间边沿及器件模型。用简化电路逐个恢复元件。仅放宽数值容差可能改变结果，应再次缩小步长核对关键峰值。</p></details>
 <details><summary>波形形状对，幅度或时间差了几个数量级</summary><p>网表里<code>m</code>与<code>M</code>都表示10⁻³，兆用<code>Meg</code>。微、纳、皮写作<code>u</code>、<code>n</code>、<code>p</code>。再检查横轴是秒、微秒还是纳秒，电流读数是否用受控电压源放大显示。最后对照测量方向和实际分压倍率。</p></details>
 <details><summary>独立判断　400ns时读到2.06V，应不应该修改固件倍率</summary><p>先量BUS，确认输入已经稳定，再比较PIN在400ns、2µs和更晚时刻的电压。若最终趋近24/11V，应先核对C1、探头负载和ADC触发时刻。若稳态比例也有偏差，再查R6、R7实际装配和固件倍率。回到<a href="../../硬件读图基础.html#adc-code">同版ADC代码</a>核对触发来源与换算。</p></details>
-<p class="note">核验范围　起步包的分压电路按图纸简化，未接入ADC采样开关。图中数据与测量结果来自ngspice47。LTspice操作参考ADI资料，图形界面和原理图文件尚待LTspice实机运行核对。</p>
+<p class="note">核验范围　图纸和网表使用教学等效电路，分压器未接入ADC采样开关。上方交互曲线来自ngspice47，桌面截图来自LTspice。11组对照各取一个指定工况，数据反映软件计算差异，硬件误差还需实测。</p>
 <nav class="steps"><a href="#probe">重做探针练习</a><a href="../../全书模块与学习目标.html#spice">继续学习8组电路与3组控制实验</a></nav></section></main></body></html>
