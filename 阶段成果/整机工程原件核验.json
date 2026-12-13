@@ -1025,7 +1025,7 @@
       "Git对象": "371bc90b06513ac09b26e49f8c7b93134a48f313",
       "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/docs/guide/03-hardware.md",
       "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
-      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+      "许可核对": "本机归档P1、PCB和由PCB导出的物料表。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。分压支路与代码吻合。立创设计与Git提交之间尚缺作者明确的发布映射。"
     },
     "open32drone/hardware/README.zh-CN.md": {
       "相对路径": "hardware/README.zh-CN.md",
@@ -1034,7 +1034,7 @@
       "Git对象": "996f6cfa48cf79aa88d5ffe3375ecf70ae418bc5",
       "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/hardware/README.zh-CN.md",
       "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
-      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+      "许可核对": "本机归档P1、PCB和由PCB导出的物料表。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。分压支路与代码吻合。立创设计与Git提交之间尚缺作者明确的发布映射。"
     },
     "open32drone/firmware/power.ino": {
       "相对路径": "firmware/power.ino",
@@ -1043,7 +1043,7 @@
       "Git对象": "1e894a84b4076411c6cd6e38d0a76b5436d7a6a2",
       "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/power.ino",
       "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
-      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+      "许可核对": "本机归档P1、PCB和由PCB导出的物料表。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。分压支路与代码吻合。立创设计与Git提交之间尚缺作者明确的发布映射。"
     },
     "open32drone/firmware/imu_backend.h": {
       "相对路径": "firmware/imu_backend.h",
@@ -1052,7 +1052,7 @@
       "Git对象": "dc17012482108da5be1a1f95dcddb7df9fca124a",
       "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/imu_backend.h",
       "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
-      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+      "许可核对": "本机归档P1、PCB和由PCB导出的物料表。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。分压支路与代码吻合。立创设计与Git提交之间尚缺作者明确的发布映射。"
     },
     "open32drone/LICENSE.txt": {
       "相对路径": "LICENSE.txt",
@@ -1061,7 +1061,7 @@
       "Git对象": "8193aefe21d80242328d3214501ad21386a6df78",
       "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/LICENSE.txt",
       "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
-      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+      "许可核对": "本机归档P1、PCB和由PCB导出的物料表。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。分压支路与代码吻合。立创设计与Git提交之间尚缺作者明确的发布映射。"
     },
     "open32drone/README_zh_CN.md": {
       "相对路径": "README_zh_CN.md",
@@ -1070,7 +1070,7 @@
       "Git对象": "c1700075a8fdee4f88bae65b6062a69a37ade098",
       "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/README_zh_CN.md",
       "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
-      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+      "许可核对": "本机归档P1、PCB和由PCB导出的物料表。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。分压支路与代码吻合。立创设计与Git提交之间尚缺作者明确的发布映射。"
     },
     "open32drone/firmware/lpf.h": {
       "相对路径": "firmware/lpf.h",
@@ -1079,7 +1079,7 @@
       "Git对象": "781844c3dcba6bc34117c1f6e5f0a5b679e64fc6",
       "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/lpf.h",
       "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
-      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+      "许可核对": "本机归档P1、PCB和由PCB导出的物料表。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。分压支路与代码吻合。立创设计与Git提交之间尚缺作者明确的发布映射。"
     },
     "open32drone/firmware/util.h": {
       "相对路径": "firmware/util.h",
@@ -1088,7 +1088,7 @@
       "Git对象": "8862f7e6d54fcf624a7fffdfd461cf4046dbe457",
       "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/util.h",
       "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
-      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+      "许可核对": "本机归档P1、PCB和由PCB导出的物料表。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。分压支路与代码吻合。立创设计与Git提交之间尚缺作者明确的发布映射。"
     }
   }
 }

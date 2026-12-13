@@ -1,0 +1,1146 @@
+{
+  "原件": {
+    "三项复核/Open32Drone-立创/BOM_Open32Drone_PCB_2026-12-13.xlsx": {
+      "来源": "https://pro.lceda.cn/editor#id=2a3a770d96e846cf9efc095729f38016",
+      "SHA256": "e76a8e188e405b19f48caf85b97111d33e69538b7f9959fa982beee88d62d813",
+      "字节": 7943,
+      "许可与范围": "立创发布页列MIT并注明未经授权禁止转载。仅在本机查阅。编辑器导出"
+    },
+    "三项复核/Open32Drone-立创/P1.epro2": {
+      "来源": "https://pro.lceda.cn/editor#id=2a3a770d96e846cf9efc095729f38016",
+      "SHA256": "9518c44cd3850c81d7f435837a0df60cae3ed229dd34d5ada655289983061e0f",
+      "字节": 375907,
+      "许可与范围": "立创发布页列MIT并注明未经授权禁止转载。仅在本机查阅。编辑器导出"
+    },
+    "三项复核/Open32Drone-立创/PCB.epro2": {
+      "来源": "https://pro.lceda.cn/editor#id=2a3a770d96e846cf9efc095729f38016",
+      "SHA256": "9ecf4b91fe391a17036e91b8b285b9bc44daac2390d867d665df4cd7afc0fa9a",
+      "字节": 206978,
+      "许可与范围": "立创发布页列MIT并注明未经授权禁止转载。仅在本机查阅。编辑器导出"
+    },
+    "三项复核/Open32Drone-立创/SCH_SCH_2026-12-13.pdf": {
+      "来源": "https://pro.lceda.cn/editor#id=2a3a770d96e846cf9efc095729f38016",
+      "SHA256": "19c9848866ba4615d06e4aaac0040b9468c0301af298bc2310929cc1d978d4c9",
+      "字节": 263588,
+      "许可与范围": "立创发布页列MIT并注明未经授权禁止转载。仅在本机查阅。编辑器导出"
+    },
+    "三项复核/Open32Drone-立创/原图.png": {
+      "来源": "https://pro.lceda.cn/editor#id=2a3a770d96e846cf9efc095729f38016",
+      "SHA256": "2c862bafdd6a7dd1b46d319470fc3631c83b93fbe918b5d014e1cb9d02401822",
+      "字节": 461275,
+      "许可与范围": "立创发布页列MIT并注明未经授权禁止转载。仅在本机查阅。本机生成的辅助视图"
+    },
+    "三项复核/Open32Drone-立创/顶底层走线对读.svg": {
+      "来源": "https://pro.lceda.cn/editor#id=2a3a770d96e846cf9efc095729f38016",
+      "SHA256": "a1e69bd25c7dada138157ae78ba8252d8768f36cd2aef5b68432fcfe2bc36950",
+      "字节": 30859,
+      "许可与范围": "立创发布页列MIT并注明未经授权禁止转载。仅在本机查阅。本机生成的辅助视图"
+    },
+    "ms-software/include/README": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/include/README",
+      "SHA256": "af0e186680b645fa539e1db9ec876c13bc54478bbd967c1a916bf486f15a11c4",
+      "字节": 1386,
+      "许可与范围": "MIT",
+      "Git对象": "194dcd43252dcbeb2044ee38510415041a0e7b47"
+    },
+    "ms-software/lib/Hack/README.md": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/README.md",
+      "SHA256": "4edd539100038e3ff0d5f08a6c7dacf6782002b33a06ccc46f4334b10030a73d",
+      "字节": 366,
+      "许可与范围": "MIT",
+      "Git对象": "01cca8de7599aef03a1e50c97b0aa1aa654cae81"
+    },
+    "ms-software/lib/Hack/globalConfig.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/globalConfig.h",
+      "SHA256": "70d4940fe5365a6360b096b26bd38b2807071d6251ebf5de2712154820e782a2",
+      "字节": 3300,
+      "许可与范围": "MIT",
+      "Git对象": "d2bfff9e3eb2898d38755d4031e5ee62fdd28b23"
+    },
+    "ms-software/lib/Hack/taskBlink.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/taskBlink.cpp",
+      "SHA256": "682c22fd32b221b4463f2c5c927098e4d52c7000965903564271ccbaa1afe082",
+      "字节": 825,
+      "许可与范围": "MIT",
+      "Git对象": "31deaff896fff09f3ee457f3e28207899a22a40c"
+    },
+    "ms-software/lib/Hack/taskEventSourceSender.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/taskEventSourceSender.cpp",
+      "SHA256": "bfd26bd4c41b1f1d968bfc3d56c87cef9b2ba7980f304f9cfdacd8fcaeea98cb",
+      "字节": 1242,
+      "许可与范围": "MIT",
+      "Git对象": "bf83579b172444ce14ed13522c4bea14d22e748c"
+    },
+    "ms-software/lib/Hack/taskGY521.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/taskGY521.cpp",
+      "SHA256": "5de4cdb31e9fb733fc810c9f47674e9886a8986bc7cfb8023e3e3233d151e4e0",
+      "字节": 5228,
+      "许可与范围": "MIT",
+      "Git对象": "14d0470a6b1a945e59b707aa05c6e0e2854e9137"
+    },
+    "ms-software/lib/Hack/taskGY521.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/taskGY521.h",
+      "SHA256": "72207a90b80516e3bb34491e919177f60dbfd8e11c5ed3b92cd781c7f5c77f9c",
+      "字节": 228,
+      "许可与范围": "MIT",
+      "Git对象": "0f9dfd49eb3b77e6abdbb04bc2decdf487491aa6"
+    },
+    "ms-software/lib/Hack/taskSerial.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/taskSerial.cpp",
+      "SHA256": "4cc5cccde144317521f37d01862c004ed5530f692ed876d58b481a4fe963bad5",
+      "字节": 6530,
+      "许可与范围": "MIT",
+      "Git对象": "728f187a4e51c845e9ee62c47743e9d70b99face"
+    },
+    "ms-software/lib/Hack/taskSerial.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/taskSerial.h",
+      "SHA256": "6a01c33c943549a0f89933611e08244e3edc0c3cc7b8ca03dff52576b3df511c",
+      "字节": 597,
+      "许可与范围": "MIT",
+      "Git对象": "c8648ff1582f4a47675151189a8f57bd4b90d7fe"
+    },
+    "ms-software/lib/Hack/taskWebServer.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/taskWebServer.h",
+      "SHA256": "322f82ffb0d34855bc2d569eb8103c840472743a224761cd9cdc2f5029f31c87",
+      "字节": 66,
+      "许可与范围": "MIT",
+      "Git对象": "bdd65e3b0b905a8bd55fb6a1a5da5369217d2abf"
+    },
+    "ms-software/lib/Hack/taskWebserver.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/taskWebserver.cpp",
+      "SHA256": "2eb87c4b2c2e2bf2d67d65ff3168b4bb89d9afe6c52d3fedc8ad6560a989a3af",
+      "字节": 2499,
+      "许可与范围": "MIT",
+      "Git对象": "cb3a49a25ee996ca5ab3bdf7acc2d2d8c4d21123"
+    },
+    "ms-software/lib/Hack/taskWifi.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/taskWifi.cpp",
+      "SHA256": "1991d6251fc1821c4e82c2a770f62120f3a8a559dd6b05a49012bddc36328e6d",
+      "字节": 3450,
+      "许可与范围": "MIT",
+      "Git对象": "74001bb3adcd4bff907aff363b1b9c3f39f137ca"
+    },
+    "ms-software/lib/Hack/taskWifiAP.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/taskWifiAP.cpp",
+      "SHA256": "aa394d0f6ac7a6d544ffa1a9ec709c3ac226f020b31ff382f03a888743641d29",
+      "字节": 1237,
+      "许可与范围": "MIT",
+      "Git对象": "e2937621b5eeecee46241bc770ec4b73d13656e1"
+    },
+    "ms-software/lib/Hack/taskWire.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/taskWire.cpp",
+      "SHA256": "f590851cba5b18b7850a6e8818eaf31d1f18360c7fac320fd2bad75bfacd8bea",
+      "字节": 5130,
+      "许可与范围": "MIT",
+      "Git对象": "13f993a6b58d6a0ab9cd903973c8eb46d77cc51d"
+    },
+    "ms-software/lib/Hack/taskWire.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/taskWire.h",
+      "SHA256": "012e908357e16fcf6669271f6506978ce1fc9334f55f538e3f1dcea83fa487b3",
+      "字节": 1066,
+      "许可与范围": "MIT",
+      "Git对象": "89d0d9648b8a6e794aa3e753c3d9a2b6cf26664d"
+    },
+    "ms-software/lib/Hack/utilities/fileUtilities.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/utilities/fileUtilities.cpp",
+      "SHA256": "74534807e2ed49e813444d7aa1e97fde5c881213192d765f15994468c450486a",
+      "字节": 684,
+      "许可与范围": "MIT",
+      "Git对象": "74e3e2a0f990c17a21b9e43a576014586afbdf5c"
+    },
+    "ms-software/lib/Hack/utilities/fileUtilities.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/utilities/fileUtilities.h",
+      "SHA256": "6c1f8e3100b5a46728bebfce4dd34491cc0fbebd5502296a75c2454f0bdb7d10",
+      "字节": 136,
+      "许可与范围": "MIT",
+      "Git对象": "4d9771a6b3e9f41143a9c7ebb158f4a43adf64e3"
+    },
+    "ms-software/lib/Hack/utilities/params.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/utilities/params.cpp",
+      "SHA256": "2454c8b20babaf749826ce1131e3263b7aba53f6d7dc5b63e5614f4217b4a680",
+      "字节": 3872,
+      "许可与范围": "MIT",
+      "Git对象": "c6006029681a782d1dbde0aaa4d6dd1d814958ff"
+    },
+    "ms-software/lib/Hack/utilities/params.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/utilities/params.h",
+      "SHA256": "9bd4e93eb608e3903418ff651615b20655b433a10044ccc035ab70d817775d73",
+      "字节": 1087,
+      "许可与范围": "MIT",
+      "Git对象": "76b28268b5c07a65220c91c48e4694e2a496156e"
+    },
+    "ms-software/lib/Hack/utilities/serialUtilities.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/utilities/serialUtilities.cpp",
+      "SHA256": "11d1f86ede0c18bee36e9909cc786c8b4f8bc676c70708013ad95f9d1f70d30f",
+      "字节": 6483,
+      "许可与范围": "MIT",
+      "Git对象": "ef6f4ec8f33e2a30505c2b97452590cf6cccbe80"
+    },
+    "ms-software/lib/Hack/utilities/serialUtilities.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/utilities/serialUtilities.h",
+      "SHA256": "2b8c0ae470ade57b077cc6aaf9575875caf0ac1ca8c5ffa4747048e164f434a7",
+      "字节": 428,
+      "许可与范围": "MIT",
+      "Git对象": "abcc0d82c9b05fd24965f05154832d941fa1b91c"
+    },
+    "ms-software/lib/Hack/utilities/toHex.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/utilities/toHex.cpp",
+      "SHA256": "e425038e1c01601de06d8f68a54f184ba9b2d4e840baf63a95149aa8ade3c4f3",
+      "字节": 1021,
+      "许可与范围": "MIT",
+      "Git对象": "84a23d121fea4b51c89037fe1ea4be606eafb292"
+    },
+    "ms-software/lib/Hack/utilities/toHex.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/utilities/toHex.h",
+      "SHA256": "2d576d8b0f5e3af68710e4f8360add3f40000bbc74b6a4f81182b8b2fc307f06",
+      "字节": 365,
+      "许可与范围": "MIT",
+      "Git对象": "1da647c6e73965f59487e887b74c31c813f73e7f"
+    },
+    "ms-software/lib/Hack/utilities/wifiUtilities.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/utilities/wifiUtilities.cpp",
+      "SHA256": "510c1101ed301b8bde72fbd25582d232453797fecb7c9a5b3599a7527f9a0f53",
+      "字节": 4471,
+      "许可与范围": "MIT",
+      "Git对象": "1e8d0fd2537be78335f6c930cdf385686458df8b"
+    },
+    "ms-software/lib/Hack/utilities/wifiUtilities.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/Hack/utilities/wifiUtilities.h",
+      "SHA256": "06394c8686bf6f0cc852500757d2e266f8b31b13af2202e3a57d5ea2ad310cdb",
+      "字节": 327,
+      "许可与范围": "MIT",
+      "Git对象": "d06487194f62cfc556e6ec625e17f277bbee6d88"
+    },
+    "ms-software/lib/README": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/README",
+      "SHA256": "58b9edf0c09f7617b32d027c386b18a4ba1c05e00fc47ed27148bdc65cab0adf",
+      "字节": 1043,
+      "许可与范围": "MIT",
+      "Git对象": "1127a6c5b1f0cff732463ca96462349ea0c1b94e"
+    },
+    "ms-software/lib/StringStream/StringStream.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/StringStream/StringStream.h",
+      "SHA256": "12d83b81ad7b9ea8d86167d71dc8e2e8ac6eadac49188c658ff4b3648cfd0d61",
+      "字节": 674,
+      "许可与范围": "MIT",
+      "Git对象": "0060a0eb2b353422d72359906ad24a09c5961c16"
+    },
+    "ms-software/lib/customUtilities/debugUtilities.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/debugUtilities.cpp",
+      "SHA256": "601588d9771c8a883f2c0585f35a2ad550e9442efd9419ae6078881bfd9a7dc5",
+      "字节": 560,
+      "许可与范围": "MIT",
+      "Git对象": "6bde21264a5ce6c08d09f7244f19d60198dbf5b2"
+    },
+    "ms-software/lib/customUtilities/debugUtilities.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/debugUtilities.h",
+      "SHA256": "074cec87f64ab430d1d81b7af481daeb4c0dc0e67904dbd2c15ee113b5190e09",
+      "字节": 788,
+      "许可与范围": "MIT",
+      "Git对象": "c3c84dbe25383747a51352892644b25a06fed53a"
+    },
+    "ms-software/lib/customUtilities/eeprom.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/eeprom.cpp",
+      "SHA256": "ed929a470a9b8ed36841cf357d13a8891f42ba8fb086d516e0a91b5a6f32f3f5",
+      "字节": 1829,
+      "许可与范围": "MIT",
+      "Git对象": "d13f6d63c80263a0a6e4f79b590631cb4fb6661c"
+    },
+    "ms-software/lib/customUtilities/eeprom.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/eeprom.h",
+      "SHA256": "6cdb05763c048bf5e03983bde70233d884a196818c08eeacc58b6449f6810c10",
+      "字节": 405,
+      "许可与范围": "MIT",
+      "Git对象": "833396b493a1d76e71e41d6d70acb1032ab5221b"
+    },
+    "ms-software/lib/customUtilities/kinematics.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/kinematics.cpp",
+      "SHA256": "91ea993dba8daccf5705840b83ecd370af3c5333f0bfa0079099c99966e670dc",
+      "字节": 1660,
+      "许可与范围": "MIT",
+      "Git对象": "774682d5f8718c44c612c706d28fe0b1e8b1c2ee"
+    },
+    "ms-software/lib/customUtilities/kinematics.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/kinematics.h",
+      "SHA256": "cbcbf12cd885e5f7b9bc2254c9ee38f95aaa4050c4749069be05798b950d494f",
+      "字节": 577,
+      "许可与范围": "MIT",
+      "Git对象": "45cc876cda937c857594538169b2a627f327d83d"
+    },
+    "ms-software/lib/customUtilities/mazeProperties.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/mazeProperties.h",
+      "SHA256": "3effa5850660fb5da776df46bd0b81993b21a1379d4c4b2b8432003262921a91",
+      "字节": 248,
+      "许可与范围": "MIT",
+      "Git对象": "f2b6e5217aa90f7fa36239a25a71d53f158e46f2"
+    },
+    "ms-software/lib/customUtilities/motorCommands.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/motorCommands.cpp",
+      "SHA256": "0b19cad5d585859be9c4f4678aa690a82d47a820ea9f4d5daaec9380ad3954cf",
+      "字节": 7336,
+      "许可与范围": "MIT",
+      "Git对象": "311a2be49bb79f30150cef11cd4e584e3f811b80"
+    },
+    "ms-software/lib/customUtilities/motorCommands.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/motorCommands.h",
+      "SHA256": "9a5f6c7deb2d36e7203d1a03c37dc6e67674c7d7bab104ee2e4865d0845cd474",
+      "字节": 976,
+      "许可与范围": "MIT",
+      "Git对象": "9836ab996ed84f5165e6be0dabf60086f3d8dade"
+    },
+    "ms-software/lib/customUtilities/motorProperties.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/motorProperties.h",
+      "SHA256": "ee3ed6e7301e0573c4067e7fe3b10a123ff162d5a6223cbecc747c6f1b3f2476",
+      "字节": 475,
+      "许可与范围": "MIT",
+      "Git对象": "f473aa604daea5d6e3897b033dda92d52ecc1cbc"
+    },
+    "ms-software/lib/customUtilities/pidController.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/pidController.cpp",
+      "SHA256": "5a35d06b90736903880f3f05ed05bfdac3f6aca968ab2b798f20646c682e1faa",
+      "字节": 2159,
+      "许可与范围": "MIT",
+      "Git对象": "9df580d29c7d79d34c4ba0828627e49c66b99605"
+    },
+    "ms-software/lib/customUtilities/pidController.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/pidController.h",
+      "SHA256": "7934fbda6230a378987f941efb4ff768f69cea09c93f2be27e2147b47af2eae0",
+      "字节": 767,
+      "许可与范围": "MIT",
+      "Git对象": "645dcadf11084718c311561646cb6c1d5bb0f6f7"
+    },
+    "ms-software/lib/customUtilities/pinMapping.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/pinMapping.h",
+      "SHA256": "325fc49062a30f617d46deb01bbd2613cbb6735d46a48e2d632e58f4c1f382b7",
+      "字节": 2260,
+      "许可与范围": "MIT",
+      "Git对象": "16edcee62aa9998c3ea1970de96856eb09c2f1b0"
+    },
+    "ms-software/lib/customUtilities/printUtilities.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/printUtilities.cpp",
+      "SHA256": "d5f9d097666aa32e8a17b9dcd08e71a129b2eb5164da0e277573f05380348334",
+      "字节": 11041,
+      "许可与范围": "MIT",
+      "Git对象": "caa538130b6a6c5467091f0c757159f8eecf4cee"
+    },
+    "ms-software/lib/customUtilities/printUtilities.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/printUtilities.h",
+      "SHA256": "3f7de066b072c0ccabc904a0eb55c9433bc7a957643dffadc2d9ccce73f41a2a",
+      "字节": 519,
+      "许可与范围": "MIT",
+      "Git对象": "93f29bb181165f0b4db535525478bde33ae77888"
+    },
+    "ms-software/lib/customUtilities/regressions.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/regressions.cpp",
+      "SHA256": "81302cb74d7bc583b95f0af83ad1a7e40f4a3e3ccbe514d59761c486e6bf1cc2",
+      "字节": 4467,
+      "许可与范围": "MIT",
+      "Git对象": "ecf8af36784f8ba9cd40bbfe3e0940ec479ebf51"
+    },
+    "ms-software/lib/customUtilities/regressions.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/regressions.h",
+      "SHA256": "fa1cfcc5cbd3142ece005832a56d24b536bdee8cc925dc2631e3982fee7aa3f3",
+      "字节": 716,
+      "许可与范围": "MIT",
+      "Git对象": "4fa0f3d8982bd95712ca946053a29eef5a68f5ec"
+    },
+    "ms-software/lib/customUtilities/robotCommands.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/robotCommands.cpp",
+      "SHA256": "7d05d79cefb6167caff9977b2285f221a2fd3fe4ecb970ec62ee4abc8512a4cc",
+      "字节": 12118,
+      "许可与范围": "MIT",
+      "Git对象": "dae6bf86708765aad4fbe54c5abbfdbff2d5eea8"
+    },
+    "ms-software/lib/customUtilities/robotCommands.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/robotCommands.h",
+      "SHA256": "668da22053f2369bb303128b88525d3dc3eca287884deb4316c28991cda6483e",
+      "字节": 789,
+      "许可与范围": "MIT",
+      "Git对象": "34fd2f3d994a1d4e46e1fede4ac793f5c1c61047"
+    },
+    "ms-software/lib/customUtilities/robotModes.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/robotModes.h",
+      "SHA256": "286fdf2683b4c2f50efccfe8bd324088b75cc56c3b10fc77df1c1090702190f7",
+      "字节": 659,
+      "许可与范围": "MIT",
+      "Git对象": "c7f4138bef9a277b441c81ab9092c7631111fdc3"
+    },
+    "ms-software/lib/customUtilities/speedCalibration.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/speedCalibration.cpp",
+      "SHA256": "0b84dba30c4f483ec01adb93d5616bed52813ba8e7fa04a474f533d2db13c028",
+      "字节": 4779,
+      "许可与范围": "MIT",
+      "Git对象": "4a71eb92100f9fa8b2a482e3e070070497a69f4d"
+    },
+    "ms-software/lib/customUtilities/speedCalibration.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/speedCalibration.h",
+      "SHA256": "ee65c9dafc485362852b212aaa49cb8655cd2aa02f95ae5c1c7b1d2b1f14853c",
+      "字节": 1424,
+      "许可与范围": "MIT",
+      "Git对象": "ed4e7138c943a167fadd127fb22cbacdb09c6b11"
+    },
+    "ms-software/lib/customUtilities/state.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/state.h",
+      "SHA256": "0078d6cf64364c7fe85cf1f8095d8d0e6f92938cf94616c709b9d9d066897583",
+      "字节": 4580,
+      "许可与范围": "MIT",
+      "Git对象": "44d896c6a5847195af2ad05eb1cd4437549e6af4"
+    },
+    "ms-software/lib/customUtilities/timeUtilities.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/timeUtilities.cpp",
+      "SHA256": "9bd3a37ddc19932ad982ccf01863b41f0e1ec1fcd37d7ea093fe10a6b23b1789",
+      "字节": 212,
+      "许可与范围": "MIT",
+      "Git对象": "5be2d6626a127c570b8cd68a822e88096e77b0ad"
+    },
+    "ms-software/lib/customUtilities/timeUtilities.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/timeUtilities.h",
+      "SHA256": "c20827ee5a200f82210ed6644a4693a89798f1afdd3dcceb83d1d9c5df95e2b6",
+      "字节": 130,
+      "许可与范围": "MIT",
+      "Git对象": "596400a97dda90dee8bf6b3f966536b4c7261dfb"
+    },
+    "ms-software/lib/customUtilities/updateStateJson.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/updateStateJson.cpp",
+      "SHA256": "496d1f00b8a54c51c06b726154035ccb2591138d525e03537901e948fd10e29b",
+      "字节": 3054,
+      "许可与范围": "MIT",
+      "Git对象": "ff820c664cb862fe1bb4346e4350e324fc6e43d4"
+    },
+    "ms-software/lib/customUtilities/updateStateJson.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/updateStateJson.h",
+      "SHA256": "03ca93d60ba2966b24325a23efdc7c44b9a3fd387e03a9a7ff3ec8500854ecf6",
+      "字节": 135,
+      "许可与范围": "MIT",
+      "Git对象": "71d3bc47600bb49d9ef3d858f617ba4880685e47"
+    },
+    "ms-software/src/main.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/main.cpp",
+      "SHA256": "a76c0e867ffcacd673a14d2e832fa8e5eec80d454c6b3e5d53992e705f2e25b5",
+      "字节": 2247,
+      "许可与范围": "MIT",
+      "Git对象": "e4ec141a8f17ef7e5088517a641b77b5d8ee2f58"
+    },
+    "ms-software/src/ms-software.code-workspace": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/ms-software.code-workspace",
+      "SHA256": "565076c8ce36d2a449b16832e134fc0286c4c2cd389dc9406eb563e2c5e3f9e1",
+      "字节": 123,
+      "许可与范围": "MIT",
+      "Git对象": "f550229041fab4853a4915c0579297f02b3412c4"
+    },
+    "ms-software/src/tasks/taskButton.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskButton.cpp",
+      "SHA256": "c3c84082dcadb5611da94d0617985cdc36dc9ceebc5ca7890ae61ca8182948bc",
+      "字节": 2422,
+      "许可与范围": "MIT",
+      "Git对象": "c30e5663f48f0ee13b640b014eaf2061322431b5"
+    },
+    "ms-software/src/tasks/taskButton.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskButton.h",
+      "SHA256": "5461ddd1d17f1d53e7c423b7b29fd7e31eb7cff526f735fd324d055b72290767",
+      "字节": 270,
+      "许可与范围": "MIT",
+      "Git对象": "a880988f3c56549658e7cd961c616867c0b3311a"
+    },
+    "ms-software/src/tasks/taskBuzzer.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskBuzzer.cpp",
+      "SHA256": "1856941cde0c154230c2aa65bcc22785ea25781987895267c5985ed318404dce",
+      "字节": 2745,
+      "许可与范围": "MIT",
+      "Git对象": "f8ac447fcbec9b915e6c0549efe35f7608976530"
+    },
+    "ms-software/src/tasks/taskBuzzer.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskBuzzer.h",
+      "SHA256": "3515e801f2c056790429db2372d4fa742a86c02345ff1d4d6d3ea46b0f1f405c",
+      "字节": 690,
+      "许可与范围": "MIT",
+      "Git对象": "3ee2f070ea2e1c9e6efad172dbe31a27d54e97f7"
+    },
+    "ms-software/src/tasks/taskCalibrateSpeed.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskCalibrateSpeed.cpp",
+      "SHA256": "b05847efbb6eab9ec89908dbfdedf22cf2001b4b9128707e227f6953b7a170f7",
+      "字节": 2073,
+      "许可与范围": "MIT",
+      "Git对象": "390dace3cd275464fbfde6555eb85dfcc23a3032"
+    },
+    "ms-software/src/tasks/taskCalibrateSpeed.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskCalibrateSpeed.h",
+      "SHA256": "eefa8eaf2b5219df3443b89cfac1f7c799d240521c1b473650313d68cc58b7aa",
+      "字节": 40,
+      "许可与范围": "MIT",
+      "Git对象": "2958d8bc68cab810d73fe4946c2296ca80a953b3"
+    },
+    "ms-software/src/tasks/taskEncoders.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskEncoders.h",
+      "SHA256": "0e000efb9ffe912e6fb47aa823243932ca9349d255a453c337a02b5df8a8306b",
+      "字节": 373,
+      "许可与范围": "MIT",
+      "Git对象": "8b9a6371982b32450192da233b87bc53bf74ed8f"
+    },
+    "ms-software/src/tasks/taskEncodersX4.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskEncodersX4.cpp",
+      "SHA256": "6ba574efc76a18727b5018d3d11cbbdc14a5f5c32c1149714d0db556fc724fca",
+      "字节": 5583,
+      "许可与范围": "MIT",
+      "Git对象": "bf502548944e01fec0f8cb8cb2fab0ae0dc3d916"
+    },
+    "ms-software/src/tasks/taskOdometry.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskOdometry.cpp",
+      "SHA256": "9873a05c78cd72321be663ff4319a513e07514fcd47eb6b69d2c4e0c8f56ad70",
+      "字节": 7310,
+      "许可与范围": "MIT",
+      "Git对象": "6c0d4c6c0a14e8f9049488189fa3524f004ad654"
+    },
+    "ms-software/src/tasks/taskOdometry.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskOdometry.h",
+      "SHA256": "7003eb0be43674f9e56f08cae75678574a6b2632eda92d0115f9666e9b3b6e95",
+      "字节": 34,
+      "许可与范围": "MIT",
+      "Git对象": "342dceed759474bfea3ee8644fc5cf8c10e303e3"
+    },
+    "ms-software/src/tasks/taskRgbLed.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskRgbLed.cpp",
+      "SHA256": "e9c2092cf7bd7b67fd3fe3c5fcb38c22399e6aa67c1c479ed0a11db6dc063b9d",
+      "字节": 4952,
+      "许可与范围": "MIT",
+      "Git对象": "906f35119c8694ccd7cdcaf782d00de9431e0fe0"
+    },
+    "ms-software/src/tasks/taskRgbLed.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskRgbLed.h",
+      "SHA256": "15dde00d2d07c7107ae03765fc292ed2aa3cba4913bf509e1f3a9b9e5cb2ce4f",
+      "字节": 667,
+      "许可与范围": "MIT",
+      "Git对象": "d027c04ad2750ebde2255ccb75955facbde15745"
+    },
+    "ms-software/src/tasks/taskRobotMove.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskRobotMove.cpp",
+      "SHA256": "d28a031de360528bfd3168d9d5a8ce6a7e1ec7db54b97c82f3f2bfe32c0fb0ea",
+      "字节": 5324,
+      "许可与范围": "MIT",
+      "Git对象": "52721537727658917cdae13e0d81e9c1694435c9"
+    },
+    "ms-software/src/tasks/taskRobotMove.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskRobotMove.h",
+      "SHA256": "6a859463522a585be018451bf9cf9ccb02b67c5c844324867c65ceb706c10010",
+      "字节": 35,
+      "许可与范围": "MIT",
+      "Git对象": "a3910e10c6b21725fe0a5acd55281af61e12d1a2"
+    },
+    "ms-software/src/tasks/taskVL53L1X.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskVL53L1X.cpp",
+      "SHA256": "eeb624295923857798fdc370319555a37c4df924e0ff47d1f78b31317878b282",
+      "字节": 4920,
+      "许可与范围": "MIT",
+      "Git对象": "916adf2c93c7af5090f8f250123b1c0b4529b854"
+    },
+    "ms-software/src/tasks/taskVl53L1X.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskVl53L1X.h",
+      "SHA256": "11651ffcb639cb9d3ed3b81426dee6a4d6619d0552a39bfdbdde35315897506c",
+      "字节": 885,
+      "许可与范围": "MIT",
+      "Git对象": "03fdec0934b596d02d59bc97680746006de93cba"
+    },
+    "ms-software/src/tasks/taskVoltage.cpp": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskVoltage.cpp",
+      "SHA256": "60c733ff49558b6e97b3d9b60b71bbbeb0d7b5ddc2f0dba82b646895d41b8c03",
+      "字节": 3699,
+      "许可与范围": "MIT",
+      "Git对象": "13d21e3c27ced8e7c3e34fd6f7ad70105d1dfd0a"
+    },
+    "ms-software/src/tasks/taskVoltage.h": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskVoltage.h",
+      "SHA256": "48498aa155f51be3f2039923e5131b204a33be86989dafb3e09a6bce752167b2",
+      "字节": 586,
+      "许可与范围": "MIT",
+      "Git对象": "8b84094ac2524a1fa6de3107d848b3c5eb374dbb"
+    },
+    "open32drone/firmware/camera.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/camera.ino",
+      "SHA256": "dfa020efe84674d50c0f45ea8d5d19f1e013f9e6bb149e9df62238dfc4eed03f",
+      "字节": 8113,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "dacb0de6f7665b386feb3ecea4570cc10f9ccc31"
+    },
+    "open32drone/firmware/cli.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/cli.ino",
+      "SHA256": "092360f11ade1b3cf4dd7d54433cdbb7e7612a751988cf238a7d3ad566c42389",
+      "字节": 16352,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "12ef9dc76f6f2741e6634a048364c8dcface034f"
+    },
+    "open32drone/firmware/control.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/control.ino",
+      "SHA256": "4434c250ee703ec58a0d237750ac8d1bc95fc5c8902ee512ae7923359c939996",
+      "字节": 8243,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "853b1f7b0df1a55f2e0d8e1e4e1bf43dc8599487"
+    },
+    "open32drone/firmware/control_altitude.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/control_altitude.ino",
+      "SHA256": "5aac631b879a1d8db2c503a7da51d46313402a71177a7a95a2132ca2543df5f9",
+      "字节": 5575,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "2de31e61090b919f2e3a7b9dbbcc69e7622ff4f7"
+    },
+    "open32drone/firmware/control_auto_flight.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/control_auto_flight.ino",
+      "SHA256": "75c940abb8ed9d35d292fc4ebe9388493685f9d90853d946b7e1ae95a3dc5e9d",
+      "字节": 16689,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "632aa27a9fe84ea93368f3c162438d0ddd7b1c9c"
+    },
+    "open32drone/firmware/control_modes.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/control_modes.ino",
+      "SHA256": "369ca44584beb19031fd1ec602fcba4b8d693fd5cad1f7d94d70952ec88d058e",
+      "字节": 7120,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "bb8c4ce8e543a134a71e028c5fbdecb234e4be94"
+    },
+    "open32drone/firmware/control_offboard.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/control_offboard.ino",
+      "SHA256": "c20d82c736ddd3083f4d47eebdb29c36924f05019b1e95c236a320da1c2cedb8",
+      "字节": 4158,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "3782707b7fe5ce3a286114e86f9ea1cd0d150336"
+    },
+    "open32drone/firmware/control_position.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/control_position.ino",
+      "SHA256": "2451813c5d15bd33c52f4ab9f2acc34886ec305e128492c364d2cfc263fc484b",
+      "字节": 16799,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "d8f92750971179c96b104bf8870fe30b2aed4d6c"
+    },
+    "open32drone/firmware/control_stabilization.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/control_stabilization.ino",
+      "SHA256": "804a8e551b112eeb2ccd5d3f9214f0cd1229971b547afd181535ba0a29c87697",
+      "字节": 2464,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "508939e3ad8d98507d1943fb320910d9b7cb335b"
+    },
+    "open32drone/firmware/estimate.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/estimate.ino",
+      "SHA256": "f0dcd64d38a365f47126d038df4d8a1ecb7d0eba1ab31b0774a895ba7a5bdaed",
+      "字节": 17052,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "337c59a527537b01bd738c1f93bbdb7d118a392c"
+    },
+    "open32drone/firmware/firmware.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/firmware.ino",
+      "SHA256": "cba7ae98e3874fa824497f515e389b58f62e3d583377257bdf4afcaaeca530d4",
+      "字节": 4137,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "2abd5c1e23299cf35889a0c1782ac430102f3924"
+    },
+    "open32drone/firmware/flow.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/flow.ino",
+      "SHA256": "eb486ea2b52a1133df3f32fb8d016004264c4c2d58a2ff4b158941b4ba74a597",
+      "字节": 9883,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "c160be62ad1c9ca6d2fede8423a19ae78f6ff9b7"
+    },
+    "open32drone/firmware/imu.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/imu.ino",
+      "SHA256": "2df423c07d8bbefcabfacaebd42c44a79493b475f7eaa3735cbc551a10d1fe9d",
+      "字节": 18151,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "039ccbffd0932196ed1f1c6a075d9708e726bdf6"
+    },
+    "open32drone/firmware/imu_backend.h": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/imu_backend.h",
+      "SHA256": "86a397aec3c22d9a667c11ba2d13c92d301b103a693ba7e6d2be045620df51b3",
+      "字节": 1007,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "dc17012482108da5be1a1f95dcddb7df9fca124a"
+    },
+    "open32drone/firmware/led.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/led.ino",
+      "SHA256": "ab513b0f725a120caa6eb9bbefebe8eb974fd5e61e36e6076e8d94d99356db91",
+      "字节": 2138,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "3f65cd94a5e25d4231069876b76947a6a5b5089e"
+    },
+    "open32drone/firmware/log.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/log.ino",
+      "SHA256": "7ce6b456d0e1e139cf093d45093da2d591d6fe220f0541084878b8d5ccccd63c",
+      "字节": 9783,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "f148bc0be7690cd23f37f63745558015c0181a80"
+    },
+    "open32drone/firmware/loop_watchdog.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/loop_watchdog.ino",
+      "SHA256": "6b6f24512c4d23de4800e426fca38b19b977c22e5f8e780fbdac4a3f68842e1b",
+      "字节": 1615,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "e502d20777ea43f9248183dd68ae6944dd8027bf"
+    },
+    "open32drone/firmware/lpf.h": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/lpf.h",
+      "SHA256": "d22670e0e825dd83002dd7ba608d10cc9e16b46c058ae193fb169c6d60388c4f",
+      "字节": 690,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "781844c3dcba6bc34117c1f6e5f0a5b679e64fc6"
+    },
+    "open32drone/firmware/mavlink.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/mavlink.ino",
+      "SHA256": "5b1838bab632c7ebc93d24d36f224eb997ddd07d01f2df5b409b59ae9ad53945",
+      "字节": 36910,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "a565292c03341383940fc8581058ccfa777ad00c"
+    },
+    "open32drone/firmware/motors.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/motors.ino",
+      "SHA256": "d348cc8baeb815baecff060a9c2cca16c912810e1e608660e959c7f2ee3d6fd3",
+      "字节": 3834,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "443fe1ed81098b403bb80fb9784e458bea9fdac4"
+    },
+    "open32drone/firmware/ota.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/ota.ino",
+      "SHA256": "ada0773109619162e7124d5b1f45beccf35523b0f4e7d5e59eed12eed2e45f46",
+      "字节": 11436,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "915f613c15bf638a011bce43dc6e41931419e026"
+    },
+    "open32drone/firmware/parameters.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/parameters.ino",
+      "SHA256": "66ee34d0c6a8abe473f6e96e0824544ce018caf131ba896e886fdef4794b9230",
+      "字节": 13799,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "375edf78788dbc737cc0f5ba4f7635065e401439"
+    },
+    "open32drone/firmware/pid.h": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/pid.h",
+      "SHA256": "e26026827ab1d4202c0844fffd35cfb694a4c095255092d0acc11dc0925bbd90",
+      "字节": 1284,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "c42f48bf9fae35a401c38497a27930b8be47a810"
+    },
+    "open32drone/firmware/power.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/power.ino",
+      "SHA256": "c5039fd3fcc11a85982591fc2dcca351475c25bd2fc52a6887692bcff88d0713",
+      "字节": 2994,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "1e894a84b4076411c6cd6e38d0a76b5436d7a6a2"
+    },
+    "open32drone/firmware/quaternion.h": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/quaternion.h",
+      "SHA256": "020236592faf4c4f66bd6c828993ea58af9668b7e5d1bc74a84d8fdef7b7ea24",
+      "字节": 3756,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "eac823248814c6b7f66b613f6f95f5278568daf0"
+    },
+    "open32drone/firmware/rc.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/rc.ino",
+      "SHA256": "cff1040768c41281de633e0e64a3204f1895b4149906fccdebe64ddcce4ffed3",
+      "字节": 14105,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "b259708356c29e674e027cd6c1657da90c3b797e"
+    },
+    "open32drone/firmware/safety.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/safety.ino",
+      "SHA256": "8934b74269219d90fc145f90f269bbcc60112d404d82dbd32dc19e4e47fbb1b3",
+      "字节": 14267,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "3e3b241538e6656b2fa7342b2ef747b55f01e564"
+    },
+    "open32drone/firmware/source_identity.h": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/source_identity.h",
+      "SHA256": "4d0481c24d20c01b8187002688ad5f45d88b056f9cf432e4b9ed3e4875bb2113",
+      "字节": 285,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "f8609e655ddde9e3b252fd8834670cf141d9e6fa"
+    },
+    "open32drone/firmware/time.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/time.ino",
+      "SHA256": "eea6ac4b5c6463535f728c4b2f53401d91e280192302880d48d60e61add0b31c",
+      "字节": 7124,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "042b6dc6afa579ef9bb22a7ed7dccc03604f85ac"
+    },
+    "open32drone/firmware/util.h": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/util.h",
+      "SHA256": "4acad53a6ace26deb194f1518817288237fb5251ba379f850b31e307623c29f2",
+      "字节": 1588,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "8862f7e6d54fcf624a7fffdfd461cf4046dbe457"
+    },
+    "open32drone/firmware/vector.h": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/vector.h",
+      "SHA256": "0b1a262f24a34fca32481e45b8dae5e2adea8eafa2eede98d65c1480bf539128",
+      "字节": 2714,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "94c99d6734a044e3a4e645f2e600f3d572727699"
+    },
+    "open32drone/firmware/wifi.ino": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/wifi.ino",
+      "SHA256": "30b099dee4f7229585205dca2d2c14c912857fd77f6efc7b5ea35eda60d95b27",
+      "字节": 10189,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "e73cb4399cba535417078c3713034aa74f51e23a"
+    },
+    "open32drone/releases/open32drone/Open32Drone-20260928-190250-app.bin": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/releases/open32drone/Open32Drone-20260928-190250-app.bin",
+      "SHA256": "a615cb0f3c14c7ff5c2114aa7a7736b3a3dc86366d66dbff86d61857c7cdb71d",
+      "字节": 1157200,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "7f93c808c8238a0eb586ec394cff5788e0da0562"
+    },
+    "open32drone/releases/open32drone/Open32Drone-20260928-190250-full.bin": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/releases/open32drone/Open32Drone-20260928-190250-full.bin",
+      "SHA256": "a757059ad97dd88e9d7a4c329574308d39eea3996f39d4f55c3b6e9d9617085e",
+      "字节": 8388608,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "88b1b6a4ad2c7ffb1866d4d0e30ceced2e1f9e31"
+    },
+    "open32drone/releases/open32drone/SHA256SUMS": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/releases/open32drone/SHA256SUMS",
+      "SHA256": "8d5e839d63027d5d92303cc2e2f2435426badc31bdaed66eb57fdf6a5b43aaf8",
+      "字节": 417,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "a1263d4c0d85612390c8eec9abbf5c9a154ddd83"
+    },
+    "open32drone/tests/test_repository_contract.py": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/tests/test_repository_contract.py",
+      "SHA256": "3caca04429198ac49917632bd492005407a92684e914f92be5698fd65bee294e",
+      "字节": 12934,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "f96f120a351453a15b27fbb8d94af18b9ef9f688"
+    },
+    "open32drone/.github/workflows/quality.yml": {
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/.github/workflows/quality.yml",
+      "SHA256": "31e8d885d025b86d8f3624e57da2557dc3523ffc0eabd8b7d29bf8f0083ac97b",
+      "字节": 3997,
+      "许可与范围": "Apache-2.0与分项声明",
+      "Git对象": "c3b22b8fa7311245c1a35c0a42be17bb4dae6dea"
+    },
+    "三项复核/构建/Algernon/bootloader.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "1776e4dd896a69d0a5c2e79957b0e2a88aa4129b1381d6478683515a1f6af343",
+      "字节": 15104,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/Algernon/firmware.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "4f5bdd135c1dfe6d97f8959eb30f33bcdc92d911916be41c85cfbc29231da859",
+      "字节": 1040336,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/Algernon/firmware.elf": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "39e2a89a5be8f30034dccbb48a736a34a734731cd6283cfb611a2cb0cce0b6a6",
+      "字节": 20236268,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/Algernon/partitions.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c",
+      "字节": 3072,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/元数据对照/firmware.ino.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "4170e1d482eaccc76ec53155d8ed31c4f9d19ce5a1649d0bd6d7a3d06c26d4ed",
+      "字节": 1157200,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/元数据对照/firmware.ino.bootloader.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "a9f27e10c5febed5ddb805077fd33ee0aa1f60ee89d2825c26cd84fd56115686",
+      "字节": 18976,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/元数据对照/firmware.ino.elf": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "796fb9a9c9f3b4514f878ec160bf370458b6762a3bc61e50cff6b167eeb5fda6",
+      "字节": 14816548,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/元数据对照/firmware.ino.map": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "498cc86a6b54522c6e7fc3c97420e85bd14595c4eaf7e2b6d8e4e5c479e4b684",
+      "字节": 18250574,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/元数据对照/firmware.ino.merged.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "0483b9d89db6f8745c91b2bae851974724357214ad9badb71977af365be6bb24",
+      "字节": 8388608,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/元数据对照/firmware.ino.partitions.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c",
+      "字节": 3072,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/路径映射/firmware.ino.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "0a43a0336bff0974bbcea461a29f5060c7441e50fc8f7d71e0bcc90ee8390733",
+      "字节": 1157216,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/路径映射/firmware.ino.bootloader.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "a9f27e10c5febed5ddb805077fd33ee0aa1f60ee89d2825c26cd84fd56115686",
+      "字节": 18976,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/路径映射/firmware.ino.elf": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "8c2d75d73804a944deda1dc83a9ecd41d56c107f858236a6090f3707eb83f594",
+      "字节": 14816548,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/路径映射/firmware.ino.map": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "e3eddd5f77f9439bdbdadb90a19e729266d6f2c367ced2d723fea336e24f217e",
+      "字节": 18250574,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/路径映射/firmware.ino.merged.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "4bb0435955ea1ab70bd4f95bcd1e618d05839d140d1cf40606fd3060fb222cc9",
+      "字节": 8388608,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/路径映射/firmware.ino.partitions.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c",
+      "字节": 3072,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/首次/firmware.ino.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "cde0c623e4abf408c27d3ca3b39ceb0db65cbf5dcae560c7ba8bd76b5e56f41a",
+      "字节": 1157232,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/首次/firmware.ino.bootloader.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "a9f27e10c5febed5ddb805077fd33ee0aa1f60ee89d2825c26cd84fd56115686",
+      "字节": 18976,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/首次/firmware.ino.elf": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "5c3baa820cd359ae2651c09cb935af81886e4d85aec2c0756a6c0f81aeae2663",
+      "字节": 14821212,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/首次/firmware.ino.map": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "a9718a45f9d6c03269628da7d9a8380802b8295d6e2d4531ea3af3dacec38b24",
+      "字节": 18250534,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/首次/firmware.ino.merged.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "1f7cc77fe4d0dfe7be57a191e87bd9eaeba386fc3a3588eb9181627baafcc05e",
+      "字节": 8388608,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/构建/首次/firmware.ino.partitions.bin": {
+      "来源": "本机复编，见专篇构建记录",
+      "SHA256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c",
+      "字节": 3072,
+      "许可与范围": "本地构建产物，不随网页发布"
+    },
+    "三项复核/micromouse/pcb-v1.1.0/electronics/ms-pcb.kicad_sch": {
+      "来源": "https://github.com/opatiny/micromouse/blob/8dc774ab5865b37c8808b2bc4947fc69389b9388/electronics/ms-pcb.kicad_sch",
+      "SHA256": "cc65d439ad043a32b3c742fcf60e45c0041678e86efab4eee650459ad93911bd",
+      "字节": 251759,
+      "许可与范围": "CERN-OHL-P-2.0",
+      "Git对象": "58d12d46a2c0a2f8231fae0485d8c6d2351a537e"
+    },
+    "三项复核/micromouse/pcb-v1.1.0/electronics/ms-pcb.kicad_pcb": {
+      "来源": "https://github.com/opatiny/micromouse/blob/8dc774ab5865b37c8808b2bc4947fc69389b9388/electronics/ms-pcb.kicad_pcb",
+      "SHA256": "dc1b166a11a0b9449ae78f7b6afb1719714026f42f0988880f47ee83d80cc69f",
+      "字节": 827372,
+      "许可与范围": "CERN-OHL-P-2.0",
+      "Git对象": "6cc3e658f1369704a8761bb6c5e52bfcc7b8cf5c"
+    },
+    "三项复核/user_config_f28069m_drv8305/link/user.h": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/user_config_f28069m_drv8305/blob/8ab4879222142fd232037e8d2e30d248ecb7b674/user.h",
+      "SHA256": "5045a6a46023811bf7d08f0b286be2208433f52cddc4900092b2afd0cb2c5af1",
+      "字节": 14587,
+      "许可与范围": "按配置仓原件声明，仅作对读",
+      "Git对象": "4d1e6401b54eee89e52cffd93667e5ed831084f4"
+    },
+    "三项复核/user_config_f28069m_drv8305/link/user_j1.h": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/user_config_f28069m_drv8305/blob/8ab4879222142fd232037e8d2e30d248ecb7b674/user_j1.h",
+      "SHA256": "ecc1d6bfa104e10f48056e753a405433a56dff62fd684a6496d29ad9bea7ae7b",
+      "字节": 25537,
+      "许可与范围": "按配置仓原件声明，仅作对读",
+      "Git对象": "9343f29cc7306d1d1cc01874f51c28cf688e2340"
+    },
+    "三项复核/user_config_f28069m_drv8305/link/user_j5.h": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/user_config_f28069m_drv8305/blob/8ab4879222142fd232037e8d2e30d248ecb7b674/user_j5.h",
+      "SHA256": "b0fca49d8ba8382157e59dcf83023d746b06582920d3a9cee8570e3316d4896f",
+      "字节": 25524,
+      "许可与范围": "按配置仓原件声明，仅作对读",
+      "Git对象": "406be58c83df49b4dd8fa352797bbca838a7e8cd"
+    },
+    "micromouse/electronics/exports/algernon-v1.0.0-bom.csv": {
+      "来源": "https://github.com/opatiny/micromouse/blob/fb04095df41c44db38a729673562b44b7b800f69/electronics/exports/algernon-v1.0.0-bom.csv",
+      "SHA256": "31068359324fa6ef82bd08abfa072dd2d86108ab1dc88c616a896d62dc6783c5",
+      "字节": 1823,
+      "许可与范围": "CERN-OHL-P-2.0",
+      "Git对象": "62bd78d078ae8e617723b645a1474448df6a9b8c"
+    },
+    "micromouse/electronics/ms-pcb.kicad_sch": {
+      "来源": "https://github.com/opatiny/micromouse/blob/fb04095df41c44db38a729673562b44b7b800f69/electronics/ms-pcb.kicad_sch",
+      "SHA256": "87ca2765700de0a9c0fd3e6e1f63d33252de01cab83c79b20fcf9f8ac72998b4",
+      "字节": 251780,
+      "许可与范围": "CERN-OHL-P-2.0",
+      "Git对象": "1f9f4589b9f46123088d8c496bf49a427cec0152"
+    },
+    "micromouse/electronics/ms-pcb.kicad_pcb": {
+      "来源": "https://github.com/opatiny/micromouse/blob/fb04095df41c44db38a729673562b44b7b800f69/electronics/ms-pcb.kicad_pcb",
+      "SHA256": "86a24c7bf0fcaf8cc629dc1bb93d83662c7a1dddabfa649cb1b82cc145f59c25",
+      "字节": 829430,
+      "许可与范围": "CERN-OHL-P-2.0",
+      "Git对象": "47cebb32770e2403c31be667977c9b23edce74d4"
+    },
+    "udriver_firmware/firmware/firmware_spi/mw_dual_motor_torque_ctrl/src/spiapi.h": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/udriver_firmware/blob/c98d2296aaf409cd8ef2ce0df2e0a0a4a73943c0/firmware/firmware_spi/mw_dual_motor_torque_ctrl/src/spiapi.h",
+      "SHA256": "eb169bef65e6525d32ff96da46a022f375957bbba9f2c14aecf874e4c3bf3d80",
+      "字节": 10680,
+      "许可与范围": "BSD-3-Clause",
+      "Git对象": "4fadf9bb160445a8c348b24db589285aaabf335f"
+    },
+    "udriver_firmware/firmware/firmware_spi/mw_dual_motor_torque_ctrl/src/dual_motor_torque_ctrl.c": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/udriver_firmware/blob/c98d2296aaf409cd8ef2ce0df2e0a0a4a73943c0/firmware/firmware_spi/mw_dual_motor_torque_ctrl/src/dual_motor_torque_ctrl.c",
+      "SHA256": "a9159ba08a9a20e4d1399e4576c9e90018285d32197efad7d63d35d40a4e8096",
+      "字节": 60422,
+      "许可与范围": "BSD-3-Clause",
+      "Git对象": "8262c697881f74bcff6b40ac571206d61c09ba9f"
+    },
+    "udriver_firmware/firmware/firmware_spi/mw_dual_motor_torque_ctrl/ccs/.cproject": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/udriver_firmware/blob/c98d2296aaf409cd8ef2ce0df2e0a0a4a73943c0/firmware/firmware_spi/mw_dual_motor_torque_ctrl/ccs/.cproject",
+      "SHA256": "a9c7c3d434e80b646ab76fdcf1ac8dc7f91ef74627f9dc8e3eae0cf58859ca43",
+      "字节": 26063,
+      "许可与范围": "BSD-3-Clause",
+      "Git对象": "4cf53af97c75d19c84b3e7330e769480a64a77fb"
+    },
+    "udriver_firmware/doc/build_instructions.rst": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/udriver_firmware/blob/c98d2296aaf409cd8ef2ce0df2e0a0a4a73943c0/doc/build_instructions.rst",
+      "SHA256": "c666d95040c6c0650bdb1b7eb37558835d73fb3db4e1a457fa733249558112f6",
+      "字节": 7415,
+      "许可与范围": "BSD-3-Clause",
+      "Git对象": "1018d0fbe30f805c1660931871ff35c33dbdf305"
+    },
+    "master-board/firmware/components/spi_manager/spi_quad_packet.h": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/firmware/components/spi_manager/spi_quad_packet.h",
+      "SHA256": "ef62ec4b151ecaffa830fb2477153ec254c2e6e835c957ac7ce42233d7c42376",
+      "字节": 4198,
+      "许可与范围": "BSD-2-Clause",
+      "Git对象": "2b0d02c62ab8d67eac18a37395e2d75b34bb990a"
+    },
+    "master-board/firmware/components/quad_crc/quad_crc.c": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/firmware/components/quad_crc/quad_crc.c",
+      "SHA256": "8fe7df717f13e78dbf9164fef76e797109c6bfce7b012d6d87ac542d94d61c10",
+      "字节": 4073,
+      "许可与范围": "BSD-2-Clause",
+      "Git对象": "97a6c62ce3557dfbfa80aabe0fb612a67f920909"
+    },
+    "master-board/firmware/README.md": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/firmware/README.md",
+      "SHA256": "d917e964f01c823882cea983f3d3e9df498385a727664880a88441da4e4466a5",
+      "字节": 4547,
+      "许可与范围": "BSD-2-Clause",
+      "Git对象": "402c710dd47ad8f136444558cef4d87d30e8db73"
+    },
+    "master-board/firmware/components/spi_manager/spi_manager.h": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/firmware/components/spi_manager/spi_manager.h",
+      "SHA256": "0d0e80eb02a9f1837ab885921bea176d5a52ad0c86eb2b055924300ab30d4bdc",
+      "字节": 982,
+      "许可与范围": "BSD-2-Clause",
+      "Git对象": "5b34b1fb5170d4e4498eaa3dae99326522cd99af"
+    },
+    "master-board/firmware/components/spi_manager/spi_manager.c": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/firmware/components/spi_manager/spi_manager.c",
+      "SHA256": "04665c5bf7e3e9d5b112865b5f516d1d0fa170369f1db2c89e6b49932115778b",
+      "字节": 2875,
+      "许可与范围": "BSD-2-Clause",
+      "Git对象": "25a3b952245d1ab90b91c8bdf20e3c433756062d"
+    },
+    "master-board/firmware/main/masterboard_main.c": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/firmware/main/masterboard_main.c",
+      "SHA256": "62918eaf609e79a681dfd55777a9e9c0ebcf6129b4d688ff99b9281a273e6b4e",
+      "字节": 21998,
+      "许可与范围": "BSD-2-Clause",
+      "Git对象": "4be5e5bcfff68c3d63306eeb3e6f627041465354"
+    },
+    "master-board/sdk/master_board_sdk/include/master_board_sdk/protocol.h": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/sdk/master_board_sdk/include/master_board_sdk/protocol.h",
+      "SHA256": "1f8a8030456fb9c009233d7765403ce06431004be850f8c163d8312b613b37ba",
+      "字节": 4915,
+      "许可与范围": "BSD-2-Clause",
+      "Git对象": "2dddcc94279900494fe10ed99ef8ff9271db535f"
+    },
+    "master-board/sdk/master_board_sdk/src/master_board_interface.cpp": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/sdk/master_board_sdk/src/master_board_interface.cpp",
+      "SHA256": "be0a6c117fc572afec9d4e0a70c28bb762cf511a029c290242f319db5148dde0",
+      "字节": 22197,
+      "许可与范围": "BSD-2-Clause",
+      "Git对象": "2b2cf5c8c2e5581b463949de5a7bdf3d2e2a094b"
+    },
+    "master-board/firmware/sdkconfig": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/firmware/sdkconfig",
+      "SHA256": "c3d8e1d127635ab9978e9a82d419c187b1119d7c57b4e5812033927c34b19385",
+      "字节": 24878,
+      "许可与范围": "BSD-2-Clause",
+      "Git对象": "45b53d4272af80a2a8e94a26a00793aa40c7bbe5"
+    },
+    "master-board/hardware/V2/esp32_master_board.sch": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/hardware/V2/esp32_master_board.sch",
+      "SHA256": "f477b5bbb24ee2f506dbaf06811d160b100bebffe4efc706a3552c48891c26b0",
+      "字节": 867219,
+      "许可与范围": "BSD-2-Clause",
+      "Git对象": "7cfa65275be93a4252590077044f6665bcc97e13"
+    },
+    "open_robot_actuator_hardware/electronics/micro_driver_electronics/eagle_design_files/microDriver_v2.sch": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/open_robot_actuator_hardware/blob/66af1522b4fba0ec4a1d7790e66f5e4652208d30/electronics/micro_driver_electronics/eagle_design_files/microDriver_v2.sch",
+      "SHA256": "bc0ba6f050b9e56cd426c6c2a6fe82e0cf75f157d10dd76708fb27acae8d50c7",
+      "字节": 1276837,
+      "许可与范围": "BSD-3-Clause",
+      "Git对象": "6a8035ee9b227cf31b668936e0fe191d0d6e03ea"
+    },
+    "open_robot_actuator_hardware/electronics/micro_driver_electronics/eagle_design_files/microDriver_v2.brd": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/open_robot_actuator_hardware/blob/66af1522b4fba0ec4a1d7790e66f5e4652208d30/electronics/micro_driver_electronics/eagle_design_files/microDriver_v2.brd",
+      "SHA256": "4710fdb610e69b92a9d67651b7fcf6235dbe44500e41ce3b6617e3b1b92d0c65",
+      "字节": 414262,
+      "许可与范围": "BSD-3-Clause",
+      "Git对象": "0079d5ff5e3a63e1b45106d56932c1cca19ac22c"
+    },
+    "ms-software/platformio.ini": {
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/platformio.ini",
+      "SHA256": "06eb5dbcf1086d426a6edfc6f01823bc34ddb849936efef5bd828ebd57c4a370",
+      "字节": 981,
+      "许可与范围": "MIT",
+      "Git对象": "e13d56d2cb3358a9e626c16c504bd8c40aa2caa3"
+    },
+    "master-board/documentation/BLMC_µDriver_SPI_interface.md": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/documentation/BLMC_%C2%B5Driver_SPI_interface.md",
+      "SHA256": "ca571adc491ee7cb67951652a2c52e204387b0251be4136677fb6f91ed75cd8f",
+      "字节": 9437,
+      "许可与范围": "BSD-2-Clause",
+      "Git对象": "29973fa5fbc5ee3d5d990437f5c9e8e0f4ffa455"
+    },
+    "udriver_firmware/firmware/firmware_spi/motorware_1_01_00_18.patch": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/udriver_firmware/blob/c98d2296aaf409cd8ef2ce0df2e0a0a4a73943c0/firmware/firmware_spi/motorware_1_01_00_18.patch",
+      "SHA256": "f2b73594e9927dac058935fe406100091b1092b1b6c96dc6b5a919a1cb15da68",
+      "字节": 20664,
+      "许可与范围": "BSD-3-Clause",
+      "Git对象": "f37aba88b72639ed12a82b740fba9150174471bc"
+    },
+    "udriver_firmware/firmware/firmware_spi/mw_dual_motor_torque_ctrl/src/main_helper.c": {
+      "来源": "https://github.com/open-dynamic-robot-initiative/udriver_firmware/blob/c98d2296aaf409cd8ef2ce0df2e0a0a4a73943c0/firmware/firmware_spi/mw_dual_motor_torque_ctrl/src/main_helper.c",
+      "SHA256": "3f37d951ef50fd10909beb37472bb2866067f7c4988e632a82c5c745972c0431",
+      "字节": 9478,
+      "许可与范围": "BSD-3-Clause",
+      "Git对象": "e67c45d976b3cade5e8b78f5c7e00999e6174ca5"
+    }
+  },
+  "核验范围": "原始设计与本机产物均只在本机归档。源码片段与整机运行分别核验。"
+}

@@ -1,0 +1,36 @@
+﻿位号,fb04095原理图,fb04095电路板,封装,8dc774a原理图,8dc774a电路板,旧版清单同位号,用途或状态
+BT1,Battery,Battery,footprints:LiPo_2S1P_Battery,Battery,Battery,Battery,按原图核对，未作采购确认
+C1,0.1uF,0.1uF,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,0.1uF,0.1uF,旧表无此位号,按原图核对，未作采购确认
+C2,0.1uF,0.1uF,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,0.1uF,0.1uF,旧表无此位号,按原图核对，未作采购确认
+C3,220uF,220uF,Capacitor_SMD:CP_Elec_8x10.5,220uF,220uF,旧表无此位号,按原图核对，未作采购确认
+D1,D_Schottky,D_Schottky,Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder,D_Schottky,D_Schottky,LED_VBAT,按原图核对，未作采购确认
+D2,DEBUG,DEBUG,LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder,DEBUG,DEBUG,LED_3V3,按原图核对，未作采购确认
+D3,LED_VBAT,LED_VBAT,LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder,LED_VBAT,VBAT,旧表无此位号,按原图核对，未作采购确认
+D4,LED_3V3,LED_3V3,LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder,LED_3V3,3V3,旧表无此位号,按原图核对，未作采购确认
+DRV1,DRV8833,DRV8833,footprints:Polulu_DRV8833,DRV8833,DRV8833,DRV8833,按原图核对，未作采购确认
+H1,Bumper_front,Bumper_front,footprints:Micromouse_bumper,Bumper_front,Bumper_front,Motor_holes,机械安装
+H2,Bumper_back,Bumper_back,footprints:Micromouse_bumper,Bumper_back,Bumper_back,Caster_wheel_holes,机械安装
+H3,Motor_holes,Motor_holes,footprints:Polulu_Micro_Gearmotor,Motor_holes,Motor_holes,Bumper_front,机械安装
+H4,Motor_holes,Motor_holes,footprints:Polulu_Micro_Gearmotor,Motor_holes,Motor_holes,Motor_holes,机械安装
+H5,Caster_wheel,Caster_wheel,footprints:caster_wheel_custom,Caster_wheel,Caster_wheel,Caster_wheel_holes,机械安装
+H6,Caster_wheel,Caster_wheel,footprints:caster_wheel_custom,Caster_wheel,Caster_wheel,Bumper_back,机械安装
+J1,Left motor,Left motor,footprints:JST_SH_6pins,Left motor,Left motor,Left motor,按原图核对，未作采购确认
+J2,Right motor,Right motor,footprints:JST_SH_6pins,Right motor,Right motor,Right motor,按原图核对，未作采购确认
+J3,XT60-M,XT60-M,footprints:AMASS_XT60-M,XT60-M,XT60-M,XT60-M,按原图核对，未作采购确认
+LS1,PKLCS1212E20A0-R1,PKLCS1212E20A0-R1,footprints:buzzer_double_footprint,PKLCS1212E20A0-R1,PKLCS1212E20A0-R1,PKLCS1212E20A0-R1,按原图核对，未作采购确认
+R1,20k,20k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,20k,20k,20k,按原图核对，未作采购确认
+R2,10k,10k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,10k,10k,10k,按原图核对，未作采购确认
+R3,10k,10k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,10k,10k,220,按原图核对，未作采购确认
+R4,10k,10k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,5k,5k,220,按原图核对，未作采购确认
+R5,40k,40k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,40k,40k,1k,按原图核对，未作采购确认
+R6,5k,5k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,5k,5k,旧表无此位号,按原图核对，未作采购确认
+R7,1k,1k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1k,1k,旧表无此位号,按原图核对，未作采购确认
+R8,1k,1k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1k,1k,旧表无此位号,按原图核对，未作采购确认
+S1,PTS526_SMG15_SMTR2_LFS,PTS526_SMG15_SMTR2_LFS,footprints:SW_PTS526_SMG15_SMTR2_LFS,PTS526_SMG15_SMTR2_LFS,PTS526_SMG15_SMTR2_LFS,PTS526_SMG15_SMTR2_LFS,按原图核对，未作采购确认
+U1,ESP32-S3-DEVKITC-1U-N8R2,ESP32-S3-DEVKITC-1U-N8R2,footprints:XCVR_ESP32-S3-DEVKITC-1U-N8R2,ESP32-S3-DEVKITC-1U-N8R2,ESP32-S3-DEVKITC-1U-N8R2,ESP32-S3-DEVKITC-1U-N8R2,按原图核对，未作采购确认
+U2,GY-521,GY-521,footprints:GY-521,GY-521,GY-521,GY-521,按原图核对，未作采购确认
+VL53L1X1,Left,Left,footprints:TinyTronics_VL53L1X,Left,Left,Left,按原图核对，未作采购确认
+VL53L1X2,Front-right,Front-right,footprints:TinyTronics_VL53L1X,Front-right,Front-right,Front-right,按原图核对，未作采购确认
+VL53L1X3,Front-left,Front-left,footprints:TinyTronics_VL53L1X,Front-left,Front-left,Front-left,按原图核对，未作采购确认
+VL53L1X4,Right,Right,footprints:TinyTronics_VL53L1X,Right,Right,Right,按原图核对，未作采购确认
+VL53L1X5,Front,Front,footprints:TinyTronics_VL53L1X_header_front,Front,Front,Front,按原图核对，未作采购确认
