@@ -110,6 +110,7 @@
       const valid=controls.map(s=>s.value!==''&&s.checkValidity());
       controls.forEach((s,i)=>s.setAttribute('aria-invalid',String(!valid[i])));
       for(const b of [verify,$('.sp-cir'),$('.sp-csv')])if(b)b.disabled=valid.includes(false)||(pending&&b===verify);
+      clearReadback(valid.includes(false));
       if(valid.includes(false)){
         msg.textContent='请按标注范围输入数值。当前保留上一次有效波形。';
         return;
@@ -124,6 +125,7 @@
       $('.rt-mode').textContent='即时计算 · '+fmt(performance.now()-t,1)+'ms';
     }
     function schedule(){
+      clearReadback(true);
       revision++;
       cancelAnimationFrame(raf);raf=requestAnimationFrame(update);
     }
@@ -171,6 +173,70 @@
       a.download='PCB-Way-'+key+'-'+current.id+'.'+type;a.click();
       setTimeout(()=>URL.revokeObjectURL(a.href),5000);
     }
+    const desk=$('.desktop-panel'),importer=desk.querySelector('input[type=file]'),feedback=desk.querySelector('[role=status]');
+    const [ng,lt]=desk.querySelectorAll('button');
+    const signals=d.signals.map(([name,u,v])=>v+' → '+name+'（'+u+'）').join('　·　');
+    const tasks={
+      divider:'用400ns的中点读数核对分压建立时间。起步包的270pF是实装值，网页上的电容输入表示额外接入的负载。',
+      buck:'放大5.7～5.8µs。先叠加输出端与电容内部电压，再分窗看电感电流。两点相减可见ESR和回路电感的贡献。',
+      storage:'在55µs、200µs和350µs读取内部与接线端的压差。此处放电为正。',
+      kelvin:'V(diffmv)与V(ideal)通过受控源将1mV映射为1V，直接按数值读作mV。3µs看斜坡，6µs看平台。',
+      phase:'先叠加V(amp)与V(pin)，再单独画I(Lpick)。1.5µs处比较两个电压，用(V(pin)−1.65)/0.05折算电流。',
+      gate:'横轴使用ns。测V(gate)第一次越过9V的时刻，减去20ns。对照I(Lloop)是否反向，观察振铃。',
+      bus:'读V(sda)上升穿越0.99V和2.31V的两个时刻。V(ma)是电流监视量，数值按mA读。',
+      foc:'线电压用V(b,c)，电流取I(Lb)、I(Lc)。把V(iq)的数值按A读，对照两相电流差除以√3。',
+      regulation:'测150µs加载后的最低电压与280µs卸载后的峰值。V(duty)的数值按百分比读。控制器已在网页生成指令。',
+      exchange:'双向实验用充电为正。对比25～215ms与250～460ms的电流方向，注意电压触限与实际电流归零的时差。',
+      dq:'在1ms目标跳变后量第一拍电流。V(goal)的数值按A读，I(Lq)为q轴电流。V(q)为电压指令，限幅时检查它和反馈的关系。'
+    };
+    desk.querySelector('.desktop-signals').textContent=signals;
+    desk.querySelector('.desktop-task').textContent=tasks[key];
+    function clearReadback(invalid=false){
+      feedback.textContent='';importer.value='';
+      ng.disabled=lt.disabled=importer.disabled=invalid;
+    }
+    ng.onclick=()=>save('cir',current.deck);
+    lt.onclick=()=>{
+      const [model,control]=current.deck.split('.control');
+      const tran=control.trim().split(/\r?\n/).find(line=>line.startsWith('tran '));
+      const at=(+slider.value*d.stop/d.n*({ns:1e-9,'µs':1e-6,ms:.001}[d.unit])).toExponential(11);
+      const measures=d.signals.map((s,i)=>'.meas TRAN probe'+(i+1)+' FIND '+(s[2]==='v(b,c)'?'v(monitor_bc)':s[2])+' AT='+at);
+      const tap=key==='foc'?'Eline monitor_bc 0 b c 1\n':'';
+      save('LTspice.cir',model+tap+'.'+tran+'\n'+measures.join('\n')+'\n.end\n');
+    };
+    importer.onchange=async()=>{
+      const file=importer.files[0];if(!file)return;
+      const token=++revision;
+      feedback.textContent='正在读取本机文件…';
+      try{
+        if(file.size>16*1024*1024)throw Error('请选择小于16MB的本章瞬态数据。');
+        const text=(await file.text()).trim();
+        if(token!==revision)return;
+        const lines=text.split(/\r?\n/);
+        const head=lines.shift().trim().toLowerCase().split(/\s+/);
+        const expected=['time',...d.signals.map(s=>s[2].toLowerCase())];
+        if(head.join(' ')!==expected.join(' '))throw Error('列名不符。应选择本次网表写出的wave.dat，表头为'+expected.join(' ')+'。');
+        const end=d.stop*({ns:1e-9,'µs':1e-6,ms:.001}[d.unit]);
+        let last=-1;
+        if(lines.length<2||lines.length>160000)throw Error('文件行数超出本章回读范围。');
+        for(const [j,line] of lines.entries()){
+          const v=line.trim().split(/\s+/).map(Number);
+          if(v.length!==expected.length||!v.every(Number.isFinite)||v[0]<0||v[0]<=last)throw Error('第'+(j+2)+'行的列数、数值或时间顺序有误。');
+          if(!j&&v[0]>end/d.n)throw Error('文件缺少仿真起点。');
+          last=v[0];
+        }
+        if(Math.abs(last-end)>end*1e-6)throw Error('文件终点与本实验不符，请检查分析时长和日志。');
+        const actual=resample(d,text);
+        const refRun=archive?ref:simulate(d,current.values);
+        const compare=archive?d.runs[current.id]:refRun;
+        const delta=actual.map((ch,j)=>{
+          let m=0;ch.forEach((v,i)=>m=Math.max(m,Math.abs(v-compare.y[j][i])));
+          return d.signals[j][0]+'（'+fmt(m,6)+d.signals[j][1]+'）';
+        });
+        feedback.textContent='已对齐'+lines.length+'行原始数据。各通道相对本页当前参数的最大绝对差为'+delta.join('、')+'。请核对文件对应的参数，表头相同不代表工况相同。';
+        // The live trace remains intact. Imported data are for comparison only.
+      }catch(error){if(token===revision)feedback.textContent=error.message}
+    };
     $('.sp-cir').onclick=()=>save('cir',current.deck);
     $('.sp-csv').onclick=()=>save('csv','\uFEFFtime_'+d.unit+','+d.signals.map(([name,u])=>name+'_'+u).join(',')+'\n'+
       current.y[0].map((_,i)=>[(i*d.stop/d.n).toFixed(9),...current.y.map(a=>a[i])].join(',')).join('\n'));

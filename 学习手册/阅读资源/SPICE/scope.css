@@ -62,3 +62,7 @@ html[data-theme] .sp-lab .rt-source text{font:14px system-ui;fill:var(--ink)}
 @media(max-width:540px){html[data-theme] .sp-lab .rt-tabs button{font-size:.86rem;padding:.4rem .45rem}.sp-lab .rt-tabs{gap:0}.sp-lab .rt-field label{font-size:.85rem}}
 @media(min-width:900px){.sp-lab .sp-controls:has(.rt-field:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}.sp-lab .sp-controls:has(.rt-field:nth-child(5)){grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:800px){html[data-theme] .sp-lab,html[data-theme] .sp-lab :is(input,button,summary,.sp-view){scroll-margin-top:54px}}
+
+html[data-theme] .sp-lab .desktop-signals{padding:.65rem .9rem;color:var(--link);background:var(--page);font-size:.92rem}
+html[data-theme] .sp-lab .desktop-panel input[type=file]{display:block;width:100%;max-width:100%;margin:.6rem 0;color:var(--ink);font-size:.92rem}
+html[data-theme] .sp-lab .desktop-panel input::file-selector-button{background:var(--tint);color:var(--link);border:1px solid var(--line);font:inherit;padding:.4rem .8rem;border-radius:3px;margin-right:.6rem;cursor:pointer}

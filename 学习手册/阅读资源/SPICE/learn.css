@@ -1,0 +1,49 @@
+.software{--blue:#275cba;max-width:65rem!important}.software a{color:var(--link);overflow-wrap:anywhere}
+[data-theme=dark] .software{--blue:#9dbbff}
+.software :is(section,details,h2){scroll-margin-top:3.6rem}
+.software h3{font-size:1.08rem;margin:1.3rem 0 .45rem}
+.software .eyebrow{font-size:.85rem;color:var(--link);letter-spacing:.06em;font-weight:650}
+.software .steps{display:flex;gap:.4rem 1rem;flex-wrap:wrap;padding:.65rem 0;font-size:.94rem}
+.software :is(.card,details){margin:1.05rem 0;padding:clamp(.8rem,2vw,1.45rem);background:var(--page);border:1px solid var(--line);border-radius:4px}
+.software details summary{cursor:pointer;font-weight:650}
+.software .card{border-top:3px solid var(--link)}
+.software :is(p,li){line-height:1.8}
+.software .note{font-size:.93rem;color:var(--muted)}
+.software .board{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:1.2rem;align-items:center}
+.software .board svg{display:block;width:100%;background:var(--surface);border:1px solid var(--line)}
+.software .board svg text{font:17px system-ui;fill:var(--ink)}
+.software .board svg .node{fill:var(--link);font-weight:700}
+.software .tools{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0}
+html[data-theme] .software button{font:inherit;font-size:.92rem;border:1px solid var(--line);padding:.45rem .8rem;background:var(--surface);color:var(--ink);border-radius:3px;cursor:pointer;line-height:1.5}
+html[data-theme] .software :is(button:hover,button[aria-pressed=true]){color:var(--link);border-color:var(--link);background:var(--tint);font-weight:650}
+.software #chart{min-width:0;touch-action:pan-y;cursor:crosshair}
+.software #chart svg{display:block;width:100%;overflow:visible}
+.software #chart text{font:12px system-ui;fill:var(--muted)}
+.software .grid{stroke:var(--line);fill:none;stroke-width:.8}
+.software .scale{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.92rem}
+.software .scale input{flex:1 1 140px;accent-color:var(--link);min-width:0}
+.software .values{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.15rem 0 .45rem;font-variant-numeric:tabular-nums}
+.software .values div{border-top:3px solid var(--link);padding:.4rem .2rem}
+.software .values div:nth-child(2){border-top:3px dashed var(--blue)}
+.software .values div:nth-child(3){border-top:3px dotted var(--focus)}
+.software .values b{display:block;font-size:1.08rem}
+.software .cmd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.55rem;background:var(--page);border:1px solid var(--line);padding:.8rem .9rem;align-items:start}
+html[data-theme] .software pre{white-space:pre;overflow:auto;line-height:1.7;margin:0;padding:0;border:none;background:none;color:var(--ink);font-size:.9rem}
+.software code{overflow-wrap:anywhere;font: .93em Consolas,monospace}
+.software .cmd button{font-size:.83rem}
+.software .results{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.software .results>div{padding:.25rem 1rem .5rem;border-left:3px solid var(--link);background:var(--page)}
+.software summary{line-height:1.7}
+@media(max-width:650px){.software .board,.software .results,.software .cmd{grid-template-columns:1fr}.software .cmd button{justify-self:start}.software .values{gap:.3rem;font-size:.82rem}.software .values b{font-size:.8rem}.software .values div{padding:.4rem 0}.software .card{padding:.7rem}.software .scale input{order:3;flex-basis:100%}}
+
+html[data-theme] .software a.start{color:var(--surface);background:var(--link)}
+.software table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.software table :is(th,td){white-space:nowrap;text-align:right;padding:.5rem .6rem;border-bottom:1px solid var(--line)}
+.software table :is(th,td):first-child{text-align:left}
+.software .board>*,.software .results>*{min-width:0}
+.software pre{max-width:100%}
+@media(max-width:500px){.software table :is(th,td){font-size:.81rem;padding:.3rem .22rem}}
+
+.software [data-node] rect{fill:transparent;stroke:var(--link);stroke-dasharray:4 3;cursor:pointer}
+.software [data-node]:is(.selected,:hover,:focus) rect{fill:var(--link);fill-opacity:.12;stroke-width:2;stroke-dasharray:none}
+#practice{scroll-margin-top:3.75rem}

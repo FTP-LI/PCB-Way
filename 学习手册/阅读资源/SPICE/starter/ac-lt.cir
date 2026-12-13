@@ -1,0 +1,7 @@
+PCB-Way / ODrive VBUS_S divider / 24V assembly
+V1 bus 0 DC 22 AC 1
+R6 bus pin 10k
+R7 pin 0 1k
+C1 pin 0 270p
+.ac dec 200 1k 100Meg
+.end

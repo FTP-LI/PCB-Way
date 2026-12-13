@@ -1,0 +1,9 @@
+PCB-Way / ODrive VBUS_S divider / 24V assembly
+V1 bus 0 PWL(0 22 100n 22 110n 24)
+R6 bus pin 10k
+R7 pin 0 1k
+C1 pin 0 270p
+.tran 1n 2u 0 1n
+.meas TRAN v400 FIND V(pin) AT=400n
+.meas TRAN v2us FIND V(pin) AT=2u
+.end
