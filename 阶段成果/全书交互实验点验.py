@@ -36,7 +36,7 @@ check=r"""el=>{
  return {name:el.id,fields:inputs.length,first,next};
 }"""
 with sync_playwright() as pw:
- browser=pw.chromium.launch(executable_path='C:/Program Files/Google/Chrome/Application/chrome.exe',args=['--disable-http2','--disable-quic'])
+ browser=pw.chromium.launch(executable_path='C:/Program Files/Google/Chrome/Application/chrome.exe',args=['--disable-quic'])
  ctx=browser.new_context(offline=not web,viewport={'width':1280,'height':900})
  page=ctx.new_page();page.on("pageerror",lambda e:errors.append(str(e)))
  page.set_default_timeout(12000)
@@ -44,10 +44,12 @@ with sync_playwright() as pw:
   page.goto(url,wait_until='domcontentloaded',timeout=45000)
   a=page.locator('a[href$="全书模块与学习目标.html#experiments"]').first
   a.click(timeout=20000)
-  page.wait_for_selector('.sim-filter input')
+  page.wait_for_function("typeof document.querySelector('.sim-filter input')?.oninput==='function'",timeout=40000)
  def go(a):
   a.evaluate("a=>{for(let p=a;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true}")
   with page.expect_navigation(wait_until='domcontentloaded',timeout=45000):a.click(timeout=20000)
+ if web:
+  page.on('requestfailed',lambda req:print('失败',unquote(req.url)[:100],req.failure,flush=True) if req.resource_type in ('script','document') else None)
  enter()
  rows=page.locator('.sim-category a').evaluate_all("as=>as.map(a=>a.getAttribute('href'))")
  assert len(rows)==len(set(rows))==66,len(rows)
@@ -56,6 +58,7 @@ with sync_playwright() as pw:
   search.fill(term)
   visible=page.locator('.sim-category a:not([hidden])').count()
   assert (visible==0)==(term=='XYZnotfound'),(term,visible)
+  assert visible==page.locator('.sim-category summary').evaluate_all("els=>els.reduce((n,e)=>n+Number(e.textContent.split('（').pop().split('）')[0]),0)")
  for i,h in enumerate(rows):
   for attempt in range(3 if web else 1):
    try:
