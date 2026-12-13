@@ -1,0 +1,42 @@
+html[data-theme] .sp-lab,html[data-theme] #spice{display:block;clear:both;box-sizing:border-box;scroll-margin-top:1.5rem;margin:1.6rem 0;padding:clamp(.8rem,2.5vw,1.6rem);border:1px solid var(--line);border-top:3px solid var(--link);border-radius:4px;background:var(--surface);color:var(--ink);font:400 1rem/1.8 system-ui,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere;max-width:100%;min-width:0;text-align:left}
+.sp-lab *,.sp-index *{min-width:0;box-sizing:border-box}
+html[data-theme] :is(.sp-lab,#spice) :is(h2,h3){margin:.25rem 0 .7rem;padding:0;border:none;font:650 1.25rem/1.55 system-ui,"Microsoft YaHei",sans-serif;color:var(--ink)}
+html[data-theme] .sp-lab p{margin:.5rem 0 .85rem;color:var(--ink);background:none;border:0;padding:0}
+.sp-top,.sp-actions,.sp-values,.sp-time,.sp-links{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .85rem}
+.sp-top,.sp-values{justify-content:space-between}
+.sp-top,.sp-key,.sp-actions,.sp-links,.sp-values,.sp-time,.sp-index span{font-size:.88rem;color:var(--muted)}
+.sp-top{letter-spacing:.04em}
+html[data-theme] .sp-lab .sp-top b,html[data-theme] .sp-lab .sp-key b{color:var(--link)}
+.sp-view{margin:.9rem 0;background:var(--page);border:1px solid var(--line);padding:clamp(.6rem,1.5vw,1rem);font-variant-numeric:tabular-nums}
+.sp-controls,.sp-index{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.7rem}
+.sp-index{grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr))}
+.sp-index a{display:block;padding:.8rem 1rem;text-decoration:none;border:1px solid var(--line);background:var(--page)}
+.sp-index a:hover{border-color:var(--link)}
+.sp-index span{display:block}
+html[data-theme] .sp-lab label{margin:0;color:var(--ink);font-size:.92rem;font-weight:550}
+html[data-theme] .sp-lab :is(button,select){margin:0;display:block;width:auto;max-width:100%;height:auto;min-height:38px;padding:.35rem .8rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;line-height:1.5;cursor:pointer;border-radius:3px}
+html[data-theme] .sp-lab select{width:100%;margin-top:.18rem}
+html[data-theme] .sp-lab button:first-child{background:var(--tint);color:var(--link);font-weight:650}
+html[data-theme] .sp-lab button:hover{border-color:var(--link)}
+.sp-actions{margin:.85rem 0}
+.sp-actions span{margin-left:auto}
+.sp-key{padding:.6rem 0;border-top:1px solid var(--line)}
+.sp-plot{cursor:crosshair;touch-action:pan-y;user-select:none}
+.sp-values{gap:.15rem .65rem;line-height:1.5;margin:.35rem 0 .15rem}
+html[data-theme] .sp-lab .sp-plot svg{width:100%;max-width:100%;height:auto;min-height:0;display:block;background:transparent;padding:0;margin:0;border:0;overflow:visible}
+html[data-theme] .sp-lab .sp-plot svg text{fill:var(--muted);font:12px system-ui,sans-serif}
+.sp-grid path{stroke:var(--line);fill:none;stroke-width:.7}
+.sp-signal,.sp-ref{stroke:var(--link);stroke-width:2;fill:none;stroke-linejoin:round}
+.sp-ref{stroke:var(--muted);stroke-width:1.7;stroke-dasharray:5 4}
+.sp-plot line{stroke:var(--focus);stroke-width:1.2}
+.sp-plot circle{fill:var(--focus);stroke:var(--surface);stroke-width:1.2}
+html[data-theme] .sp-lab input[type=range]{width:100%;flex:1 1 12rem;accent-color:var(--link);margin:0;height:2rem;cursor:pointer}
+.sp-read{margin-top:.55rem;padding:.7rem .9rem;color:var(--ink);border-left:3px solid var(--link);background:var(--tint);font-size:.94rem}
+html[data-theme] .sp-lab details{margin:.7rem 0 0;padding:.7rem .1rem 0;border:0;border-top:1px solid var(--line);background:none}
+html[data-theme] .sp-lab summary{font-size:.97rem;line-height:1.6;cursor:pointer;font-weight:600}
+html[data-theme] .sp-lab .sp-net{white-space:pre;overflow:auto;max-height:21rem;padding:1rem;background:var(--page);color:var(--ink);font:14px/1.55 Consolas,monospace;max-width:100%}
+html[data-theme] .sp-lab .sp-links{margin:.55rem 0}
+@media(max-width:540px){.sp-actions span{margin:0;flex-basis:100%}.sp-values span{flex-basis:100%}.sp-controls{grid-template-columns:1fr 1fr}.sp-controls label:last-child:nth-child(odd){grid-column:1/-1}.sp-top,.sp-values{font-size:.82rem}}
+@media print{.sp-actions,.sp-lab input{display:none}.sp-view{break-inside:avoid}}
+.sp-doc img{display:block;width:auto;max-width:100%;height:auto;max-height:24rem;margin:.85rem auto;object-fit:contain;background:white;cursor:zoom-in}
+html[data-theme] .sp-index a strong{color:var(--link)}
