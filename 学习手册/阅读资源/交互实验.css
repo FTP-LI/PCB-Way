@@ -1,0 +1,52 @@
+/* Chapter experiments follow the handbook palette. */
+html[data-theme] .experiment{box-sizing:border-box;display:block;clear:both;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--link);border-radius:4px;text-align:left;font:400 1rem/1.78 system-ui,"Microsoft YaHei",sans-serif;margin:1.35rem 0;padding:clamp(12px,2vw,24px);overflow-wrap:anywhere;scroll-margin-top:18px;min-width:0;max-width:100%}
+.experiment *{box-sizing:border-box;min-width:0}
+html[data-theme] .experiment>h4{font:650 1.17rem/1.55 system-ui,"Microsoft YaHei",sans-serif;margin:.25rem 0 .5rem;padding:0;border:0;color:var(--ink)}
+html[data-theme] .experiment p{margin:.5rem 0 .75rem;padding:0;background:none;font-size:1rem;line-height:1.8;color:var(--ink);text-align:left}
+html[data-theme] .experiment .sim-kicker{color:var(--link);font-weight:600;font-size:.86rem;letter-spacing:.07em}
+html[data-theme] .experiment .sim-note{font-size:.86rem;color:var(--muted);margin:.7rem 0}
+html[data-theme] .experiment details{background:none;display:block;border:0;border-top:1px solid var(--line);border-radius:0;margin:0;padding:0;box-shadow:none}
+html[data-theme] .experiment summary{cursor:pointer;background:none;display:list-item;padding:.56rem 0;margin:0;color:var(--link);font:600 .96rem/1.7 system-ui}
+.sim-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:1rem;align-items:center}
+.sim-body{container-type:inline-size;margin:.85rem 0 .2rem}
+html[data-theme] .sim-controls label{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 .3rem;margin:0 0 .42rem;font-size:.94rem;color:var(--ink)}
+.sim-controls b{color:var(--link);font-variant-numeric:tabular-nums}
+html[data-theme] .sim-controls input[type=range]{display:block;accent-color:var(--link);margin:0;padding:0;grid-column:1/-1;width:100%;height:29px;max-width:none;cursor:pointer}
+.sim-tools,.sim-legend,.sim-legend label{display:flex;flex-wrap:wrap;gap:.42rem;align-items:center}
+html[data-theme] .experiment :is(button,select){background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:.3rem .55rem;font:500 .89rem/1.55 system-ui;color:var(--link);cursor:pointer;min-height:37px;margin:0;max-width:100%;width:auto}
+html[data-theme] .experiment button:is(:hover,:focus-visible){background:var(--tint)}
+.sim-chart{padding:.6rem;background:var(--page);border:1px solid var(--line)}
+html[data-theme] .sim-chart svg{display:block;width:100%;height:auto;max-height:240px;min-width:0;background:none;color:var(--ink);margin:.5rem auto 0}
+.sim-legend{font-size:.84rem;gap:.55rem}
+.sim-legend span:before{content:'';display:inline-block;vertical-align:middle;width:1rem;margin-right:.25rem;border-top:3px solid var(--link)}
+.sim-legend span+span:before{border-top:2px dashed var(--focus)}
+.sim-output{margin-top:.9rem;display:grid;grid-template-columns:1fr auto;align-items:center;gap:.25rem .6rem;background:var(--tint);padding:.68rem .8rem;font-size:.94rem;font-variant-numeric:tabular-nums}
+.sim-output strong{font-size:1.07rem;color:var(--link)}
+.sim-output span:not(.sim-diff){grid-row:2;grid-column:1/-1}
+.sim-diff{color:var(--muted);font-size:.87rem}
+@container(max-width:655px){.sim-grid,.sim-output{grid-template-columns:1fr}.sim-output span:not(.sim-diff){grid-row:auto}.sim-chart{padding:.4rem}}
+@media(max-width:760px){.sim-grid,.sim-output{grid-template-columns:1fr}.sim-output span:not(.sim-diff){grid-row:auto}}
+@media print{.sim-tools,.sim-controls input{display:none!important}.sim-grid{break-inside:avoid}}
+
+html[data-theme] .sim-nav{display:flex;align-items:baseline;flex-wrap:wrap;gap:.45rem 1rem;font:400 .94rem/1.6 system-ui;margin:.6rem 0 1rem}
+html[data-theme] .sim-nav a,html[data-theme] .sim-category a{color:var(--link);text-decoration:underline;text-underline-offset:.22em;overflow-wrap:anywhere}
+html[data-theme] .sim-nav details a{display:block;padding:.25rem 0}
+html[data-theme] details.sim-fold,html[data-theme] .sim-category{padding:0;margin:1rem 0;background:var(--surface);border:1px solid var(--line);border-radius:4px}
+html[data-theme] details.sim-fold>summary,html[data-theme] .sim-category summary{font:600 1rem/1.6 system-ui;color:var(--link);background:var(--tint);padding:.65rem .85rem;cursor:pointer;display:list-item}
+html[data-theme] .sim-fold>.experiment{border:none;margin:0}
+html[data-theme] .sim-category a{display:grid;grid-template-columns:40% 1fr;gap:1rem;padding:.64rem 1rem;text-decoration:none;border-top:1px solid var(--line);line-height:1.6}
+html[data-theme] .sim-category a:hover b{text-decoration:underline}
+.sim-category span{color:var(--muted);font-size:.89rem}
+.sim-category[hidden],.sim-category [hidden]{display:none!important}
+.sim-filter{display:flex;gap:.72rem;align-items:center;flex-wrap:wrap;color:var(--muted)}
+html[data-theme] .sim-filter input{background:var(--surface);color:var(--ink);font-size:1rem;border:1px solid var(--line);width:min(21rem,100%);padding:.6rem;margin:.25rem .5rem;border-radius:4px;box-sizing:border-box}
+@media(max-width:620px){html[data-theme] .sim-category a{grid-template-columns:1fr;gap:.15rem}html[data-theme] .sim-filter input{margin:.3rem 0}}
+
+.sim-backlinks{display:flex;flex-wrap:wrap;gap:.28rem 1rem;font-size:.93rem;padding-bottom:.65rem}
+.sim-backlinks a{color:var(--link);text-decoration:underline;text-underline-offset:.22rem}
+html[data-theme] a.sim-resume{display:inline-block;margin:.5rem 0;padding:.34rem .8rem;background:var(--tint);color:var(--link);border-left:3px solid var(--link);font:600 .9rem/1.7 system-ui}
+
+html[data-theme] .sim-filter{gap:1rem}
+html[data-theme] .sim-filter label{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+html[data-theme] .sim-filter label input{margin:0;max-width:100%}
+html[data-theme] .sim-category summary{line-height:1.6}
