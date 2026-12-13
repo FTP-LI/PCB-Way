@@ -1,0 +1,1094 @@
+{
+  "范围": "按公开提交定位。只发布说明、来源与校验值。归档文件按原作者条款查阅。",
+  "原件": {
+    "SparrowFlight/hardware/flight-controller/README.md": {
+      "相对路径": "hardware/flight-controller/README.md",
+      "SHA256": "2eb8e0890889a845c0d42d7b79aa2e364d03d1cc99fd02858df89007856ac048",
+      "字节": 8049,
+      "Git对象": "2c118eb48721b46d4c6531cfd64752acfd83dd53",
+      "来源": "https://github.com/lileetung/SparrowFlight/blob/cf2ccd0670f4630827e3ad017ca45280a8501a91/hardware/flight-controller/README.md",
+      "提交": "cf2ccd0670f4630827e3ad017ca45280a8501a91",
+      "许可核对": "贴片BOM不含全部外购模块。板、固件、机架分用CERN-OHL-S-2.0、GPL-3.0-or-later和CC BY-NC-SA 4.0。仓库能证明作者指定的配对，当前板的校准误差仍需实测。"
+    },
+    "SparrowFlight/hardware/flight-controller/sparrow-fc-v1.0-schematic.pdf": {
+      "相对路径": "hardware/flight-controller/sparrow-fc-v1.0-schematic.pdf",
+      "SHA256": "3172d1875ddc8cca0e136e7f46944cac228e4d58b72aa67349d473779706880e",
+      "字节": 210493,
+      "Git对象": "59fd7de86ae3fd63eb0570ac47e7e09a7403ba5b",
+      "来源": "https://github.com/lileetung/SparrowFlight/blob/cf2ccd0670f4630827e3ad017ca45280a8501a91/hardware/flight-controller/sparrow-fc-v1.0-schematic.pdf",
+      "提交": "cf2ccd0670f4630827e3ad017ca45280a8501a91",
+      "许可核对": "贴片BOM不含全部外购模块。板、固件、机架分用CERN-OHL-S-2.0、GPL-3.0-or-later和CC BY-NC-SA 4.0。仓库能证明作者指定的配对，当前板的校准误差仍需实测。"
+    },
+    "SparrowFlight/hardware/flight-controller/sparrow-fc-v1.0.epro2": {
+      "相对路径": "hardware/flight-controller/sparrow-fc-v1.0.epro2",
+      "SHA256": "bfc5df400903cecb56c67601a0b232a707e52cb097ac3bd29197f502c8cedfd4",
+      "字节": 728860,
+      "Git对象": "abf3fec21415c14165c4ca4154c53a2f2dc990ac",
+      "来源": "https://github.com/lileetung/SparrowFlight/blob/cf2ccd0670f4630827e3ad017ca45280a8501a91/hardware/flight-controller/sparrow-fc-v1.0.epro2",
+      "提交": "cf2ccd0670f4630827e3ad017ca45280a8501a91",
+      "许可核对": "贴片BOM不含全部外购模块。板、固件、机架分用CERN-OHL-S-2.0、GPL-3.0-or-later和CC BY-NC-SA 4.0。仓库能证明作者指定的配对，当前板的校准误差仍需实测。"
+    },
+    "SparrowFlight/hardware/flight-controller/sparrow-fc-v1.0-bom.csv": {
+      "相对路径": "hardware/flight-controller/sparrow-fc-v1.0-bom.csv",
+      "SHA256": "337f7ef24efe003377784729e4cf4e2db37985134555e0324e09c32fe314485a",
+      "字节": 1094,
+      "Git对象": "d19fbbf797882ea429ec1042e09648f2a0f9adc4",
+      "来源": "https://github.com/lileetung/SparrowFlight/blob/cf2ccd0670f4630827e3ad017ca45280a8501a91/hardware/flight-controller/sparrow-fc-v1.0-bom.csv",
+      "提交": "cf2ccd0670f4630827e3ad017ca45280a8501a91",
+      "许可核对": "贴片BOM不含全部外购模块。板、固件、机架分用CERN-OHL-S-2.0、GPL-3.0-or-later和CC BY-NC-SA 4.0。仓库能证明作者指定的配对，当前板的校准误差仍需实测。"
+    },
+    "SparrowFlight/hardware/flight-controller/sparrow-fc-v1.0-cpl.csv": {
+      "相对路径": "hardware/flight-controller/sparrow-fc-v1.0-cpl.csv",
+      "SHA256": "68915add4b47b816fb433c97c07fb1226a8101b04935224a7e0f50646342e0f5",
+      "字节": 1316,
+      "Git对象": "deef9bb17ee3371b8eee2b16d5b6e084fd7f81e6",
+      "来源": "https://github.com/lileetung/SparrowFlight/blob/cf2ccd0670f4630827e3ad017ca45280a8501a91/hardware/flight-controller/sparrow-fc-v1.0-cpl.csv",
+      "提交": "cf2ccd0670f4630827e3ad017ca45280a8501a91",
+      "许可核对": "贴片BOM不含全部外购模块。板、固件、机架分用CERN-OHL-S-2.0、GPL-3.0-or-later和CC BY-NC-SA 4.0。仓库能证明作者指定的配对，当前板的校准误差仍需实测。"
+    },
+    "SparrowFlight/hardware/flight-controller/sparrow-fc-v1.0-gerber.zip": {
+      "相对路径": "hardware/flight-controller/sparrow-fc-v1.0-gerber.zip",
+      "SHA256": "93b01afd5765483abd0e50df967f00f18443187610f4bd2d8b5a1797c1f223a4",
+      "字节": 100895,
+      "Git对象": "7b0f9c33d27f59b033175f470959dd9cc5d5af4e",
+      "来源": "https://github.com/lileetung/SparrowFlight/blob/cf2ccd0670f4630827e3ad017ca45280a8501a91/hardware/flight-controller/sparrow-fc-v1.0-gerber.zip",
+      "提交": "cf2ccd0670f4630827e3ad017ca45280a8501a91",
+      "许可核对": "贴片BOM不含全部外购模块。板、固件、机架分用CERN-OHL-S-2.0、GPL-3.0-or-later和CC BY-NC-SA 4.0。仓库能证明作者指定的配对，当前板的校准误差仍需实测。"
+    },
+    "SparrowFlight/firmware/README.md": {
+      "相对路径": "firmware/README.md",
+      "SHA256": "adc5444de17663a5f7a666325e8ebd843e038481ef16df935243aa25ae976a68",
+      "字节": 48893,
+      "Git对象": "839c9cd5ff8a11f7965ee979a3195cb3291764c3",
+      "来源": "https://github.com/lileetung/SparrowFlight/blob/cf2ccd0670f4630827e3ad017ca45280a8501a91/firmware/README.md",
+      "提交": "cf2ccd0670f4630827e3ad017ca45280a8501a91",
+      "许可核对": "贴片BOM不含全部外购模块。板、固件、机架分用CERN-OHL-S-2.0、GPL-3.0-or-later和CC BY-NC-SA 4.0。仓库能证明作者指定的配对，当前板的校准误差仍需实测。"
+    },
+    "SparrowFlight/firmware/platformio.ini": {
+      "相对路径": "firmware/platformio.ini",
+      "SHA256": "da980cbcf398ee43e08b8ec8f99425bb23d5206e7ba4ea7990b8396edd5d52ed",
+      "字节": 249,
+      "Git对象": "f608215d650e807fe7ab5eff0f41676b4c907ffd",
+      "来源": "https://github.com/lileetung/SparrowFlight/blob/cf2ccd0670f4630827e3ad017ca45280a8501a91/firmware/platformio.ini",
+      "提交": "cf2ccd0670f4630827e3ad017ca45280a8501a91",
+      "许可核对": "贴片BOM不含全部外购模块。板、固件、机架分用CERN-OHL-S-2.0、GPL-3.0-or-later和CC BY-NC-SA 4.0。仓库能证明作者指定的配对，当前板的校准误差仍需实测。"
+    },
+    "SparrowFlight/firmware/src/main.cpp": {
+      "相对路径": "firmware/src/main.cpp",
+      "SHA256": "63c68e332428ba63455cd9a7224c14c39e662d3e5f0b8c7122824dee664d80a7",
+      "字节": 106017,
+      "Git对象": "61ed1ce3f66f22dda1100e8c3f1008ddfe7e6513",
+      "来源": "https://github.com/lileetung/SparrowFlight/blob/cf2ccd0670f4630827e3ad017ca45280a8501a91/firmware/src/main.cpp",
+      "提交": "cf2ccd0670f4630827e3ad017ca45280a8501a91",
+      "许可核对": "贴片BOM不含全部外购模块。板、固件、机架分用CERN-OHL-S-2.0、GPL-3.0-or-later和CC BY-NC-SA 4.0。仓库能证明作者指定的配对，当前板的校准误差仍需实测。"
+    },
+    "SparrowFlight/hardware/frame/sparrow-frame-v1.0.dxf": {
+      "相对路径": "hardware/frame/sparrow-frame-v1.0.dxf",
+      "SHA256": "7cc3b410124d27cd82a19bf13336b50c065f300dd7ffe1cc3cd179a35e3bd845",
+      "字节": 152299,
+      "Git对象": "fea9c77c40b14d8e009dcebe409ec04a4d4cca71",
+      "来源": "https://github.com/lileetung/SparrowFlight/blob/cf2ccd0670f4630827e3ad017ca45280a8501a91/hardware/frame/sparrow-frame-v1.0.dxf",
+      "提交": "cf2ccd0670f4630827e3ad017ca45280a8501a91",
+      "许可核对": "贴片BOM不含全部外购模块。板、固件、机架分用CERN-OHL-S-2.0、GPL-3.0-or-later和CC BY-NC-SA 4.0。仓库能证明作者指定的配对，当前板的校准误差仍需实测。"
+    },
+    "SparrowFlight/LICENSE.md": {
+      "相对路径": "LICENSE.md",
+      "SHA256": "2e9b0429e116caed6fabc63019fbf579f3bffa2010b140680a7254fbb97cdaeb",
+      "字节": 1480,
+      "Git对象": "c2c5862e5e8442dfe3e7b57f282fd5e24e59df5a",
+      "来源": "https://github.com/lileetung/SparrowFlight/blob/cf2ccd0670f4630827e3ad017ca45280a8501a91/LICENSE.md",
+      "提交": "cf2ccd0670f4630827e3ad017ca45280a8501a91",
+      "许可核对": "贴片BOM不含全部外购模块。板、固件、机架分用CERN-OHL-S-2.0、GPL-3.0-or-later和CC BY-NC-SA 4.0。仓库能证明作者指定的配对，当前板的校准误差仍需实测。"
+    },
+    "器件原件/TPS63020.pdf": {
+      "来源": "https://www.ti.com/lit/ds/symlink/tps63020.pdf",
+      "字节": 1855244,
+      "SHA256": "d117773bb7370fd79377bc70ce987eec3469ea5979547a09df52fca5f95b2e69",
+      "许可核对": "资料版权归原发布方。PDF仅在本机归档，在线使用来源链接。"
+    },
+    "器件原件/ESP32-S3.pdf": {
+      "来源": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+      "字节": 1098115,
+      "SHA256": "2d5a7cb7fd559d8d972bd88db32669c0196d23f22d7afaafb0f63d099b589a3f",
+      "许可核对": "资料版权归原发布方。PDF仅在本机归档，在线使用来源链接。"
+    },
+    "LiteWing/hardware/LieWingV2.6.C/LieWingV2.6.C.pdf": {
+      "相对路径": "hardware/LieWingV2.6.C/LieWingV2.6.C.pdf",
+      "SHA256": "a123f103065494565b1b9a514a6a2721eb3254465f468720ef18e061ef606cec",
+      "字节": 446863,
+      "Git对象": "ed8cdfc0b2b821cd1fc6a1d89d03f9f2a827d33d",
+      "来源": "https://github.com/Circuit-Digest/LiteWing/blob/be00f916ec33d5a4a76cdd4e53558e346165428c/hardware/LieWingV2.6.C/LieWingV2.6.C.pdf",
+      "提交": "be00f916ec33d5a4a76cdd4e53558e346165428c",
+      "许可核对": "配置中沿用TARGET_ESP32_S2_DRONE_V1_2的名称。以上核对了三根线，其他外设、实际sdkconfig与出厂映像仍需分别确认。主仓许可为CC BY-NC-SA 4.0，引入代码还要逐文件核对。未把另一版机脚文件算入本板。"
+    },
+    "LiteWing/hardware/LieWingV2.6.C/LieWingV2.6.C.kicad_sch": {
+      "相对路径": "hardware/LieWingV2.6.C/LieWingV2.6.C.kicad_sch",
+      "SHA256": "10d727af83a4a4553094d24beb249e6544e037b4f01f3dab1707727eb2989917",
+      "字节": 453144,
+      "Git对象": "54fdae87f16f6665cc242d9e3249ed106093281a",
+      "来源": "https://github.com/Circuit-Digest/LiteWing/blob/be00f916ec33d5a4a76cdd4e53558e346165428c/hardware/LieWingV2.6.C/LieWingV2.6.C.kicad_sch",
+      "提交": "be00f916ec33d5a4a76cdd4e53558e346165428c",
+      "许可核对": "配置中沿用TARGET_ESP32_S2_DRONE_V1_2的名称。以上核对了三根线，其他外设、实际sdkconfig与出厂映像仍需分别确认。主仓许可为CC BY-NC-SA 4.0，引入代码还要逐文件核对。未把另一版机脚文件算入本板。"
+    },
+    "LiteWing/hardware/LieWingV2.6.C/LieWingV2.6.C.kicad_pcb": {
+      "相对路径": "hardware/LieWingV2.6.C/LieWingV2.6.C.kicad_pcb",
+      "SHA256": "eb8dd22543a2d86750f4c2ed1be222a043ebf4ef6c0f4c224ed6ce4a85b6ef1d",
+      "字节": 1923085,
+      "Git对象": "467407e0f2a0f05c9fab021911da148996acea0c",
+      "来源": "https://github.com/Circuit-Digest/LiteWing/blob/be00f916ec33d5a4a76cdd4e53558e346165428c/hardware/LieWingV2.6.C/LieWingV2.6.C.kicad_pcb",
+      "提交": "be00f916ec33d5a4a76cdd4e53558e346165428c",
+      "许可核对": "配置中沿用TARGET_ESP32_S2_DRONE_V1_2的名称。以上核对了三根线，其他外设、实际sdkconfig与出厂映像仍需分别确认。主仓许可为CC BY-NC-SA 4.0，引入代码还要逐文件核对。未把另一版机脚文件算入本板。"
+    },
+    "LiteWing/hardware/LieWingV2.6.C/production/bom.csv": {
+      "相对路径": "hardware/LieWingV2.6.C/production/bom.csv",
+      "SHA256": "71c887095fe5ab026ef82b1fd678fcfb78d8bbf4c8292fe3ffcbc4d64adad5ad",
+      "字节": 1349,
+      "Git对象": "14ae8c6927effcfa27ba4aafbdbe75c8e6373581",
+      "来源": "https://github.com/Circuit-Digest/LiteWing/blob/be00f916ec33d5a4a76cdd4e53558e346165428c/hardware/LieWingV2.6.C/production/bom.csv",
+      "提交": "be00f916ec33d5a4a76cdd4e53558e346165428c",
+      "许可核对": "配置中沿用TARGET_ESP32_S2_DRONE_V1_2的名称。以上核对了三根线，其他外设、实际sdkconfig与出厂映像仍需分别确认。主仓许可为CC BY-NC-SA 4.0，引入代码还要逐文件核对。未把另一版机脚文件算入本板。"
+    },
+    "LiteWing/hardware/LieWingV2.6.C/production/positions.csv": {
+      "相对路径": "hardware/LieWingV2.6.C/production/positions.csv",
+      "SHA256": "73c46548e6323cd410cdaef7fc3bd4202c21594f26ba11f32c4d2cd2fba09bb1",
+      "字节": 2845,
+      "Git对象": "7443c0d82d50f18a1c93b441a7d1e95136f4a867",
+      "来源": "https://github.com/Circuit-Digest/LiteWing/blob/be00f916ec33d5a4a76cdd4e53558e346165428c/hardware/LieWingV2.6.C/production/positions.csv",
+      "提交": "be00f916ec33d5a4a76cdd4e53558e346165428c",
+      "许可核对": "配置中沿用TARGET_ESP32_S2_DRONE_V1_2的名称。以上核对了三根线，其他外设、实际sdkconfig与出厂映像仍需分别确认。主仓许可为CC BY-NC-SA 4.0，引入代码还要逐文件核对。未把另一版机脚文件算入本板。"
+    },
+    "LiteWing/hardware/LieWingV2.6.C/production/LieWingV2.6.C.zip": {
+      "相对路径": "hardware/LieWingV2.6.C/production/LieWingV2.6.C.zip",
+      "SHA256": "dd8f03c91f203a16bc9be87557b0f8684cac9384df9cfa6aa2b5bee7945c2157",
+      "字节": 362398,
+      "Git对象": "417629b4166d1a395d8641ae5676eaf36da24827",
+      "来源": "https://github.com/Circuit-Digest/LiteWing/blob/be00f916ec33d5a4a76cdd4e53558e346165428c/hardware/LieWingV2.6.C/production/LieWingV2.6.C.zip",
+      "提交": "be00f916ec33d5a4a76cdd4e53558e346165428c",
+      "许可核对": "配置中沿用TARGET_ESP32_S2_DRONE_V1_2的名称。以上核对了三根线，其他外设、实际sdkconfig与出厂映像仍需分别确认。主仓许可为CC BY-NC-SA 4.0，引入代码还要逐文件核对。未把另一版机脚文件算入本板。"
+    },
+    "LiteWing/main/Kconfig.projbuild": {
+      "相对路径": "main/Kconfig.projbuild",
+      "SHA256": "3ddfd5d6926466bd667d76c812da69b4c6c69972477024bc3dc8ff78f2c6cfec",
+      "字节": 12243,
+      "Git对象": "bdc498dcb6bf178f28f71903c30ba1cfc3e567da",
+      "来源": "https://github.com/Circuit-Digest/LiteWing/blob/be00f916ec33d5a4a76cdd4e53558e346165428c/main/Kconfig.projbuild",
+      "提交": "be00f916ec33d5a4a76cdd4e53558e346165428c",
+      "许可核对": "配置中沿用TARGET_ESP32_S2_DRONE_V1_2的名称。以上核对了三根线，其他外设、实际sdkconfig与出厂映像仍需分别确认。主仓许可为CC BY-NC-SA 4.0，引入代码还要逐文件核对。未把另一版机脚文件算入本板。"
+    },
+    "LiteWing/components/drivers/i2c_bus/i2c_drv.c": {
+      "相对路径": "components/drivers/i2c_bus/i2c_drv.c",
+      "SHA256": "04c39badf6b7ec8cce3fc42bbd318452da68c615428e93993d0881c70fe55bb5",
+      "字节": 3561,
+      "Git对象": "ad49b0069410eeb688473f2757e5c73ddfa4aac5",
+      "来源": "https://github.com/Circuit-Digest/LiteWing/blob/be00f916ec33d5a4a76cdd4e53558e346165428c/components/drivers/i2c_bus/i2c_drv.c",
+      "提交": "be00f916ec33d5a4a76cdd4e53558e346165428c",
+      "许可核对": "配置中沿用TARGET_ESP32_S2_DRONE_V1_2的名称。以上核对了三根线，其他外设、实际sdkconfig与出厂映像仍需分别确认。主仓许可为CC BY-NC-SA 4.0，引入代码还要逐文件核对。未把另一版机脚文件算入本板。"
+    },
+    "LiteWing/components/core/crazyflie/hal/src/sensors_mpu6050_hm5883L_ms5611.c": {
+      "相对路径": "components/core/crazyflie/hal/src/sensors_mpu6050_hm5883L_ms5611.c",
+      "SHA256": "ce114232076398e31d7d1176ed1f9b91ee949b9425ba184382be38797dd19fdd",
+      "字节": 35562,
+      "Git对象": "ff9258bc7c82b40466973e89bbca8e2f7f2f3357",
+      "来源": "https://github.com/Circuit-Digest/LiteWing/blob/be00f916ec33d5a4a76cdd4e53558e346165428c/components/core/crazyflie/hal/src/sensors_mpu6050_hm5883L_ms5611.c",
+      "提交": "be00f916ec33d5a4a76cdd4e53558e346165428c",
+      "许可核对": "配置中沿用TARGET_ESP32_S2_DRONE_V1_2的名称。以上核对了三根线，其他外设、实际sdkconfig与出厂映像仍需分别确认。主仓许可为CC BY-NC-SA 4.0，引入代码还要逐文件核对。未把另一版机脚文件算入本板。"
+    },
+    "esp-drone/hardware/datasheet/mpu6050/PS-MPU-6000A-00v3.4.pdf": {
+      "相对路径": "hardware/datasheet/mpu6050/PS-MPU-6000A-00v3.4.pdf",
+      "SHA256": "a4fdf69590b8cbab1cf0a5bcd359327b0ac022061fb233855aff2e191e7e3584",
+      "字节": 1637351,
+      "Git对象": "8e5ac97e62f3b45d53485f8409adf6ac77628467",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/hardware/datasheet/mpu6050/PS-MPU-6000A-00v3.4.pdf",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "配置中沿用TARGET_ESP32_S2_DRONE_V1_2的名称。以上核对了三根线，其他外设、实际sdkconfig与出厂映像仍需分别确认。主仓许可为CC BY-NC-SA 4.0，引入代码还要逐文件核对。未把另一版机脚文件算入本板。"
+    },
+    "esp-drone/hardware/datasheet/mpu6050/RM-MPU-6000A.pdf": {
+      "相对路径": "hardware/datasheet/mpu6050/RM-MPU-6000A.pdf",
+      "SHA256": "5d1707435e3d475b04a4fe23fb1ad490140064f98d1db4e9922b004db62e6255",
+      "字节": 846910,
+      "Git对象": "428baca827f2897f35ce9f8d298aab28baa8fac0",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/hardware/datasheet/mpu6050/RM-MPU-6000A.pdf",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "配置中沿用TARGET_ESP32_S2_DRONE_V1_2的名称。以上核对了三根线，其他外设、实际sdkconfig与出厂映像仍需分别确认。主仓许可为CC BY-NC-SA 4.0，引入代码还要逐文件核对。未把另一版机脚文件算入本板。"
+    },
+    "器件原件/ESP32-S3-WROOM-1.pdf": {
+      "来源": "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "字节": 1280501,
+      "SHA256": "27d71971da07c280c6068d08c74720d1a25b8f20cf8494dc1765bdd28d40d435",
+      "许可核对": "资料版权归原发布方。PDF仅在本机归档，在线使用来源链接。"
+    },
+    "esp-drone/hardware/ESP32_S2_Drone_V1_2/SCH_Mainboard_ESP32_S2_Drone_V1_2.pdf": {
+      "相对路径": "hardware/ESP32_S2_Drone_V1_2/SCH_Mainboard_ESP32_S2_Drone_V1_2.pdf",
+      "SHA256": "156016c920b82d1e712e9c8b4ca8d08e19d9846415c567dc4961eef1527bc9d6",
+      "字节": 583749,
+      "Git对象": "f4faa2764eccddeb2986c533c228d6d4ecde56b7",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/hardware/ESP32_S2_Drone_V1_2/SCH_Mainboard_ESP32_S2_Drone_V1_2.pdf",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/hardware/ESP32_S2_Drone_V1_2/PCB_Mainboard_ESP32_S2_Drone_V1_2.pdf": {
+      "相对路径": "hardware/ESP32_S2_Drone_V1_2/PCB_Mainboard_ESP32_S2_Drone_V1_2.pdf",
+      "SHA256": "2538de53c0535f0aec13bcf69b20ded74792ca3ff0d846bbc47be39d1f9625e5",
+      "字节": 2155921,
+      "Git对象": "78291542c565e382a3bfa33ef2e6e9cddb70d6ea",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/hardware/ESP32_S2_Drone_V1_2/PCB_Mainboard_ESP32_S2_Drone_V1_2.pdf",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/hardware/ESP32_S2_Drone_V1_2/src/SCH_Mainboard_ESP32_S2_Drone_V1_2.DSN": {
+      "相对路径": "hardware/ESP32_S2_Drone_V1_2/src/SCH_Mainboard_ESP32_S2_Drone_V1_2.DSN",
+      "SHA256": "a94a3b347b7fc344bbe4f410350a446834e4fe491641bae665c84b3de907f203",
+      "字节": 413696,
+      "Git对象": "7abafb52e265ff95d3f376af2446be8c8d5c31b6",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/hardware/ESP32_S2_Drone_V1_2/src/SCH_Mainboard_ESP32_S2_Drone_V1_2.DSN",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/hardware/ESP32_S2_Drone_V1_2/src/PCB_Mainboard_ESP32_S2_Drone_V1_2.pcb": {
+      "相对路径": "hardware/ESP32_S2_Drone_V1_2/src/PCB_Mainboard_ESP32_S2_Drone_V1_2.pcb",
+      "SHA256": "db15a1a2cb0171880888c03fa76591dbf4159462b95c9ca31d9ad6a6d582c135",
+      "字节": 1195499,
+      "Git对象": "166b6e163cd828605474cba54f99e577f24d050a",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/hardware/ESP32_S2_Drone_V1_2/src/PCB_Mainboard_ESP32_S2_Drone_V1_2.pcb",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/hardware/ESP32_S2_Drone_V1_2/Bom/BOM(0.2)_ESP32-S2-Drone_V1.2_20200512.xlsx": {
+      "相对路径": "hardware/ESP32_S2_Drone_V1_2/Bom/BOM(0.2)_ESP32-S2-Drone_V1.2_20200512.xlsx",
+      "SHA256": "239d9d998d1c7776f5ae5eb0cce56c102317a470c6b878b42e258eea7c0a5b1c",
+      "字节": 16665,
+      "Git对象": "de29accd43475b7e30aaebdbddbee89f000d5907",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/hardware/ESP32_S2_Drone_V1_2/Bom/BOM%280.2%29_ESP32-S2-Drone_V1.2_20200512.xlsx",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/hardware/ESP32_S2_Drone_V1_2/src/Gerber_Mainboard_ESP32_S2_Drone_V1_2.zip": {
+      "相对路径": "hardware/ESP32_S2_Drone_V1_2/src/Gerber_Mainboard_ESP32_S2_Drone_V1_2.zip",
+      "SHA256": "488c347fd74e0830fe05457fceef546024e147233f5ca48bf8b2a5aee31975f4",
+      "字节": 289621,
+      "Git对象": "f0cf69ca177c18b1d5c1273796920343af1c9725",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/hardware/ESP32_S2_Drone_V1_2/src/Gerber_Mainboard_ESP32_S2_Drone_V1_2.zip",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/hardware/ESP32_S2_Drone_Flow_Deck/SCH_ESP32_S2_Drone_Flow_Deck_V1.1.pdf": {
+      "相对路径": "hardware/ESP32_S2_Drone_Flow_Deck/SCH_ESP32_S2_Drone_Flow_Deck_V1.1.pdf",
+      "SHA256": "f2a7aa59b08427fdceb955d2a56f3947066c625c1e84c18a18000bf0eba452fb",
+      "字节": 231745,
+      "Git对象": "ce86646044c895ffe61848cc38cf6b7d88fb8f5b",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/hardware/ESP32_S2_Drone_Flow_Deck/SCH_ESP32_S2_Drone_Flow_Deck_V1.1.pdf",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/hardware/ESP32_S2_Drone_Flow_Deck/Bom/BOM_200616.xlsx": {
+      "相对路径": "hardware/ESP32_S2_Drone_Flow_Deck/Bom/BOM_200616.xlsx",
+      "SHA256": "bed59d3d0914ecdb12c5dd54da22432c9f67758e08b7f52211335d1f4552f151",
+      "字节": 11460,
+      "Git对象": "a2065a877e20955cca8f1278213e835be919d321",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/hardware/ESP32_S2_Drone_Flow_Deck/Bom/BOM_200616.xlsx",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/hardware/ESP32_S2_Drone_Flow_Deck/src/PCB_ESP32_S2_Drone_Flow_Deck_V1.1.pcb": {
+      "相对路径": "hardware/ESP32_S2_Drone_Flow_Deck/src/PCB_ESP32_S2_Drone_Flow_Deck_V1.1.pcb",
+      "SHA256": "c938069e00f5b66e596de1fc2567c1f4a308d0c35ef35dca31de21e3b6d04bb1",
+      "字节": 494915,
+      "Git对象": "8befaa822aacb3315c1289016e9a54fdee6b5b26",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/hardware/ESP32_S2_Drone_Flow_Deck/src/PCB_ESP32_S2_Drone_Flow_Deck_V1.1.pcb",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/main/Kconfig.projbuild": {
+      "相对路径": "main/Kconfig.projbuild",
+      "SHA256": "65117c64d8882b8a31480811e219d77ce4d1f3ee776747f658a89bd17b99d3bc",
+      "字节": 15525,
+      "Git对象": "a7f467361ac6a73370becb425398dbb539c323c8",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/main/Kconfig.projbuild",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/components/core/crazyflie/hal/src/sensors_mpu6050_hm5883L_ms5611.c": {
+      "相对路径": "components/core/crazyflie/hal/src/sensors_mpu6050_hm5883L_ms5611.c",
+      "SHA256": "52f4988b71a9a7f9319fc52fa9eec2498473b924f6c182790cb5519a2295f08e",
+      "字节": 35750,
+      "Git对象": "92516489d1c2ca4fc64c7892ec3040e10aa5ff91",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/components/core/crazyflie/hal/src/sensors_mpu6050_hm5883L_ms5611.c",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/components/drivers/spi_devices/pmw3901/flowdeck_v1v2.c": {
+      "相对路径": "components/drivers/spi_devices/pmw3901/flowdeck_v1v2.c",
+      "SHA256": "50d53a7a216322713c14b94f785d6cf05c0ff27a772bdc5bd6d145086c7a911a",
+      "字节": 7620,
+      "Git对象": "917304ed082269589c4daa281609e0b5c6fc10b1",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/components/drivers/spi_devices/pmw3901/flowdeck_v1v2.c",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/docs/hardware-validation-esp32s2-2026-08-10.md": {
+      "相对路径": "docs/hardware-validation-esp32s2-2026-08-10.md",
+      "SHA256": "de517e60c8c2c3eff517ec5e9fe3804eb5af1804fe8b7a030dc40d4f2cf28474",
+      "字节": 4894,
+      "Git对象": "78b653f5461d6ae2762973aa89d166e95dbdd6bc",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/docs/hardware-validation-esp32s2-2026-08-10.md",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/hardware/datasheet/pmw3901/POT0189-PMW3901MB-TXQT-DS-R1.10-200617.pdf": {
+      "相对路径": "hardware/datasheet/pmw3901/POT0189-PMW3901MB-TXQT-DS-R1.10-200617.pdf",
+      "SHA256": "3d42c38ffc950b514a5b060a81a45ef83405186c98718eea2e8f294d92006f9d",
+      "字节": 2812725,
+      "Git对象": "fb825877197d669ac8e218b2042e45199b9638b1",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/hardware/datasheet/pmw3901/POT0189-PMW3901MB-TXQT-DS-R1.10-200617.pdf",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "esp-drone/hardware/ESP32_S2_Drone_Flow_Deck/src/Gerber_ESP32_S2_Drone_Flow_Deck.zip": {
+      "相对路径": "hardware/ESP32_S2_Drone_Flow_Deck/src/Gerber_ESP32_S2_Drone_Flow_Deck.zip",
+      "SHA256": "267b0682f68af9494dfa98f9fbe6bb4849cabc0c8a94af08f452ea73e3bb97fe",
+      "字节": 273165,
+      "Git对象": "309806934ad6da5122d3cb144662f626d4ac760a",
+      "来源": "https://github.com/espressif/esp-drone/blob/9d5a4f85199ea056f40472b2248e10dcb6988b5c/hardware/ESP32_S2_Drone_Flow_Deck/src/Gerber_ESP32_S2_Drone_Flow_Deck.zip",
+      "提交": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "许可核对": "作者2026年8月10日的记录对应acc3d61，早于本次检出的提交。该台架电路的MPU6050事务超时，记录覆盖故障处理，未覆盖完整采样和飞行。仓库根许可为GPL第3版，配套文件按各自声明查阅。"
+    },
+    "器件原件/ESP32-S2-WROVER.pdf": {
+      "来源": "https://www.espressif.com/sites/default/files/documentation/esp32-s2-wrover_esp32-s2-wrover-i_datasheet_en.pdf",
+      "字节": 1219615,
+      "SHA256": "1d09a3001192c1be579c5353aac97d2ed20690fa99f3fd9f93980dc35e631f8b",
+      "许可核对": "资料版权归原发布方。PDF仅在本机归档，在线使用来源链接。"
+    },
+    "器件原件/VL53L1X.pdf": {
+      "来源": "https://www.pololu.com/file/0J1506/vl53l1x.pdf",
+      "字节": 1104836,
+      "SHA256": "96d426f9721d069098ee8818247225475df7c01368e319d2d04ffee5c3b14a1c",
+      "许可核对": "资料版权归原发布方。PDF仅在本机归档，在线使用来源链接。"
+    },
+    "micromouse/electronics/exports/algernon-v1.1.0-schematic.pdf": {
+      "相对路径": "electronics/exports/algernon-v1.1.0-schematic.pdf",
+      "SHA256": "898ecf1b3780f2738bb5000f0b67ac51ace9d8c0f14305d2e5937eecd2b20789",
+      "字节": 235969,
+      "Git对象": "dccbf6b6549c153b6f0e9fa8e3c159839f32e3b3",
+      "来源": "https://github.com/opatiny/micromouse/blob/fb04095df41c44db38a729673562b44b7b800f69/electronics/exports/algernon-v1.1.0-schematic.pdf",
+      "提交": "fb04095df41c44db38a729673562b44b7b800f69",
+      "许可核对": "仓库中的装配BOM和制造包标1.0.0，固件默认1.1.0。第1页原理图有两个版本，不应用旧清单批准新版采购。硬件为CERN-OHL-P-2.0，ms-software为MIT。两仓分别固定提交，未核到成套发布映像。"
+    },
+    "micromouse/electronics/exports/algernon-v1.0.0-schematic.pdf": {
+      "相对路径": "electronics/exports/algernon-v1.0.0-schematic.pdf",
+      "SHA256": "60bd4e5a779329ac4484c28f24703ba05f694d405bf94867403251a52673c0f2",
+      "字节": 202906,
+      "Git对象": "2397bebd6d23495c07114c907ea119815d867934",
+      "来源": "https://github.com/opatiny/micromouse/blob/fb04095df41c44db38a729673562b44b7b800f69/electronics/exports/algernon-v1.0.0-schematic.pdf",
+      "提交": "fb04095df41c44db38a729673562b44b7b800f69",
+      "许可核对": "仓库中的装配BOM和制造包标1.0.0，固件默认1.1.0。第1页原理图有两个版本，不应用旧清单批准新版采购。硬件为CERN-OHL-P-2.0，ms-software为MIT。两仓分别固定提交，未核到成套发布映像。"
+    },
+    "micromouse/electronics/ms-pcb.kicad_pcb": {
+      "相对路径": "electronics/ms-pcb.kicad_pcb",
+      "SHA256": "86a24c7bf0fcaf8cc629dc1bb93d83662c7a1dddabfa649cb1b82cc145f59c25",
+      "字节": 829430,
+      "Git对象": "47cebb32770e2403c31be667977c9b23edce74d4",
+      "来源": "https://github.com/opatiny/micromouse/blob/fb04095df41c44db38a729673562b44b7b800f69/electronics/ms-pcb.kicad_pcb",
+      "提交": "fb04095df41c44db38a729673562b44b7b800f69",
+      "许可核对": "仓库中的装配BOM和制造包标1.0.0，固件默认1.1.0。第1页原理图有两个版本，不应用旧清单批准新版采购。硬件为CERN-OHL-P-2.0，ms-software为MIT。两仓分别固定提交，未核到成套发布映像。"
+    },
+    "micromouse/electronics/exports/algernon-v1.0.0-bom.csv": {
+      "相对路径": "electronics/exports/algernon-v1.0.0-bom.csv",
+      "SHA256": "31068359324fa6ef82bd08abfa072dd2d86108ab1dc88c616a896d62dc6783c5",
+      "字节": 1823,
+      "Git对象": "62bd78d078ae8e617723b645a1474448df6a9b8c",
+      "来源": "https://github.com/opatiny/micromouse/blob/fb04095df41c44db38a729673562b44b7b800f69/electronics/exports/algernon-v1.0.0-bom.csv",
+      "提交": "fb04095df41c44db38a729673562b44b7b800f69",
+      "许可核对": "仓库中的装配BOM和制造包标1.0.0，固件默认1.1.0。第1页原理图有两个版本，不应用旧清单批准新版采购。硬件为CERN-OHL-P-2.0，ms-software为MIT。两仓分别固定提交，未核到成套发布映像。"
+    },
+    "micromouse/README.md": {
+      "相对路径": "README.md",
+      "SHA256": "36709b731b2f8536661a419de770d1c0b5570e06e47c56f86fb42780d6e5d2aa",
+      "字节": 3611,
+      "Git对象": "5484f2753339cd0f598001d08a88ca758ffd20d0",
+      "来源": "https://github.com/opatiny/micromouse/blob/fb04095df41c44db38a729673562b44b7b800f69/README.md",
+      "提交": "fb04095df41c44db38a729673562b44b7b800f69",
+      "许可核对": "仓库中的装配BOM和制造包标1.0.0，固件默认1.1.0。第1页原理图有两个版本，不应用旧清单批准新版采购。硬件为CERN-OHL-P-2.0，ms-software为MIT。两仓分别固定提交，未核到成套发布映像。"
+    },
+    "ms-software/lib/customUtilities/pinMapping.h": {
+      "相对路径": "lib/customUtilities/pinMapping.h",
+      "SHA256": "325fc49062a30f617d46deb01bbd2613cbb6735d46a48e2d632e58f4c1f382b7",
+      "字节": 2260,
+      "Git对象": "16edcee62aa9998c3ea1970de96856eb09c2f1b0",
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/lib/customUtilities/pinMapping.h",
+      "提交": "4da90e946616bc87b06d559f2ea4575889b5cea0",
+      "许可核对": "仓库中的装配BOM和制造包标1.0.0，固件默认1.1.0。第1页原理图有两个版本，不应用旧清单批准新版采购。硬件为CERN-OHL-P-2.0，ms-software为MIT。两仓分别固定提交，未核到成套发布映像。"
+    },
+    "ms-software/src/tasks/taskVl53L1X.h": {
+      "相对路径": "src/tasks/taskVl53L1X.h",
+      "SHA256": "11651ffcb639cb9d3ed3b81426dee6a4d6619d0552a39bfdbdde35315897506c",
+      "字节": 885,
+      "Git对象": "03fdec0934b596d02d59bc97680746006de93cba",
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskVl53L1X.h",
+      "提交": "4da90e946616bc87b06d559f2ea4575889b5cea0",
+      "许可核对": "仓库中的装配BOM和制造包标1.0.0，固件默认1.1.0。第1页原理图有两个版本，不应用旧清单批准新版采购。硬件为CERN-OHL-P-2.0，ms-software为MIT。两仓分别固定提交，未核到成套发布映像。"
+    },
+    "ms-software/src/tasks/taskVL53L1X.cpp": {
+      "相对路径": "src/tasks/taskVL53L1X.cpp",
+      "SHA256": "eeb624295923857798fdc370319555a37c4df924e0ff47d1f78b31317878b282",
+      "字节": 4920,
+      "Git对象": "916adf2c93c7af5090f8f250123b1c0b4529b854",
+      "来源": "https://github.com/opatiny/ms-software/blob/4da90e946616bc87b06d559f2ea4575889b5cea0/src/tasks/taskVL53L1X.cpp",
+      "提交": "4da90e946616bc87b06d559f2ea4575889b5cea0",
+      "许可核对": "仓库中的装配BOM和制造包标1.0.0，固件默认1.1.0。第1页原理图有两个版本，不应用旧清单批准新版采购。硬件为CERN-OHL-P-2.0，ms-software为MIT。两仓分别固定提交，未核到成套发布映像。"
+    },
+    "Micro-Wheeled_leg-Robot/README_CN.md": {
+      "相对路径": "README_CN.md",
+      "SHA256": "207f72355b449a7cb0bddb633e9836f3cf8c7fb5b1b4602a2aa5e58d557a62ed",
+      "字节": 3842,
+      "Git对象": "4e64b9264ce1d79fbd8a174b17d3acf90a1c1c6d",
+      "来源": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot/blob/19a012ec8ee8b4f981aab887409a64b8dff37725/README_CN.md",
+      "提交": "19a012ec8ee8b4f981aab887409a64b8dff37725",
+      "许可核对": "主控、编码器和舵机调试板有独立原理图与PCB源文件。IMU目录只有PCB源、BOM和Gerber，未见独立原理图。当前提交未见总许可文件，适合本机对读，公开引用保留作者链接。"
+    },
+    "Micro-Wheeled_leg-Robot/2.Hardware/1.ControllerPCB/Schematic.pdf": {
+      "相对路径": "2.Hardware/1.ControllerPCB/Schematic.pdf",
+      "SHA256": "8b2dd0c6a4c77becd80d9e12b8705cdd3742661d82d86a7f79dd112ea2405fb5",
+      "字节": 407566,
+      "Git对象": "350754bdbd59261b18bb0180d31351e2497a1b9a",
+      "来源": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot/blob/19a012ec8ee8b4f981aab887409a64b8dff37725/2.Hardware/1.ControllerPCB/Schematic.pdf",
+      "提交": "19a012ec8ee8b4f981aab887409a64b8dff37725",
+      "许可核对": "主控、编码器和舵机调试板有独立原理图与PCB源文件。IMU目录只有PCB源、BOM和Gerber，未见独立原理图。当前提交未见总许可文件，适合本机对读，公开引用保留作者链接。"
+    },
+    "Micro-Wheeled_leg-Robot/2.Hardware/1.ControllerPCB/SourceFile/PCB_WLRobot.json": {
+      "相对路径": "2.Hardware/1.ControllerPCB/SourceFile/PCB_WLRobot.json",
+      "SHA256": "7c85cd10aed26c92ad5486c9ddeeed8dba7c6209cd891cfd1f0b96fdf86ea848",
+      "字节": 1070973,
+      "Git对象": "e0aca7419b7742f6307e4b25a4c1dc9329ef9381",
+      "来源": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot/blob/19a012ec8ee8b4f981aab887409a64b8dff37725/2.Hardware/1.ControllerPCB/SourceFile/PCB_WLRobot.json",
+      "提交": "19a012ec8ee8b4f981aab887409a64b8dff37725",
+      "许可核对": "主控、编码器和舵机调试板有独立原理图与PCB源文件。IMU目录只有PCB源、BOM和Gerber，未见独立原理图。当前提交未见总许可文件，适合本机对读，公开引用保留作者链接。"
+    },
+    "Micro-Wheeled_leg-Robot/2.Hardware/1.ControllerPCB/BOM_PCB_Controller.csv": {
+      "相对路径": "2.Hardware/1.ControllerPCB/BOM_PCB_Controller.csv",
+      "SHA256": "c21c5fa1bd82a98d5abbc7b345ec28604e18697b353efacaf1124bf3c87d669e",
+      "字节": 5458,
+      "Git对象": "0be859d047d81a05e18e0ccb3baab8a313b914f2",
+      "来源": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot/blob/19a012ec8ee8b4f981aab887409a64b8dff37725/2.Hardware/1.ControllerPCB/BOM_PCB_Controller.csv",
+      "提交": "19a012ec8ee8b4f981aab887409a64b8dff37725",
+      "许可核对": "主控、编码器和舵机调试板有独立原理图与PCB源文件。IMU目录只有PCB源、BOM和Gerber，未见独立原理图。当前提交未见总许可文件，适合本机对读，公开引用保留作者链接。"
+    },
+    "Micro-Wheeled_leg-Robot/2.Hardware/2.EncoderPCB/Schematic.pdf": {
+      "相对路径": "2.Hardware/2.EncoderPCB/Schematic.pdf",
+      "SHA256": "973436cc73d2f08eff5ee74b777123c419db06a37e6aa707161aab7c0b138bc1",
+      "字节": 25699,
+      "Git对象": "18a90a80dc8fa8b49038ae979c70eb09c41ce923",
+      "来源": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot/blob/19a012ec8ee8b4f981aab887409a64b8dff37725/2.Hardware/2.EncoderPCB/Schematic.pdf",
+      "提交": "19a012ec8ee8b4f981aab887409a64b8dff37725",
+      "许可核对": "主控、编码器和舵机调试板有独立原理图与PCB源文件。IMU目录只有PCB源、BOM和Gerber，未见独立原理图。当前提交未见总许可文件，适合本机对读，公开引用保留作者链接。"
+    },
+    "Micro-Wheeled_leg-Robot/2.Hardware/2.EncoderPCB/BOM_PCB_Encoder.csv": {
+      "相对路径": "2.Hardware/2.EncoderPCB/BOM_PCB_Encoder.csv",
+      "SHA256": "15de30857373ddd83b9e5797bb7ca9b8137f24194bf2ce83cd0fa735cc85b6a7",
+      "字节": 522,
+      "Git对象": "11f577f1d598fec453392c5fe69fcf229ecf7e54",
+      "来源": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot/blob/19a012ec8ee8b4f981aab887409a64b8dff37725/2.Hardware/2.EncoderPCB/BOM_PCB_Encoder.csv",
+      "提交": "19a012ec8ee8b4f981aab887409a64b8dff37725",
+      "许可核对": "主控、编码器和舵机调试板有独立原理图与PCB源文件。IMU目录只有PCB源、BOM和Gerber，未见独立原理图。当前提交未见总许可文件，适合本机对读，公开引用保留作者链接。"
+    },
+    "Micro-Wheeled_leg-Robot/2.Hardware/3.IMUPCB/SourceFile/PCB_IMU_Board.json": {
+      "相对路径": "2.Hardware/3.IMUPCB/SourceFile/PCB_IMU_Board.json",
+      "SHA256": "f319eec4259f9c759818197d260dcadf1c1372ab9ff4c0b5a4e9411315083587",
+      "字节": 35375,
+      "Git对象": "2745654c567fde3568e849be58e867a20ed595d2",
+      "来源": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot/blob/19a012ec8ee8b4f981aab887409a64b8dff37725/2.Hardware/3.IMUPCB/SourceFile/PCB_IMU_Board.json",
+      "提交": "19a012ec8ee8b4f981aab887409a64b8dff37725",
+      "许可核对": "主控、编码器和舵机调试板有独立原理图与PCB源文件。IMU目录只有PCB源、BOM和Gerber，未见独立原理图。当前提交未见总许可文件，适合本机对读，公开引用保留作者链接。"
+    },
+    "Micro-Wheeled_leg-Robot/3.Software/wl_pro_robot/wl_pro_robot.ino": {
+      "相对路径": "3.Software/wl_pro_robot/wl_pro_robot.ino",
+      "SHA256": "488220b83a18ada2d5ad9b461c7dfd1c5c114c335f4ddcf37cd9c23d9f9b2787",
+      "字节": 17148,
+      "Git对象": "859e336b7e82b6ab84714ca41d1534407a79620a",
+      "来源": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot/blob/19a012ec8ee8b4f981aab887409a64b8dff37725/3.Software/wl_pro_robot/wl_pro_robot.ino",
+      "提交": "19a012ec8ee8b4f981aab887409a64b8dff37725",
+      "许可核对": "主控、编码器和舵机调试板有独立原理图与PCB源文件。IMU目录只有PCB源、BOM和Gerber，未见独立原理图。当前提交未见总许可文件，适合本机对读，公开引用保留作者链接。"
+    },
+    "Micro-Wheeled_leg-Robot/3.Software/libraries/Simple_FOC.zip": {
+      "相对路径": "3.Software/libraries/Simple_FOC.zip",
+      "SHA256": "a5f9e49023e328afb33247566a4188bbce3fb25189523176b3bc82444f7626b6",
+      "字节": 514758,
+      "Git对象": "6111efd404ae5fa12e747fa872dc4e0893158dbc",
+      "来源": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot/blob/19a012ec8ee8b4f981aab887409a64b8dff37725/3.Software/libraries/Simple_FOC.zip",
+      "提交": "19a012ec8ee8b4f981aab887409a64b8dff37725",
+      "许可核对": "主控、编码器和舵机调试板有独立原理图与PCB源文件。IMU目录只有PCB源、BOM和Gerber，未见独立原理图。当前提交未见总许可文件，适合本机对读，公开引用保留作者链接。"
+    },
+    "Micro-Wheeled_leg-Robot/1.RobotModel/Parts-Purchased/BOM.xlsx": {
+      "相对路径": "1.RobotModel/Parts-Purchased/BOM.xlsx",
+      "SHA256": "d1a097a419e45f9bbb2de37c2fb759585bd311c857404081b483824eb758627f",
+      "字节": 13795,
+      "Git对象": "accdb3346f1d610213cedab9d306bc859d293654",
+      "来源": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot/blob/19a012ec8ee8b4f981aab887409a64b8dff37725/1.RobotModel/Parts-Purchased/BOM.xlsx",
+      "提交": "19a012ec8ee8b4f981aab887409a64b8dff37725",
+      "许可核对": "主控、编码器和舵机调试板有独立原理图与PCB源文件。IMU目录只有PCB源、BOM和Gerber，未见独立原理图。当前提交未见总许可文件，适合本机对读，公开引用保留作者链接。"
+    },
+    "Micro-Wheeled_leg-Robot/2.Hardware/2.EncoderPCB/SourceFile/PCB_Encoder.json": {
+      "相对路径": "2.Hardware/2.EncoderPCB/SourceFile/PCB_Encoder.json",
+      "SHA256": "72be15effe033918f44908caf6efe2979d99654872c86dcf06c9c23931875db0",
+      "字节": 67618,
+      "Git对象": "b0b514d9d987c3f83b4433fbbe8a7945e69efd5a",
+      "来源": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot/blob/19a012ec8ee8b4f981aab887409a64b8dff37725/2.Hardware/2.EncoderPCB/SourceFile/PCB_Encoder.json",
+      "提交": "19a012ec8ee8b4f981aab887409a64b8dff37725",
+      "许可核对": "主控、编码器和舵机调试板有独立原理图与PCB源文件。IMU目录只有PCB源、BOM和Gerber，未见独立原理图。当前提交未见总许可文件，适合本机对读，公开引用保留作者链接。"
+    },
+    "Micro-Wheeled_leg-Robot/2.Hardware/1.ControllerPCB/SourceFile/SCH_WLRobot.json": {
+      "相对路径": "2.Hardware/1.ControllerPCB/SourceFile/SCH_WLRobot.json",
+      "SHA256": "4783dd94f4065099f76a7fd80b3f44df7756b64279d40875bc2f06cf0a622f2d",
+      "字节": 536848,
+      "Git对象": "4d2cbe210f0c19b174a23a7b5292f5e3374f7d47",
+      "来源": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot/blob/19a012ec8ee8b4f981aab887409a64b8dff37725/2.Hardware/1.ControllerPCB/SourceFile/SCH_WLRobot.json",
+      "提交": "19a012ec8ee8b4f981aab887409a64b8dff37725",
+      "许可核对": "主控、编码器和舵机调试板有独立原理图与PCB源文件。IMU目录只有PCB源、BOM和Gerber，未见独立原理图。当前提交未见总许可文件，适合本机对读，公开引用保留作者链接。"
+    },
+    "器件原件/L6234.pdf": {
+      "来源": "https://media.digikey.com/PDF/Data%20Sheets/ST%20Microelectronics%20PDFS/L6234.pdf",
+      "字节": 478661,
+      "SHA256": "fdad7ee7dbdd3388c916cb8fd66c59e026f1a7cc078699745e58b929b73f3e83",
+      "许可核对": "资料版权归原发布方。PDF仅在本机归档，在线使用来源链接。"
+    },
+    "器件原件/ESP32-WROOM-32.pdf": {
+      "来源": "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf",
+      "字节": 619353,
+      "SHA256": "fe7dced2f6077f983dcd7df0e72b6f6c8b7b77fd6de2ff1a0efceffe3fd1e1fa",
+      "许可核对": "资料版权归原发布方。PDF仅在本机归档，在线使用来源链接。"
+    },
+    "器件原件/AS5600简介.pdf": {
+      "来源": "https://look.ams-osram.com/m/3ac60b27c91075b5/original/AS5600-FS000133-2-00.pdf",
+      "字节": 1639502,
+      "SHA256": "2ebecdbf98e03ffdaf8e751beec529649e57386510a66f14a9f85b3bd2ba64ef",
+      "许可核对": "资料版权归原发布方。PDF仅在本机归档，在线使用来源链接。"
+    },
+    "open_robot_actuator_hardware/mechanics/quadruped_robot_12dof_v1/README.md": {
+      "相对路径": "mechanics/quadruped_robot_12dof_v1/README.md",
+      "SHA256": "bbc4582c53fc18511f41f2264dc9805c4056dd88925032bfd3ef88d6b8680776",
+      "字节": 23567,
+      "Git对象": "cca35363da27d030753efd8af58b5fde8581adc4",
+      "来源": "https://github.com/open-dynamic-robot-initiative/open_robot_actuator_hardware/blob/66af1522b4fba0ec4a1d7790e66f5e4652208d30/mechanics/quadruped_robot_12dof_v1/README.md",
+      "提交": "66af1522b4fba0ec4a1d7790e66f5e4652208d30",
+      "许可核对": "硬件、主板、驱动分属三个仓库。列出的是各自可核的提交，未取得成套发布清单。驱动仓的F28069M配置子模块指向8ab48792。旧CAN仓库说明已合并，不能把CAN入口当成本例的SPI收发。硬件仓和驱动固件列BSD三条款，主板仓为BSD两条款。"
+    },
+    "open_robot_actuator_hardware/mechanics/quadruped_robot_12dof_v1/details/details_electronics_quadruped_12dof.md": {
+      "相对路径": "mechanics/quadruped_robot_12dof_v1/details/details_electronics_quadruped_12dof.md",
+      "SHA256": "344e439e7e042cf63bd5bd01fd7d9f3aa233fddac34a43ae11d4954d16713362",
+      "字节": 6649,
+      "Git对象": "93db9010db59f9d50d7443597bbea8848473e64e",
+      "来源": "https://github.com/open-dynamic-robot-initiative/open_robot_actuator_hardware/blob/66af1522b4fba0ec4a1d7790e66f5e4652208d30/mechanics/quadruped_robot_12dof_v1/details/details_electronics_quadruped_12dof.md",
+      "提交": "66af1522b4fba0ec4a1d7790e66f5e4652208d30",
+      "许可核对": "硬件、主板、驱动分属三个仓库。列出的是各自可核的提交，未取得成套发布清单。驱动仓的F28069M配置子模块指向8ab48792。旧CAN仓库说明已合并，不能把CAN入口当成本例的SPI收发。硬件仓和驱动固件列BSD三条款，主板仓为BSD两条款。"
+    },
+    "open_robot_actuator_hardware/electronics/micro_driver_electronics/README.md": {
+      "相对路径": "electronics/micro_driver_electronics/README.md",
+      "SHA256": "d304e2d22c03e3ec826fa1bc2430e4da32dcf8de739453231cc8e902a2010e9a",
+      "字节": 9278,
+      "Git对象": "8e410116013a1156218e4675a67655a019dcff7a",
+      "来源": "https://github.com/open-dynamic-robot-initiative/open_robot_actuator_hardware/blob/66af1522b4fba0ec4a1d7790e66f5e4652208d30/electronics/micro_driver_electronics/README.md",
+      "提交": "66af1522b4fba0ec4a1d7790e66f5e4652208d30",
+      "许可核对": "硬件、主板、驱动分属三个仓库。列出的是各自可核的提交，未取得成套发布清单。驱动仓的F28069M配置子模块指向8ab48792。旧CAN仓库说明已合并，不能把CAN入口当成本例的SPI收发。硬件仓和驱动固件列BSD三条款，主板仓为BSD两条款。"
+    },
+    "open_robot_actuator_hardware/electronics/micro_driver_electronics/eagle_design_files/microDriver_v2.sch": {
+      "相对路径": "electronics/micro_driver_electronics/eagle_design_files/microDriver_v2.sch",
+      "SHA256": "bc0ba6f050b9e56cd426c6c2a6fe82e0cf75f157d10dd76708fb27acae8d50c7",
+      "字节": 1276837,
+      "Git对象": "6a8035ee9b227cf31b668936e0fe191d0d6e03ea",
+      "来源": "https://github.com/open-dynamic-robot-initiative/open_robot_actuator_hardware/blob/66af1522b4fba0ec4a1d7790e66f5e4652208d30/electronics/micro_driver_electronics/eagle_design_files/microDriver_v2.sch",
+      "提交": "66af1522b4fba0ec4a1d7790e66f5e4652208d30",
+      "许可核对": "硬件、主板、驱动分属三个仓库。列出的是各自可核的提交，未取得成套发布清单。驱动仓的F28069M配置子模块指向8ab48792。旧CAN仓库说明已合并，不能把CAN入口当成本例的SPI收发。硬件仓和驱动固件列BSD三条款，主板仓为BSD两条款。"
+    },
+    "open_robot_actuator_hardware/electronics/micro_driver_electronics/eagle_design_files/microDriver_v2.brd": {
+      "相对路径": "electronics/micro_driver_electronics/eagle_design_files/microDriver_v2.brd",
+      "SHA256": "4710fdb610e69b92a9d67651b7fcf6235dbe44500e41ce3b6617e3b1b92d0c65",
+      "字节": 414262,
+      "Git对象": "0079d5ff5e3a63e1b45106d56932c1cca19ac22c",
+      "来源": "https://github.com/open-dynamic-robot-initiative/open_robot_actuator_hardware/blob/66af1522b4fba0ec4a1d7790e66f5e4652208d30/electronics/micro_driver_electronics/eagle_design_files/microDriver_v2.brd",
+      "提交": "66af1522b4fba0ec4a1d7790e66f5e4652208d30",
+      "许可核对": "硬件、主板、驱动分属三个仓库。列出的是各自可核的提交，未取得成套发布清单。驱动仓的F28069M配置子模块指向8ab48792。旧CAN仓库说明已合并，不能把CAN入口当成本例的SPI收发。硬件仓和驱动固件列BSD三条款，主板仓为BSD两条款。"
+    },
+    "open_robot_actuator_hardware/electronics/micro_driver_electronics/production_files/microDriver_v2_assembly.zip": {
+      "相对路径": "electronics/micro_driver_electronics/production_files/microDriver_v2_assembly.zip",
+      "SHA256": "ac2409f456ec9e675aef5bd256bf83802b0820d806c9505a5389b14e57d68999",
+      "字节": 215364,
+      "Git对象": "51fd49154491a49dd194f644d02617bfc20ea79f",
+      "来源": "https://github.com/open-dynamic-robot-initiative/open_robot_actuator_hardware/blob/66af1522b4fba0ec4a1d7790e66f5e4652208d30/electronics/micro_driver_electronics/production_files/microDriver_v2_assembly.zip",
+      "提交": "66af1522b4fba0ec4a1d7790e66f5e4652208d30",
+      "许可核对": "硬件、主板、驱动分属三个仓库。列出的是各自可核的提交，未取得成套发布清单。驱动仓的F28069M配置子模块指向8ab48792。旧CAN仓库说明已合并，不能把CAN入口当成本例的SPI收发。硬件仓和驱动固件列BSD三条款，主板仓为BSD两条款。"
+    },
+    "master-board/hardware/V2/esp32_master_board.sch": {
+      "相对路径": "hardware/V2/esp32_master_board.sch",
+      "SHA256": "f477b5bbb24ee2f506dbaf06811d160b100bebffe4efc706a3552c48891c26b0",
+      "字节": 867219,
+      "Git对象": "7cfa65275be93a4252590077044f6665bcc97e13",
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/hardware/V2/esp32_master_board.sch",
+      "提交": "574fe988270aa3da948484ad3fa1f15dbf8162bf",
+      "许可核对": "硬件、主板、驱动分属三个仓库。列出的是各自可核的提交，未取得成套发布清单。驱动仓的F28069M配置子模块指向8ab48792。旧CAN仓库说明已合并，不能把CAN入口当成本例的SPI收发。硬件仓和驱动固件列BSD三条款，主板仓为BSD两条款。"
+    },
+    "master-board/hardware/V2/esp32_master_board.csv": {
+      "相对路径": "hardware/V2/esp32_master_board.csv",
+      "SHA256": "cb3d591304b267d1c10ea8adca74d2e65bd6dbbaaa23598b3afaa176077187b7",
+      "字节": 4983,
+      "Git对象": "9083516b678d3b9e3d1fa5ea86d2229b0cafbf07",
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/hardware/V2/esp32_master_board.csv",
+      "提交": "574fe988270aa3da948484ad3fa1f15dbf8162bf",
+      "许可核对": "硬件、主板、驱动分属三个仓库。列出的是各自可核的提交，未取得成套发布清单。驱动仓的F28069M配置子模块指向8ab48792。旧CAN仓库说明已合并，不能把CAN入口当成本例的SPI收发。硬件仓和驱动固件列BSD三条款，主板仓为BSD两条款。"
+    },
+    "master-board/firmware/main/masterboard_main.c": {
+      "相对路径": "firmware/main/masterboard_main.c",
+      "SHA256": "62918eaf609e79a681dfd55777a9e9c0ebcf6129b4d688ff99b9281a273e6b4e",
+      "字节": 21998,
+      "Git对象": "4be5e5bcfff68c3d63306eeb3e6f627041465354",
+      "来源": "https://github.com/open-dynamic-robot-initiative/master-board/blob/574fe988270aa3da948484ad3fa1f15dbf8162bf/firmware/main/masterboard_main.c",
+      "提交": "574fe988270aa3da948484ad3fa1f15dbf8162bf",
+      "许可核对": "硬件、主板、驱动分属三个仓库。列出的是各自可核的提交，未取得成套发布清单。驱动仓的F28069M配置子模块指向8ab48792。旧CAN仓库说明已合并，不能把CAN入口当成本例的SPI收发。硬件仓和驱动固件列BSD三条款，主板仓为BSD两条款。"
+    },
+    "udriver_firmware/firmware/firmware_spi/mw_dual_motor_torque_ctrl/src/dual_motor_torque_ctrl.c": {
+      "相对路径": "firmware/firmware_spi/mw_dual_motor_torque_ctrl/src/dual_motor_torque_ctrl.c",
+      "SHA256": "a9159ba08a9a20e4d1399e4576c9e90018285d32197efad7d63d35d40a4e8096",
+      "字节": 60422,
+      "Git对象": "8262c697881f74bcff6b40ac571206d61c09ba9f",
+      "来源": "https://github.com/open-dynamic-robot-initiative/udriver_firmware/blob/c98d2296aaf409cd8ef2ce0df2e0a0a4a73943c0/firmware/firmware_spi/mw_dual_motor_torque_ctrl/src/dual_motor_torque_ctrl.c",
+      "提交": "c98d2296aaf409cd8ef2ce0df2e0a0a4a73943c0",
+      "许可核对": "硬件、主板、驱动分属三个仓库。列出的是各自可核的提交，未取得成套发布清单。驱动仓的F28069M配置子模块指向8ab48792。旧CAN仓库说明已合并，不能把CAN入口当成本例的SPI收发。硬件仓和驱动固件列BSD三条款，主板仓为BSD两条款。"
+    },
+    "mw_dual_motor_torque_ctrl/README.md": {
+      "相对路径": "README.md",
+      "SHA256": "5158e666a6e4eb55511c280d28486e5bd5a9463eba9310375ce35fb1964f5479",
+      "字节": 1709,
+      "Git对象": "4f53eb92774d137808f8e854779c79efa881b236",
+      "来源": "https://github.com/open-dynamic-robot-initiative/mw_dual_motor_torque_ctrl/blob/e24ddafa519ebca114b72b24851b3c2398b7c9b3/README.md",
+      "提交": "e24ddafa519ebca114b72b24851b3c2398b7c9b3",
+      "许可核对": "硬件、主板、驱动分属三个仓库。列出的是各自可核的提交，未取得成套发布清单。驱动仓的F28069M配置子模块指向8ab48792。旧CAN仓库说明已合并，不能把CAN入口当成本例的SPI收发。硬件仓和驱动固件列BSD三条款，主板仓为BSD两条款。"
+    },
+    "udriver_firmware/.gitmodules": {
+      "相对路径": ".gitmodules",
+      "SHA256": "44073c4af27332105d9ac1a9b585c85f99aba6d0e331fbac3aedb7b72c7bcf75",
+      "字节": 174,
+      "Git对象": "292fc2e29cb4dceaef0c25056fec181b0a1bddef",
+      "来源": "https://github.com/open-dynamic-robot-initiative/udriver_firmware/blob/c98d2296aaf409cd8ef2ce0df2e0a0a4a73943c0/.gitmodules",
+      "提交": "c98d2296aaf409cd8ef2ce0df2e0a0a4a73943c0",
+      "许可核对": "硬件、主板、驱动分属三个仓库。列出的是各自可核的提交，未取得成套发布清单。驱动仓的F28069M配置子模块指向8ab48792。旧CAN仓库说明已合并，不能把CAN入口当成本例的SPI收发。硬件仓和驱动固件列BSD三条款，主板仓为BSD两条款。"
+    },
+    "open_robot_actuator_hardware/electronics/micro_driver_electronics/production_files/microDriver_v2_gerber.zip": {
+      "相对路径": "electronics/micro_driver_electronics/production_files/microDriver_v2_gerber.zip",
+      "SHA256": "369af4b78308b4b118bf8acc2fd3089210a168088788876b2071ef3521a7746a",
+      "字节": 187405,
+      "Git对象": "bd257cafedd5102ab16f4d72bffd2496b4e5a50c",
+      "来源": "https://github.com/open-dynamic-robot-initiative/open_robot_actuator_hardware/blob/66af1522b4fba0ec4a1d7790e66f5e4652208d30/electronics/micro_driver_electronics/production_files/microDriver_v2_gerber.zip",
+      "提交": "66af1522b4fba0ec4a1d7790e66f5e4652208d30",
+      "许可核对": "硬件、主板、驱动分属三个仓库。列出的是各自可核的提交，未取得成套发布清单。驱动仓的F28069M配置子模块指向8ab48792。旧CAN仓库说明已合并，不能把CAN入口当成本例的SPI收发。硬件仓和驱动固件列BSD三条款，主板仓为BSD两条款。"
+    },
+    "器件原件/DRV8305.pdf": {
+      "来源": "https://www.ti.com/lit/ds/symlink/drv8305.pdf",
+      "字节": 1188863,
+      "SHA256": "ad5e0f54dab211be26d7f0b055ef9744dc9448351912ce76e4ef6abfd166fc8e",
+      "许可核对": "资料版权归原发布方。PDF仅在本机归档，在线使用来源链接。"
+    },
+    "器件原件/TMS320F28069M.pdf": {
+      "来源": "https://www.ti.com/lit/ds/symlink/tms320f28069m.pdf",
+      "字节": 5951055,
+      "SHA256": "5435818005351068b50f72e12751a2cdd1ab6ad73b3ebbd4953b2faca89d3375",
+      "许可核对": "资料版权归原发布方。PDF仅在本机归档，在线使用来源链接。"
+    },
+    "ElectronBot/README.md": {
+      "相对路径": "README.md",
+      "SHA256": "96e5a283f8176c03114222eef04f423e561581068a191e7bf826f387edfe9893",
+      "字节": 16359,
+      "Git对象": "0947762b46f54af1a862e560293702a8d9df12a2",
+      "来源": "https://github.com/peng-zhihui/ElectronBot/blob/819927015323181a9a10e0184d64ad2bddfcb407/README.md",
+      "提交": "819927015323181a9a10e0184d64ad2bddfcb407",
+      "许可核对": "HAL_ADC_ConvCpltCallback函数体为空，代码的先后顺序不足以确定读到的新旧样本。需要对齐触发、DMA完成和读取时刻，也要区分命令应答与到位反馈。没有找到独立装配BOM，根目录为GPL第3版，其他资源分别核对声明。"
+    },
+    "ElectronBot/1.Hardware/ServoDrive/Main.SchDoc": {
+      "相对路径": "1.Hardware/ServoDrive/Main.SchDoc",
+      "SHA256": "1d0da0e7accbe068ccf67d12e76f4d44f9f00f2889ab302c48b6cd21584e54b8",
+      "字节": 65536,
+      "Git对象": "50d2edf0f0b5bc95c95f1da95e33de988b526f46",
+      "来源": "https://github.com/peng-zhihui/ElectronBot/blob/819927015323181a9a10e0184d64ad2bddfcb407/1.Hardware/ServoDrive/Main.SchDoc",
+      "提交": "819927015323181a9a10e0184d64ad2bddfcb407",
+      "许可核对": "HAL_ADC_ConvCpltCallback函数体为空，代码的先后顺序不足以确定读到的新旧样本。需要对齐触发、DMA完成和读取时刻，也要区分命令应答与到位反馈。没有找到独立装配BOM，根目录为GPL第3版，其他资源分别核对声明。"
+    },
+    "ElectronBot/1.Hardware/ServoDrive/ServoDrive.PcbDoc": {
+      "相对路径": "1.Hardware/ServoDrive/ServoDrive.PcbDoc",
+      "SHA256": "9ea5931686a5b3098e5e9862801fb097b569d81fa8413da31b7d731e81e88ec4",
+      "字节": 2156544,
+      "Git对象": "43267abfa26253b2fe846181f9e8cada3f350564",
+      "来源": "https://github.com/peng-zhihui/ElectronBot/blob/819927015323181a9a10e0184d64ad2bddfcb407/1.Hardware/ServoDrive/ServoDrive.PcbDoc",
+      "提交": "819927015323181a9a10e0184d64ad2bddfcb407",
+      "许可核对": "HAL_ADC_ConvCpltCallback函数体为空，代码的先后顺序不足以确定读到的新旧样本。需要对齐触发、DMA完成和读取时刻，也要区分命令应答与到位反馈。没有找到独立装配BOM，根目录为GPL第3版，其他资源分别核对声明。"
+    },
+    "ElectronBot/5.Docs/Datasheets/FM116B_2019-09-26.PDF": {
+      "相对路径": "5.Docs/Datasheets/FM116B_2019-09-26.PDF",
+      "SHA256": "815aaa06bc29b194a3174a9d096d82126810b25002396e71ee5a05cdb5982a13",
+      "字节": 225338,
+      "Git对象": "3cf1dbdbf1f97bfdfdd5f632a95f8261c6231351",
+      "来源": "https://github.com/peng-zhihui/ElectronBot/blob/819927015323181a9a10e0184d64ad2bddfcb407/5.Docs/Datasheets/FM116B_2019-09-26.PDF",
+      "提交": "819927015323181a9a10e0184d64ad2bddfcb407",
+      "许可核对": "HAL_ADC_ConvCpltCallback函数体为空，代码的先后顺序不足以确定读到的新旧样本。需要对齐触发、DMA完成和读取时刻，也要区分命令应答与到位反馈。没有找到独立装配BOM，根目录为GPL第3版，其他资源分别核对声明。"
+    },
+    "ElectronBot/2.Firmware/ServoDrive-fw/UserApp/main.cpp": {
+      "相对路径": "2.Firmware/ServoDrive-fw/UserApp/main.cpp",
+      "SHA256": "a12cb3020b8558c8594d37dc6b668f03779a12166bf1fe076dd41928f590eadd",
+      "字节": 7143,
+      "Git对象": "f4b5637af3c66efdddcb6444950d1fee8e43b65b",
+      "来源": "https://github.com/peng-zhihui/ElectronBot/blob/819927015323181a9a10e0184d64ad2bddfcb407/2.Firmware/ServoDrive-fw/UserApp/main.cpp",
+      "提交": "819927015323181a9a10e0184d64ad2bddfcb407",
+      "许可核对": "HAL_ADC_ConvCpltCallback函数体为空，代码的先后顺序不足以确定读到的新旧样本。需要对齐触发、DMA完成和读取时刻，也要区分命令应答与到位反馈。没有找到独立装配BOM，根目录为GPL第3版，其他资源分别核对声明。"
+    },
+    "ElectronBot/2.Firmware/ServoDrive-fw/Ctrl/motor.cpp": {
+      "相对路径": "2.Firmware/ServoDrive-fw/Ctrl/motor.cpp",
+      "SHA256": "49d3cc99156bade0cbe85ca737578c2f7bf51e8ff3ed943f648e857b059be024",
+      "字节": 1876,
+      "Git对象": "e4d6e50682a74ca54a5889881b32d279789f8a2f",
+      "来源": "https://github.com/peng-zhihui/ElectronBot/blob/819927015323181a9a10e0184d64ad2bddfcb407/2.Firmware/ServoDrive-fw/Ctrl/motor.cpp",
+      "提交": "819927015323181a9a10e0184d64ad2bddfcb407",
+      "许可核对": "HAL_ADC_ConvCpltCallback函数体为空，代码的先后顺序不足以确定读到的新旧样本。需要对齐触发、DMA完成和读取时刻，也要区分命令应答与到位反馈。没有找到独立装配BOM，根目录为GPL第3版，其他资源分别核对声明。"
+    },
+    "ElectronBot/2.Firmware/ServoDrive-fw/Core/Src/adc.c": {
+      "相对路径": "2.Firmware/ServoDrive-fw/Core/Src/adc.c",
+      "SHA256": "0faa5d5d4de4e9f3901b728b3c186efa8bffc3e9d3c3b1d1a8b6e3136cb01ca7",
+      "字节": 4401,
+      "Git对象": "726128384f19b7d8da9cead76f1f9ff76b3ca408",
+      "来源": "https://github.com/peng-zhihui/ElectronBot/blob/819927015323181a9a10e0184d64ad2bddfcb407/2.Firmware/ServoDrive-fw/Core/Src/adc.c",
+      "提交": "819927015323181a9a10e0184d64ad2bddfcb407",
+      "许可核对": "HAL_ADC_ConvCpltCallback函数体为空，代码的先后顺序不足以确定读到的新旧样本。需要对齐触发、DMA完成和读取时刻，也要区分命令应答与到位反馈。没有找到独立装配BOM，根目录为GPL第3版，其他资源分别核对声明。"
+    },
+    "ElectronBot/2.Firmware/ServoDrive-fw/Core/Src/tim.c": {
+      "相对路径": "2.Firmware/ServoDrive-fw/Core/Src/tim.c",
+      "SHA256": "a1a099672a4c446778e12e587dd72efa064b47c7afd03e0c5bb865d877c7164b",
+      "字节": 5239,
+      "Git对象": "5a4a9db77d54f4a5b26c0cebed05484fbaf4f63d",
+      "来源": "https://github.com/peng-zhihui/ElectronBot/blob/819927015323181a9a10e0184d64ad2bddfcb407/2.Firmware/ServoDrive-fw/Core/Src/tim.c",
+      "提交": "819927015323181a9a10e0184d64ad2bddfcb407",
+      "许可核对": "HAL_ADC_ConvCpltCallback函数体为空，代码的先后顺序不足以确定读到的新旧样本。需要对齐触发、DMA完成和读取时刻，也要区分命令应答与到位反馈。没有找到独立装配BOM，根目录为GPL第3版，其他资源分别核对声明。"
+    },
+    "ElectronBot/2.Firmware/ServoDrive-fw/ServoDrive-fw.ioc": {
+      "相对路径": "2.Firmware/ServoDrive-fw/ServoDrive-fw.ioc",
+      "SHA256": "64e643b4917166350bf26176452605b3b57176e0496c689e8d4af0c88ac151f7",
+      "字节": 4876,
+      "Git对象": "bcdc0af76fe291eda00d5e785f32cb0e0f5b6baa",
+      "来源": "https://github.com/peng-zhihui/ElectronBot/blob/819927015323181a9a10e0184d64ad2bddfcb407/2.Firmware/ServoDrive-fw/ServoDrive-fw.ioc",
+      "提交": "819927015323181a9a10e0184d64ad2bddfcb407",
+      "许可核对": "HAL_ADC_ConvCpltCallback函数体为空，代码的先后顺序不足以确定读到的新旧样本。需要对齐触发、DMA完成和读取时刻，也要区分命令应答与到位反馈。没有找到独立装配BOM，根目录为GPL第3版，其他资源分别核对声明。"
+    },
+    "ElectronBot/5.Docs/Datasheets/STM32F030.pdf": {
+      "相对路径": "5.Docs/Datasheets/STM32F030.pdf",
+      "SHA256": "2cb57cb91b7694e1e0f76b6847aaf4fb3205e7903aa044886d0b3ff7265c8519",
+      "字节": 1223581,
+      "Git对象": "55af3371888036c566c698347b96e4cd2f404078",
+      "来源": "https://github.com/peng-zhihui/ElectronBot/blob/819927015323181a9a10e0184d64ad2bddfcb407/5.Docs/Datasheets/STM32F030.pdf",
+      "提交": "819927015323181a9a10e0184d64ad2bddfcb407",
+      "许可核对": "HAL_ADC_ConvCpltCallback函数体为空，代码的先后顺序不足以确定读到的新旧样本。需要对齐触发、DMA完成和读取时刻，也要区分命令应答与到位反馈。没有找到独立装配BOM，根目录为GPL第3版，其他资源分别核对声明。"
+    },
+    "Dummy-Robot/README.md": {
+      "相对路径": "README.md",
+      "SHA256": "be45ab469cbc649149913dbc55bf1d6aea49476f42f830dfdc168192ee693c2f",
+      "字节": 12914,
+      "Git对象": "7e498583348e4c647959021159291e2e7255e866",
+      "来源": "https://github.com/peng-zhihui/Dummy-Robot/blob/84453f1391c4442b5387a799571b7f67418afa2d/README.md",
+      "提交": "84453f1391c4442b5387a799571b7f67418afa2d",
+      "许可核对": "MotorDriver-20的原图和PCB可取，完整采购BOM及每个机械件与实装板号的逐一对应仍待核对。作者说明中桌面上位机未完整开源，当前提交没找到统一许可，保留原件链接。"
+    },
+    "Dummy-Robot/1.Hardware/MotorDriver-20/Drive.SchDoc": {
+      "相对路径": "1.Hardware/MotorDriver-20/Drive.SchDoc",
+      "SHA256": "670c0859bf7b800c4d09f0990e85ca33deaedcf721e505830183dabe10a8d7d1",
+      "字节": 51200,
+      "Git对象": "cb07ae0b7826c9a53364ecb9d1dedebe939ae7fb",
+      "来源": "https://github.com/peng-zhihui/Dummy-Robot/blob/84453f1391c4442b5387a799571b7f67418afa2d/1.Hardware/MotorDriver-20/Drive.SchDoc",
+      "提交": "84453f1391c4442b5387a799571b7f67418afa2d",
+      "许可核对": "MotorDriver-20的原图和PCB可取，完整采购BOM及每个机械件与实装板号的逐一对应仍待核对。作者说明中桌面上位机未完整开源，当前提交没找到统一许可，保留原件链接。"
+    },
+    "Dummy-Robot/1.Hardware/MotorDriver-20/Motor-20.PcbDoc": {
+      "相对路径": "1.Hardware/MotorDriver-20/Motor-20.PcbDoc",
+      "SHA256": "931c431048131729c66c95a89fa48156172f05ad022e6ee743cd3213e64c0904",
+      "字节": 4997632,
+      "Git对象": "95cab09a17a96c243208e6414f3d60827fe6a839",
+      "来源": "https://github.com/peng-zhihui/Dummy-Robot/blob/84453f1391c4442b5387a799571b7f67418afa2d/1.Hardware/MotorDriver-20/Motor-20.PcbDoc",
+      "提交": "84453f1391c4442b5387a799571b7f67418afa2d",
+      "许可核对": "MotorDriver-20的原图和PCB可取，完整采购BOM及每个机械件与实装板号的逐一对应仍待核对。作者说明中桌面上位机未完整开源，当前提交没找到统一许可，保留原件链接。"
+    },
+    "Dummy-Robot/1.Hardware/Controller/Controller.PcbDoc": {
+      "相对路径": "1.Hardware/Controller/Controller.PcbDoc",
+      "SHA256": "c68d0a576976e28e39d34f60f8d5b338db443b4cdc4f36ba9fa2dedb645c6ea4",
+      "字节": 4137984,
+      "Git对象": "52c7d01cf9eb128c023e9df4538436ab108203a9",
+      "来源": "https://github.com/peng-zhihui/Dummy-Robot/blob/84453f1391c4442b5387a799571b7f67418afa2d/1.Hardware/Controller/Controller.PcbDoc",
+      "提交": "84453f1391c4442b5387a799571b7f67418afa2d",
+      "许可核对": "MotorDriver-20的原图和PCB可取，完整采购BOM及每个机械件与实装板号的逐一对应仍待核对。作者说明中桌面上位机未完整开源，当前提交没找到统一许可，保留原件链接。"
+    },
+    "Dummy-Robot/2.Firmware/Core-STM32F4-fw/Robot/instances/dummy_robot.cpp": {
+      "相对路径": "2.Firmware/Core-STM32F4-fw/Robot/instances/dummy_robot.cpp",
+      "SHA256": "96e0a3f14fa5c80d70ba3f5c66ce73f8c40803dba3e911fb3c5130bfd933d3f3",
+      "字节": 14981,
+      "Git对象": "677668e4a4e7e70bb1966dcc9659a17f7105a29a",
+      "来源": "https://github.com/peng-zhihui/Dummy-Robot/blob/84453f1391c4442b5387a799571b7f67418afa2d/2.Firmware/Core-STM32F4-fw/Robot/instances/dummy_robot.cpp",
+      "提交": "84453f1391c4442b5387a799571b7f67418afa2d",
+      "许可核对": "MotorDriver-20的原图和PCB可取，完整采购BOM及每个机械件与实装板号的逐一对应仍待核对。作者说明中桌面上位机未完整开源，当前提交没找到统一许可，保留原件链接。"
+    },
+    "Dummy-Robot/2.Firmware/Core-STM32F4-fw/Robot/actuators/ctrl_step/ctrl_step.cpp": {
+      "相对路径": "2.Firmware/Core-STM32F4-fw/Robot/actuators/ctrl_step/ctrl_step.cpp",
+      "SHA256": "ad630eafc72f9c1378710f47f288b5ac1d4cae0dcb13c1724829dd5929d95870",
+      "字节": 7638,
+      "Git对象": "cdab077c50534f8277c97ac14db6257e97c01af8",
+      "来源": "https://github.com/peng-zhihui/Dummy-Robot/blob/84453f1391c4442b5387a799571b7f67418afa2d/2.Firmware/Core-STM32F4-fw/Robot/actuators/ctrl_step/ctrl_step.cpp",
+      "提交": "84453f1391c4442b5387a799571b7f67418afa2d",
+      "许可核对": "MotorDriver-20的原图和PCB可取，完整采购BOM及每个机械件与实装板号的逐一对应仍待核对。作者说明中桌面上位机未完整开源，当前提交没找到统一许可，保留原件链接。"
+    },
+    "Dummy-Robot/2.Firmware/Ctrl-Step-Driver-STM32F1-fw/UserApp/protocols/interface_can.cpp": {
+      "相对路径": "2.Firmware/Ctrl-Step-Driver-STM32F1-fw/UserApp/protocols/interface_can.cpp",
+      "SHA256": "15a8a8dccc05c1b1b7456061c96f6f69a5bbbb5494b776e2dba0e1f955b4433a",
+      "字节": 10132,
+      "Git对象": "828456651a4c3085c52f4edaa90a5b104f0daf08",
+      "来源": "https://github.com/peng-zhihui/Dummy-Robot/blob/84453f1391c4442b5387a799571b7f67418afa2d/2.Firmware/Ctrl-Step-Driver-STM32F1-fw/UserApp/protocols/interface_can.cpp",
+      "提交": "84453f1391c4442b5387a799571b7f67418afa2d",
+      "许可核对": "MotorDriver-20的原图和PCB可取，完整采购BOM及每个机械件与实装板号的逐一对应仍待核对。作者说明中桌面上位机未完整开源，当前提交没找到统一许可，保留原件链接。"
+    },
+    "Dummy-Robot/1.Hardware/MotorDriver-20/MCU.SchDoc": {
+      "相对路径": "1.Hardware/MotorDriver-20/MCU.SchDoc",
+      "SHA256": "d7f83cc6ff97f311ce50d5e956854938b3becb2b58b1c4616f46dda7810a59ab",
+      "字节": 95232,
+      "Git对象": "3bccfa035b2b2b8c8b31c31185e1ede209a61ebe",
+      "来源": "https://github.com/peng-zhihui/Dummy-Robot/blob/84453f1391c4442b5387a799571b7f67418afa2d/1.Hardware/MotorDriver-20/MCU.SchDoc",
+      "提交": "84453f1391c4442b5387a799571b7f67418afa2d",
+      "许可核对": "MotorDriver-20的原图和PCB可取，完整采购BOM及每个机械件与实装板号的逐一对应仍待核对。作者说明中桌面上位机未完整开源，当前提交没找到统一许可，保留原件链接。"
+    },
+    "Dummy-Robot/1.Hardware/MotorDriver-20/Interface.SchDoc": {
+      "相对路径": "1.Hardware/MotorDriver-20/Interface.SchDoc",
+      "SHA256": "57f205082690a6df965536a9720eeefb063b4191d5abba689d78f2754ca715ee",
+      "字节": 68096,
+      "Git对象": "cc702f63892c36ad651defdc8a00b0aefea611b4",
+      "来源": "https://github.com/peng-zhihui/Dummy-Robot/blob/84453f1391c4442b5387a799571b7f67418afa2d/1.Hardware/MotorDriver-20/Interface.SchDoc",
+      "提交": "84453f1391c4442b5387a799571b7f67418afa2d",
+      "许可核对": "MotorDriver-20的原图和PCB可取，完整采购BOM及每个机械件与实装板号的逐一对应仍待核对。作者说明中桌面上位机未完整开源，当前提交没找到统一许可，保留原件链接。"
+    },
+    "Dummy-Robot/2.Firmware/Ctrl-Step-Driver-STM32F1-fw/Ctrl/Motor/motor.h": {
+      "相对路径": "2.Firmware/Ctrl-Step-Driver-STM32F1-fw/Ctrl/Motor/motor.h",
+      "SHA256": "9aa954cda66794d9fb204dc710df04163fe37f1ecb2b8234ca752f5b9a97da15",
+      "字节": 5377,
+      "Git对象": "2203b30f9fa008d9d1fd60dae5f7aa222223d7a4",
+      "来源": "https://github.com/peng-zhihui/Dummy-Robot/blob/84453f1391c4442b5387a799571b7f67418afa2d/2.Firmware/Ctrl-Step-Driver-STM32F1-fw/Ctrl/Motor/motor.h",
+      "提交": "84453f1391c4442b5387a799571b7f67418afa2d",
+      "许可核对": "MotorDriver-20的原图和PCB可取，完整采购BOM及每个机械件与实装板号的逐一对应仍待核对。作者说明中桌面上位机未完整开源，当前提交没找到统一许可，保留原件链接。"
+    },
+    "Dummy-Robot/2.Firmware/Ctrl-Step-Driver-STM32F1-fw/Ctrl/Driver/tb67h450_base.cpp": {
+      "相对路径": "2.Firmware/Ctrl-Step-Driver-STM32F1-fw/Ctrl/Driver/tb67h450_base.cpp",
+      "SHA256": "9b67f13f8f140d2e071da179e782cafabfd279d21272d62320a74fbdc9a8054f",
+      "字节": 2074,
+      "Git对象": "54d47b9d4884a5525c28e4037b6a5589e23f42e1",
+      "来源": "https://github.com/peng-zhihui/Dummy-Robot/blob/84453f1391c4442b5387a799571b7f67418afa2d/2.Firmware/Ctrl-Step-Driver-STM32F1-fw/Ctrl/Driver/tb67h450_base.cpp",
+      "提交": "84453f1391c4442b5387a799571b7f67418afa2d",
+      "许可核对": "MotorDriver-20的原图和PCB可取，完整采购BOM及每个机械件与实装板号的逐一对应仍待核对。作者说明中桌面上位机未完整开源，当前提交没找到统一许可，保留原件链接。"
+    },
+    "Dummy-Robot/2.Firmware/Ctrl-Step-Driver-STM32F1-fw/Port/tb67h450_stm32.cpp": {
+      "相对路径": "2.Firmware/Ctrl-Step-Driver-STM32F1-fw/Port/tb67h450_stm32.cpp",
+      "SHA256": "d58900b498ed0019ea689efbf09713794270b54c5ad6b957eded4c0c4270b879",
+      "字节": 1472,
+      "Git对象": "ff84955261c228a164f8335151f8af173a770704",
+      "来源": "https://github.com/peng-zhihui/Dummy-Robot/blob/84453f1391c4442b5387a799571b7f67418afa2d/2.Firmware/Ctrl-Step-Driver-STM32F1-fw/Port/tb67h450_stm32.cpp",
+      "提交": "84453f1391c4442b5387a799571b7f67418afa2d",
+      "许可核对": "MotorDriver-20的原图和PCB可取，完整采购BOM及每个机械件与实装板号的逐一对应仍待核对。作者说明中桌面上位机未完整开源，当前提交没找到统一许可，保留原件链接。"
+    },
+    "Dummy-Robot/2.Firmware/Ctrl-Step-Driver-STM32F1-fw/Port/mt6816_stm32.cpp": {
+      "相对路径": "2.Firmware/Ctrl-Step-Driver-STM32F1-fw/Port/mt6816_stm32.cpp",
+      "SHA256": "6c4f17f4b0b7ce03aa61beaff6ad0cb5a38a73e42f610e45bacedc1d2bc897d2",
+      "字节": 370,
+      "Git对象": "1fbf7551a0aca999ecb1ed7df4f8caf05188900c",
+      "来源": "https://github.com/peng-zhihui/Dummy-Robot/blob/84453f1391c4442b5387a799571b7f67418afa2d/2.Firmware/Ctrl-Step-Driver-STM32F1-fw/Port/mt6816_stm32.cpp",
+      "提交": "84453f1391c4442b5387a799571b7f67418afa2d",
+      "许可核对": "MotorDriver-20的原图和PCB可取，完整采购BOM及每个机械件与实装板号的逐一对应仍待核对。作者说明中桌面上位机未完整开源，当前提交没找到统一许可，保留原件链接。"
+    },
+    "ElectronBot/5.Docs/Datasheets/stm32f103cb.pdf": {
+      "相对路径": "5.Docs/Datasheets/stm32f103cb.pdf",
+      "SHA256": "4741c03c5793745c1709ab48237ea23d204c4fc2ca735ceafa03367f32960917",
+      "字节": 2006428,
+      "Git对象": "cbe5419a7ac104603b7797b489883b7891e07230",
+      "来源": "https://github.com/peng-zhihui/ElectronBot/blob/819927015323181a9a10e0184d64ad2bddfcb407/5.Docs/Datasheets/stm32f103cb.pdf",
+      "提交": "819927015323181a9a10e0184d64ad2bddfcb407",
+      "许可核对": "项目名是Remi 3，KiCad源图与钻孔使用Remi_V4.2，部分光绘文件标Remi_V4。名字不同需要进一步对铜层和钻孔做叠合，尚不能认定有错。未见独立采购BOM，主仓为MIT。"
+    },
+    "器件原件/MT6816.pdf": {
+      "来源": "https://www.magntek.com.cn/upload/pdf/202312/MT6816_Rev.2.1_%E4%B8%AD%E6%96%87%E7%89%88.pdf",
+      "字节": 1006797,
+      "SHA256": "eaae0e53655427f8c1f215813b44ea31d1c931f3c3d28f91d9161457b3893912",
+      "许可核对": "资料版权归原发布方。PDF仅在本机归档，在线使用来源链接。"
+    },
+    "Ratatouille_3_Micromouse/README.md": {
+      "相对路径": "README.md",
+      "SHA256": "3549678703f7d11ab6f80dfb79af05544fdb06448074dd8a8a5ef6f61292892d",
+      "字节": 3987,
+      "Git对象": "bce1b11c14055d95d203eb72ea7085a72b894401",
+      "来源": "https://github.com/yousseftamer-eng/Ratatouille_3_Micromouse/blob/f57d1c6ef05278e34b13d777431aa02a0b2e7512/README.md",
+      "提交": "f57d1c6ef05278e34b13d777431aa02a0b2e7512",
+      "许可核对": "项目名是Remi 3，KiCad源图与钻孔使用Remi_V4.2，部分光绘文件标Remi_V4。名字不同需要进一步对铜层和钻孔做叠合，尚不能认定有错。未见独立采购BOM，主仓为MIT。"
+    },
+    "Ratatouille_3_Micromouse/PCB/Schematic/Remi_V4.2_Schematic.pdf": {
+      "相对路径": "PCB/Schematic/Remi_V4.2_Schematic.pdf",
+      "SHA256": "cc4d18637e4f649eb81c8c4c45c570c2dc8e1bd722878fab8397e3a5e7ca5ee9",
+      "字节": 495229,
+      "Git对象": "133dd954b56c5b318e76925384696d92a3c71040",
+      "来源": "https://github.com/yousseftamer-eng/Ratatouille_3_Micromouse/blob/f57d1c6ef05278e34b13d777431aa02a0b2e7512/PCB/Schematic/Remi_V4.2_Schematic.pdf",
+      "提交": "f57d1c6ef05278e34b13d777431aa02a0b2e7512",
+      "许可核对": "项目名是Remi 3，KiCad源图与钻孔使用Remi_V4.2，部分光绘文件标Remi_V4。名字不同需要进一步对铜层和钻孔做叠合，尚不能认定有错。未见独立采购BOM，主仓为MIT。"
+    },
+    "Ratatouille_3_Micromouse/PCB/Source_Project/sensors.kicad_sch": {
+      "相对路径": "PCB/Source_Project/sensors.kicad_sch",
+      "SHA256": "6d7071ce9c1cc3002f24cfca3217cd4fbe4625bc0c73f5c46ccefd5f331516bd",
+      "字节": 100145,
+      "Git对象": "ecfc51bd09df8a490e9fc328a86ed710cde04709",
+      "来源": "https://github.com/yousseftamer-eng/Ratatouille_3_Micromouse/blob/f57d1c6ef05278e34b13d777431aa02a0b2e7512/PCB/Source_Project/sensors.kicad_sch",
+      "提交": "f57d1c6ef05278e34b13d777431aa02a0b2e7512",
+      "许可核对": "项目名是Remi 3，KiCad源图与钻孔使用Remi_V4.2，部分光绘文件标Remi_V4。名字不同需要进一步对铜层和钻孔做叠合，尚不能认定有错。未见独立采购BOM，主仓为MIT。"
+    },
+    "Ratatouille_3_Micromouse/PCB/Source_Project/Remi_V4.2.kicad_pcb": {
+      "相对路径": "PCB/Source_Project/Remi_V4.2.kicad_pcb",
+      "SHA256": "4132c9ac3d20c5972dcd992cc80af72214424b0f9bb717fd6c56c00fa463d88b",
+      "字节": 985917,
+      "Git对象": "6c37b202c1290eefefba63b29313c7068a2dd1d2",
+      "来源": "https://github.com/yousseftamer-eng/Ratatouille_3_Micromouse/blob/f57d1c6ef05278e34b13d777431aa02a0b2e7512/PCB/Source_Project/Remi_V4.2.kicad_pcb",
+      "提交": "f57d1c6ef05278e34b13d777431aa02a0b2e7512",
+      "许可核对": "项目名是Remi 3，KiCad源图与钻孔使用Remi_V4.2，部分光绘文件标Remi_V4。名字不同需要进一步对铜层和钻孔做叠合，尚不能认定有错。未见独立采购BOM，主仓为MIT。"
+    },
+    "Ratatouille_3_Micromouse/Firmware/Core/Src/hardware/hardwareSourceFiles/infraredSensors.c": {
+      "相对路径": "Firmware/Core/Src/hardware/hardwareSourceFiles/infraredSensors.c",
+      "SHA256": "7d8edfd14bd3c8a96b584f023ed5c8401fbdb408fde783d7b54bab53fbec0628",
+      "字节": 277,
+      "Git对象": "fa23397b4f538eedccfae7d48e3365a895297964",
+      "来源": "https://github.com/yousseftamer-eng/Ratatouille_3_Micromouse/blob/f57d1c6ef05278e34b13d777431aa02a0b2e7512/Firmware/Core/Src/hardware/hardwareSourceFiles/infraredSensors.c",
+      "提交": "f57d1c6ef05278e34b13d777431aa02a0b2e7512",
+      "许可核对": "项目名是Remi 3，KiCad源图与钻孔使用Remi_V4.2，部分光绘文件标Remi_V4。名字不同需要进一步对铜层和钻孔做叠合，尚不能认定有错。未见独立采购BOM，主仓为MIT。"
+    },
+    "Ratatouille_3_Micromouse/Firmware/Core/Src/peripherals/peripheralsSourceFiles/adc.c": {
+      "相对路径": "Firmware/Core/Src/peripherals/peripheralsSourceFiles/adc.c",
+      "SHA256": "c1ac718a2edd92d1f10ff6ed4c977953f0476ab576994f8aba68a6d1e243afd1",
+      "字节": 6495,
+      "Git对象": "600712b2e6f97b016bdd7b43959d028210e5b25c",
+      "来源": "https://github.com/yousseftamer-eng/Ratatouille_3_Micromouse/blob/f57d1c6ef05278e34b13d777431aa02a0b2e7512/Firmware/Core/Src/peripherals/peripheralsSourceFiles/adc.c",
+      "提交": "f57d1c6ef05278e34b13d777431aa02a0b2e7512",
+      "许可核对": "项目名是Remi 3，KiCad源图与钻孔使用Remi_V4.2，部分光绘文件标Remi_V4。名字不同需要进一步对铜层和钻孔做叠合，尚不能认定有错。未见独立采购BOM，主仓为MIT。"
+    },
+    "Ratatouille_3_Micromouse/Firmware/Core/Inc/core/remiConfig.h": {
+      "相对路径": "Firmware/Core/Inc/core/remiConfig.h",
+      "SHA256": "0554d080ca45d8e1c2613fa0a13f38717d7a37ec5a8af82af02e1b4bb2bf5d22",
+      "字节": 2614,
+      "Git对象": "84b27a2082b37f17f6f152efc2e22ad4ec6a6bb9",
+      "来源": "https://github.com/yousseftamer-eng/Ratatouille_3_Micromouse/blob/f57d1c6ef05278e34b13d777431aa02a0b2e7512/Firmware/Core/Inc/core/remiConfig.h",
+      "提交": "f57d1c6ef05278e34b13d777431aa02a0b2e7512",
+      "许可核对": "项目名是Remi 3，KiCad源图与钻孔使用Remi_V4.2，部分光绘文件标Remi_V4。名字不同需要进一步对铜层和钻孔做叠合，尚不能认定有错。未见独立采购BOM，主仓为MIT。"
+    },
+    "Ratatouille_3_Micromouse/Firmware/Core/Src/core/coreSourceFiles/movement.c": {
+      "相对路径": "Firmware/Core/Src/core/coreSourceFiles/movement.c",
+      "SHA256": "3fcfb2d2caeb4c83620434cdb0c180ed144331481940f4cc921f02d64ce89cec",
+      "字节": 25155,
+      "Git对象": "ab459f30fbdcd3916fbd54f5a8a9881d432392e3",
+      "来源": "https://github.com/yousseftamer-eng/Ratatouille_3_Micromouse/blob/f57d1c6ef05278e34b13d777431aa02a0b2e7512/Firmware/Core/Src/core/coreSourceFiles/movement.c",
+      "提交": "f57d1c6ef05278e34b13d777431aa02a0b2e7512",
+      "许可核对": "项目名是Remi 3，KiCad源图与钻孔使用Remi_V4.2，部分光绘文件标Remi_V4。名字不同需要进一步对铜层和钻孔做叠合，尚不能认定有错。未见独立采购BOM，主仓为MIT。"
+    },
+    "Ratatouille_3_Micromouse/PCB/Gerbers/Remi_V4-F_Cu.gbr": {
+      "相对路径": "PCB/Gerbers/Remi_V4-F_Cu.gbr",
+      "SHA256": "3e84c4ae27462a362a792766b8d7190aa129cfa1189024441107d831567a4ae6",
+      "字节": 293206,
+      "Git对象": "905a8a25577bd7731c09eedfeda174351e2f3008",
+      "来源": "https://github.com/yousseftamer-eng/Ratatouille_3_Micromouse/blob/f57d1c6ef05278e34b13d777431aa02a0b2e7512/PCB/Gerbers/Remi_V4-F_Cu.gbr",
+      "提交": "f57d1c6ef05278e34b13d777431aa02a0b2e7512",
+      "许可核对": "项目名是Remi 3，KiCad源图与钻孔使用Remi_V4.2，部分光绘文件标Remi_V4。名字不同需要进一步对铜层和钻孔做叠合，尚不能认定有错。未见独立采购BOM，主仓为MIT。"
+    },
+    "Ratatouille_3_Micromouse/PCB/Gerbers/Remi_V4.2-PTH.drl": {
+      "相对路径": "PCB/Gerbers/Remi_V4.2-PTH.drl",
+      "SHA256": "ba771a245cfd2d1fbc390315a0f88bcfa8d3c6f9d696a85e11bed53136d4496e",
+      "字节": 2743,
+      "Git对象": "894a6db13304bcb6122b839be94a5b12b788c420",
+      "来源": "https://github.com/yousseftamer-eng/Ratatouille_3_Micromouse/blob/f57d1c6ef05278e34b13d777431aa02a0b2e7512/PCB/Gerbers/Remi_V4.2-PTH.drl",
+      "提交": "f57d1c6ef05278e34b13d777431aa02a0b2e7512",
+      "许可核对": "项目名是Remi 3，KiCad源图与钻孔使用Remi_V4.2，部分光绘文件标Remi_V4。名字不同需要进一步对铜层和钻孔做叠合，尚不能认定有错。未见独立采购BOM，主仓为MIT。"
+    },
+    "Ratatouille_3_Micromouse/PCB/Gerbers/Remi_V4.2-NPTH.drl": {
+      "相对路径": "PCB/Gerbers/Remi_V4.2-NPTH.drl",
+      "SHA256": "b65123b815f58a0cd58dd0dd056fd5128b2dcc12d618476e8bbb1b34f2d37f79",
+      "字节": 281,
+      "Git对象": "6c6f8e2efdcf9a24bbca914b2b90b96eb7b252df",
+      "来源": "https://github.com/yousseftamer-eng/Ratatouille_3_Micromouse/blob/f57d1c6ef05278e34b13d777431aa02a0b2e7512/PCB/Gerbers/Remi_V4.2-NPTH.drl",
+      "提交": "f57d1c6ef05278e34b13d777431aa02a0b2e7512",
+      "许可核对": "项目名是Remi 3，KiCad源图与钻孔使用Remi_V4.2，部分光绘文件标Remi_V4。名字不同需要进一步对铜层和钻孔做叠合，尚不能认定有错。未见独立采购BOM，主仓为MIT。"
+    },
+    "open32drone/立创发布页.html": {
+      "来源": "https://oshwhub.com/fanchewang/open32drone",
+      "SHA256": "a444a80edc69ca4526c13656fb31e9ef1d56926dd380ea99a30e14472a1263cc",
+      "字节": 125886,
+      "说明": "网页快照仅存本机"
+    },
+    "open32drone/docs/guide/03-hardware.md": {
+      "相对路径": "docs/guide/03-hardware.md",
+      "SHA256": "c4f23ac783c98527362b7041429083b5d87ed13ec20050ee4e5bf4e0975d2cf0",
+      "字节": 24657,
+      "Git对象": "371bc90b06513ac09b26e49f8c7b93134a48f313",
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/docs/guide/03-hardware.md",
+      "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
+      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+    },
+    "open32drone/hardware/README.zh-CN.md": {
+      "相对路径": "hardware/README.zh-CN.md",
+      "SHA256": "4a55ed56e3aab6ff036f630fe048597d09ed04244429323ff80bef7fc53d5aaf",
+      "字节": 4091,
+      "Git对象": "996f6cfa48cf79aa88d5ffe3375ecf70ae418bc5",
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/hardware/README.zh-CN.md",
+      "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
+      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+    },
+    "open32drone/firmware/power.ino": {
+      "相对路径": "firmware/power.ino",
+      "SHA256": "c5039fd3fcc11a85982591fc2dcca351475c25bd2fc52a6887692bcff88d0713",
+      "字节": 2994,
+      "Git对象": "1e894a84b4076411c6cd6e38d0a76b5436d7a6a2",
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/power.ino",
+      "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
+      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+    },
+    "open32drone/firmware/imu_backend.h": {
+      "相对路径": "firmware/imu_backend.h",
+      "SHA256": "86a397aec3c22d9a667c11ba2d13c92d301b103a693ba7e6d2be045620df51b3",
+      "字节": 1007,
+      "Git对象": "dc17012482108da5be1a1f95dcddb7df9fca124a",
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/imu_backend.h",
+      "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
+      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+    },
+    "open32drone/LICENSE.txt": {
+      "相对路径": "LICENSE.txt",
+      "SHA256": "f878877e28ff1b7e334a8b21320290c810db8e2de23721701a797849be2e7bd9",
+      "字节": 891,
+      "Git对象": "8193aefe21d80242328d3214501ad21386a6df78",
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/LICENSE.txt",
+      "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
+      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+    },
+    "open32drone/README_zh_CN.md": {
+      "相对路径": "README_zh_CN.md",
+      "SHA256": "b7a629458953a1b9fb65fb1fc9bdfa63d2a650c944f850e2044aabd5615e6534",
+      "字节": 6407,
+      "Git对象": "c1700075a8fdee4f88bae65b6062a69a37ade098",
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/README_zh_CN.md",
+      "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
+      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+    },
+    "open32drone/firmware/lpf.h": {
+      "相对路径": "firmware/lpf.h",
+      "SHA256": "d22670e0e825dd83002dd7ba608d10cc9e16b46c058ae193fb169c6d60388c4f",
+      "字节": 690,
+      "Git对象": "781844c3dcba6bc34117c1f6e5f0a5b679e64fc6",
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/lpf.h",
+      "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
+      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+    },
+    "open32drone/firmware/util.h": {
+      "相对路径": "firmware/util.h",
+      "SHA256": "4acad53a6ace26deb194f1518817288237fb5251ba379f850b31e307623c29f2",
+      "字节": 1588,
+      "Git对象": "8862f7e6d54fcf624a7fffdfd461cf4046dbe457",
+      "来源": "https://github.com/npu-ius-lab/open32drone/blob/c6b220c0ee6618bac96bc231503e7c0de240358e/firmware/util.h",
+      "提交": "c6b220c0ee6618bac96bc231503e7c0de240358e",
+      "许可核对": "板级结论止于软件接口。硬件公开页同时列出MIT与转载限制，GitHub原创代码和文档按Apache-2.0及分项声明处理。机架规格可核到仓库，尚未核定板图与固件的对应版本。"
+    }
+  }
+}
