@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>电调与FOC基础</title><link rel="stylesheet" href="阅读资源/SPICE/scope.css?feedback=1"><script defer src="阅读资源/SPICE/foc.js?pack=1"></script><script defer src="阅读资源/SPICE/circuits.js?feedback=1"></script><script defer src="阅读资源/SPICE/ng.js?live=1"></script><link rel="stylesheet" href="阅读资源/SPICE/stability.css"><script defer src="阅读资源/SPICE/stability.js"></script><script defer src="阅读资源/SPICE/scope.js?bode=1"></script><link rel="stylesheet" href="阅读资源/交互实验.css"><script defer src="阅读资源/交互实验.js"></script><link rel="stylesheet" href="阅读资源/工程精读.css"><link rel="stylesheet" href="阅读资源/reader.css"><link rel="stylesheet" href="阅读资源/导学.css"><script src="阅读资源/reader.js" data-guide></script><link rel="stylesheet" href="阅读资源/器件手册.css"><script defer src="阅读资源/器件手册.js" data-marker="../资料归档/主要器件数据手册/本机归档标记.png"></script><script defer src="本地原件导航.js" data-marker="../资料归档/主要器件数据手册/本机归档标记.png"></script><script defer src="阅读资源/换相与电流投影.js"></script>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>电调与FOC基础</title><link rel="stylesheet" href="阅读资源/SPICE/scope.css?feedback=1"><script defer src="阅读资源/SPICE/foc.js?pack=1"></script><script defer src="阅读资源/SPICE/circuits.js?feedback=1"></script><script defer src="阅读资源/SPICE/ng.js?live=1"></script><link rel="stylesheet" href="阅读资源/SPICE/stability.css?inject=1"><script defer src="阅读资源/SPICE/stability.js?inject=1"></script><script defer src="阅读资源/SPICE/injection/dq.js"></script><script defer src="阅读资源/SPICE/injection/lab.js"></script><script defer src="阅读资源/SPICE/scope.js?bode=1"></script><link rel="stylesheet" href="阅读资源/交互实验.css"><script defer src="阅读资源/交互实验.js"></script><link rel="stylesheet" href="阅读资源/工程精读.css"><link rel="stylesheet" href="阅读资源/reader.css"><link rel="stylesheet" href="阅读资源/导学.css"><script src="阅读资源/reader.js" data-guide></script><link rel="stylesheet" href="阅读资源/器件手册.css"><script defer src="阅读资源/器件手册.js" data-marker="../资料归档/主要器件数据手册/本机归档标记.png"></script><script defer src="本地原件导航.js" data-marker="../资料归档/主要器件数据手册/本机归档标记.png"></script><script defer src="阅读资源/换相与电流投影.js"></script>
 <script defer src="阅读资源/板载温度与限流.js"></script>
 <style>
 .temp-figs{display:grid;grid-template-columns:1fr 1.55fr 1fr;gap:1rem;align-items:end}
@@ -245,6 +245,40 @@ float pwm_phase = phase + phase_vel *
 <p>网表中Vtest施加单位交流激励，每节传输线的特性阻抗和终端均为1Ω，理想缓冲器隔开各节，因而每节只增加q。Bnum和Bden把各抽头按N、D系数加权。LTspice独立求解这些电路的复数比值。这里验证离散线性模型的频响，限幅和抗积分饱和留给配套.asc的瞬态分析，实板还需确认采样时刻、传感器带宽与实际工作点。</p>
 <p>参考资料　<a href="https://www.mathworks.com/help/control/ref/dynamicsystem.allmargin.html">多交点与稳定裕度</a>　<a href="https://ltspicehelpmanual.azurewebsites.net/tlosslesstransmissionline.htm">LTspice无损传输线</a></p>
 </details></section>
+<section class="inj-section" data-only="extra" hidden data-inject="dq">
+<h3>FOC电流环的环路注入与补偿</h3>
+<p>从ODrive v3.5的R27、R28沿U4读到采样，再回到<code>Motor::update_current_controller_gains()</code>与<code>foc.cpp</code>。选择固定转子、零交叉耦合、未限幅的q轴局部响应。这里用1V/A表示电流，把每次采样到反馈更新的等待单列出来。模拟电阻电容对应调节规律，实板通过程序设置增益。</p>
+<p><a class="ij-pack" href="阅读资源/SPICE/injection/dq.zip" download>下载FOC电流环注入与补偿实验包</a>　内含5份原理图、配套绘图设置、采样保持电路、CSV和复算程序。</p>
+<details><summary>第一步　对着原理图选注入点</summary>
+<figure class="lt-shot"><a href="阅读资源/SPICE/injection/dq.jpg" target="_blank" rel="noopener"><img loading="lazy" src="阅读资源/SPICE/injection/dq.jpg" alt="FOC电流环注入电路的LTspice操作窗口"></a><figcaption>FOC电流环注入电路</figcaption></figure>
+<p>顺着图中01到04区走一圈。交流源Vtest的正端为send，负端为ret。send经Rin进入U1，cmd控制Bdrive。沿功率级回到Esense，经延迟、终端和Eret回到ret。在交流小信号分析中，Vtest的直流值为0V，因此保留偏置通路。AC幅值为1，用于归一化。电路围绕工作点线性化，实物测试时需要另选不会改变工作区的微扰幅度。</p>
+<p>为何选在Eret与Rin之间？返回端由低输出阻抗缓冲器驱动，送入端经10kΩ电阻进入求和节点。电压注入适合这种阻抗关系。若改在高阻节点、开关节点或并行反馈支路中间，探头负载或另一条返回路径会影响比值。先确认待测环路的返回量经过测试源一次，保留有意闭合的内环。</p>
+<div class="bd-eq">V(send)−V(ret)＝1　　V(ret)＝−L·V(send)<br>L＝−V(ret)/V(send)　　V(send)＝1/(1＋L)</div>
+<p>U1反相，负号把求差的符号移出环路增益。若低频增益的符号或相位相差180°，先看有没有漏写负号。若交换分子分母，原来的增益会变成倒数。</p></details>
+<details><summary>第二步　从目标交越频率选Rz、Cz与Cp</summary>
+<p>Rin固定为10kΩ。Cz在低频累积误差，Rz让中频增益趋于Rz/Rin，Cp提供高频衰减。先对Rz与Cz串联，再与Cp并联，得反馈阻抗Zf。令s＝j2πf。</p>
+<div class="bd-eq">Zf＝(1＋sRzCz)/[s(Cz＋Cp)＋s²RzCzCp]<br>fz＝1/(2πRzCz)　　fp＝(Cz＋Cp)/(2πRzCzCp)</div>
+<p>先选有足够相位余量的交越频率fc，再令|P·Zf/Rin|≈1。由对象的主极点或积分特性选fz，反求Cz。初选fp高于fc，再用Cp＝1/[2πRz(fp−fz)]复算。如果Cp太大，极点移近交越处，会提前消耗相位。</p>
+<p>单轴对象P(s)＝1/(80µH·s＋0.10Ω)。标称100µH使整定零点取约159Hz，实际80µH的电气极点约199Hz。按约330Hz交越估算2π·330·80µH≈0.166，再计入零极点偏差，试用Rz/Rin＝0.18。取1.8kΩ、560nF与12nF，零点约158Hz，高频极点约7.53kHz。初始网络取6.5kΩ、约153.846nF与1nF。降低增益把交越移向低频，同一拍延迟消耗的相角随之变小。</p>
+<p>考虑U1有限开环增益A，使用A(s)＝10⁵/[1＋s/(2π·100Hz)]。由反相端电流平衡得到下式。图中的1Ω匹配传输线表示等待时间，半拍近似零阶保持的低频相位。它省略保持过程的幅值衰减，接近采样频率一半时优先核对离散模型。</p>
+<div class="bd-eq">L(s)＝P(s)·Zf·exp[−s(d＋0.5)T]/[Rin＋(Rin＋Zf)/A(s)]</div>
+<p>本例以PM至少45°、GM至少10dB筛选参数。数值为本课设计目标。最终选值还要检查响应速度、偏置、容差和噪声。额外延迟d可选0或1拍，初始与整定两组均为1拍。</p></details>
+<details class="ij-live"><summary>第三步　试调元件并读取波特图</summary>
+<p>选择“初始网络”，依次定位0dB和−180°交点。再切换到“整定网络”，看交越点移到哪里。只增加Cp，预测相位变化。此处独立调节模拟补偿，保留上方数字PI实验的设置。</p>
+<div class="ij-work"></div>
+<p>导出的交流原理图含当前元件和延迟。打开后点Run，在Plot Settings的Add Trace中输入<code>-V(ret)/V(send)</code>。若图窗只剩一条直线，核对分析类型和Vtest的AC值。连续线按左侧dB轴读，点线按右侧相位轴读。点击曲线名调出游标。在0dB处读相位并加180°，在−180°处读幅值并取负。</p>
+<figure class="lt-shot"><a href="阅读资源/SPICE/injection/dq-ac.jpg" target="_blank" rel="noopener"><img loading="lazy" src="阅读资源/SPICE/injection/dq-ac.jpg" alt="FOC电流环交流注入结果的LTspice操作窗口"></a><figcaption>FOC电流环交流注入结果</figcaption></figure></details>
+<details class="ij-transient"><summary>第四步　对照LTspice阶跃和原采样电路</summary>
+<p>初始网络在1277.54Hz交越，PM为2.54°，GM为0.24dB。整定后在332.73Hz交越，PM为70.50°，GM为11.02dB。0.1A给定下首段最大值从0.19838A降到约0.10000A。上方大电流实验会触发电压限幅，积分处理与双轴耦合随之改变。</p>
+<div class="bd-key"><span>整定网络</span><span>初始网络</span></div><div class="bd-chart ij-step"></div>
+<input type="range" aria-label="阶跃响应时刻" min="0" max="2000" value="100" class="ij-time"><output class="ij-step-read"></output>
+<p>上图读取两份固定阶跃实验的LTspice结果。给定从5T开始，经过0.1T完成变化，首段最大值取5T至100T前。若要验证自选参数，把相同Rz、Cz、Cp和lag写入阶跃图再运行。</p>
+<p><strong>对原采样保持电路做第二次检验。</strong>打开<code>dq-tone.asc</code>。这里保留上方对照情景的数字控制器，只保留待测环路，移除原来的大阶跃。Btest把7个频率叠加到反馈与求差点之间，每个分量幅值为4mV。各频率均为1/(256T)的整数倍。用瞬态分析保留先采样再更新的次序。直接对脉冲开关做普通交流线性化会丢掉这个时序。</p>
+<label>选择注入分量<select class="ij-tone"></select></label><p class="ij-meters"></p>
+<p>跳过前512拍，从第513至768拍各在(k−0.0005)T取样，分别对两个节点做256点离散傅里叶变换。只取同一频率的复数系数，求−Ret/Send，再与上方1拍离散模型比较。7个点用于核对所选频率，精确交越仍查完整曲线。数字模型和连续补偿模型的对象、延迟与控制器应分别解释。</p>
+<p>保留解压目录结构，逐份运行<code>dq-initial.asc</code>、<code>dq-rc.asc</code>、<code>dq-initial-step.asc</code>、<code>dq-rc-step.asc</code>和<code>dq-tone.asc</code>。从副本所在目录执行<code>python measure.py</code>，需安装NumPy。程序读取五份同名.raw并重写相应CSV。核对时另存原CSV，交流列包含两侧复数相量，阶跃列是秒和增量，注入表最后两列是相对离散理论的差。</p></details>
+<details><summary>独立判断　若0.1A跟踪平稳，10A时仍然冲过目标，先查哪个量？</summary><p>先查原双轴瞬态网表中的V(scale)。它小于1时两轴共同缩放，继续看母线电压和积分量。若始终等于1，再核采样时刻和电机参数。</p><p>延伸阅读　<a href="https://www.analog.com/en/resources/analog-dialogue/articles/loop-response-measurement-options.html">Analog Devices反馈注入点选择</a>　<a href="https://www.analog.com/media/en/technical-documentation/application-notes/an-149.pdf">AN-149电源建模与环路补偿</a></p></details>
+</section>
 <details class="sp-answer" data-only="basic"><summary>核算波形与判断原因</summary><p>104.17µs附近三路高侧都在导通，线电压为零，基准Iq仍约2.73A。此时若直接把两个低侧分流读数代入，很可能丢掉真实电流。先比较采样事件与导通区间，再检查采样电角。若只有脉冲期间斜率不符，再从电感、线阻和实测母线电压入手。</p></details>
 <details class="desktop-panel"><summary>桌面软件与波形回读</summary>
  <p>第一次运行时，先看<a href="阅读资源/SPICE/仿真软件实操.html#lt">LTspice放探针</a>或<a href="阅读资源/SPICE/仿真软件实操.html#ng">ngspice运行命令</a>。下方导出的是当前电路。切换模式或调整参数后请重新导出。</p>

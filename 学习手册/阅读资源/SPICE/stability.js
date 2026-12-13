@@ -236,5 +236,5 @@ function mount(el,key,d,set){
  const obs=new ResizeObserver(draw);obs.observe(chart);
  return {update,invalid(){valid=false;for(const a of el.querySelectorAll('button,select,[data-field]'))a.disabled=!a.matches('.bd-reset');$('.bd-insight').textContent='参数更新中或超出范围，保留上次有效读数。'},destroy(){obs.disconnect();el.replaceChildren()}};
 }
-window.bodeLab={loop,deck,mount};
+window.bodeLab={loop,deck,mount,plot};
 })();
