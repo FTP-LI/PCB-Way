@@ -70,7 +70,17 @@ with sync_playwright()as pw:
      p.wait_for_timeout(100)
      custom=a.locator('.sp-net').text_content()
      assert custom!=initial and str(x) in custom
-     v.locator('.rt-verify').click()
+     if '--package' in sys.argv:
+      pkg=root/'资料归档/SPICE实验/实时仿真/wasm.tgz'
+      v.locator('.sp-import summary').click()
+      pick=v.locator('.sp-import input[type=file]')
+      if k=='divider':
+       changed=bytearray(pkg.read_bytes());changed[31]^=1
+       pick.set_input_files({'name':'wrong.tgz','mimeType':'application/gzip','buffer':bytes(changed)})
+       p.wait_for_function("document.querySelector('.rt-notice').textContent.includes('引擎包校验失败')")
+       assert not a.get_attribute('data-case').startswith('ng-')
+      pick.set_input_files(pkg)
+     else:v.locator('.rt-verify').click()
      p.wait_for_function("()=>!document.querySelector('.rt-verify').disabled",timeout=250000 if web else 20000)
      msg=v.locator('.rt-notice').inner_text()
      assert '实线已切换到ngspice' in msg,msg

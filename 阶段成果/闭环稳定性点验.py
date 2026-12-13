@@ -76,7 +76,10 @@ def chapter(index,k):
     p.locator('.sp-index a').nth(index).click()
     box=p.locator('.sp-lab[data-ready]')
     tab=box.locator('.rt-tabs button[data-mode="'+k+'"]')
-    tab.click()
+    tab.wait_for(state='visible')
+    tab.focus()
+    tab.press('Enter')
+    assert tab.get_attribute('aria-pressed')=='true'
     tag=box.locator('.bode-section')
     ui=tag.locator('.bode-ui')
     ui.locator('.bd-reset').click()
@@ -145,13 +148,16 @@ def chapter(index,k):
     ui.locator('.bd-reset').click()
     box.locator('.rt-tabs button').first.click()
     assert tag.is_hidden()
-    tab.click()
+    tab.wait_for(state='visible')
+    tab.focus()
+    tab.press('Enter')
+    assert tab.get_attribute('aria-pressed')=='true'
     assert ui.locator('path.actual').count()==2
     assert not errors,errors
 with sync_playwright() as pw:
     browser=pw.chromium.launch(executable_path='C:/Program Files/Google/Chrome/Application/chrome.exe',args=['--disable-quic'])
     p=browser.new_page(offline=not web)
-    p.set_default_timeout(35000 if web else 5000)
+    p.set_default_timeout(75000 if web else 5000)
     p.on('pageerror',lambda e:errors.append(str(e)[:180]))
     for i,k in [(1,'regulation'),(2,'exchange'),(7,'dq')]:chapter(i,k)
     browser.close()

@@ -12,7 +12,7 @@
     foc:([l,r,w],[v,b,c,q],i)=>'第三周期的平均Iq为'+fmt(q.slice(800,1200).reduce((a,x)=>a+x,0)/400,3)+'A，峰峰值'+fmt(spread(q.slice(800)),3)+'A。此刻由两相重建Ia＝'+fmt(-b[i]-c[i],3)+'A。'
   };
   const spread=a=>Math.max(...a)-Math.min(...a);
-  const {config,simulate,resample}=window.circuitLab;
+  let config,simulate,resample;
   const extensions={buck:'regulation',storage:'exchange',foc:'dq'};
   function report(k,x,i){
     const [a,b,c,d]=x.y,h=x.detail;
@@ -259,21 +259,43 @@
       controls.forEach((s,j)=>{s.value=vals[j];if(ranges[j])ranges[j].value=vals[j]});
       slider.value=d.cursor;update();
     }
+    let localFile,abort,stopDownload;
+    if(verify){
+      const fileHelp=document.createElement('details');
+      fileHelp.className='sp-import';
+      fileHelp.innerHTML='<summary>网络较慢时，用已下载的ngspice引擎包</summary>'+
+       '<p>从<a href="https://registry.npmjs.org/@o.z/ngspice-wasm/-/ngspice-wasm-0.0.0.tgz" rel="noopener" target="_blank">npm原包</a>取得ngspice-wasm-0.0.0.tgz，或选择完整本机资料库中的资料归档/SPICE实验/实时仿真/wasm.tgz。保留压缩格式。文件在浏览器内校验和解包，网表与文件都留在本机。</p>'+
+       '<label>选择引擎包<input type="file" accept=".tgz,.gz"></label>';
+      stopDownload=document.createElement('button');
+      stopDownload.type='button';stopDownload.textContent='停止下载';
+      stopDownload.hidden=true;
+      stopDownload.onclick=()=>{abort?.abort();stopDownload.hidden=true};
+      msg.after(stopDownload,fileHelp);
+      const picker=fileHelp.querySelector('input');
+      picker.onchange=()=>{
+        if(!picker.files.length)return;
+        localFile=picker.files[0];picker.value='';
+        if(verify.disabled){localFile=null;msg.textContent='请先核对参数，或等本次求解结束后再选择文件。';return}
+        verify.click();
+      };
+    }
     if(verify)verify.onclick=async()=>{
-      const token=revision;
+      const token=revision,file=localFile;localFile=null;
+      abort=new AbortController();
+      stopDownload.hidden=!!file||location.protocol==='file:';
       pending=true;verify.disabled=true;
-      msg.textContent='正在校验引擎并运行网表。'+(location.protocol==='file:'?'使用本机离线包。':'首次从npm下载约2.5MB，请保留此页。');
+      msg.textContent=file?'正在校验所选压缩包与模块。':'正在校验引擎并运行网表。'+(location.protocol==='file:'?'使用本机离线包。':'首次从npm下载约2.5MB，请保留此页。');
       try{
         const x=simulate(d,current.values);
-        const y=resample(d,(await window.solveNg(x.deck)).wave);
+        const y=resample(d,(await window.solveNg(x.deck,file,pct=>{if(token===revision)msg.textContent='从npm读取引擎　'+pct+'%　校验通过后运行当前网表。';if(pct===100)stopDownload.hidden=true},abort.signal)).wave);
         if(token!==revision)return;
         const delta=y.map((row,j)=>(key==='exchange'&&j===2?'电流':d.signals[j][0])+'（'+fmt(Math.max(...row.map((v,i)=>Math.abs(v-x.y[j][i]))),6)+d.signals[j][1]+'）');
         show({...x,y,id:'ng-'+x.values.join('_')});
         $('.rt-mode').textContent='ngspice · 当前网表';
         msg.textContent='实线已切换到ngspice。逐点比较两种算法，最大绝对差分别为'+delta.join('、')+'。'+(key===root?'':'网表内的两相采样保持电路独立更新控制量。');
       }catch(err){
-        if(token===revision)msg.textContent='本次未取得ngspice结果，波形来源以右上角为准。可下载网表在本机复算。'+String(err.message).slice(0,85);
-      }finally{pending=false;verify.disabled=controls.some(s=>s.getAttribute('aria-invalid')==='true')}
+        if(token===revision)msg.textContent='本次未取得ngspice结果，波形来源以右上角为准。可选择本机引擎包，或下载网表在桌面复算。'+String(err.message).slice(0,85);
+      }finally{stopDownload.hidden=true;pending=false;verify.disabled=controls.some(s=>s.getAttribute('aria-invalid')==='true')}
     };
     function locate(e) {
       const r=plot.getBoundingClientRect();
@@ -373,5 +395,35 @@
     observer.observe(plot);box.dataset.ready=key;
     return ()=>{revision++;cancelAnimationFrame(raf);observer.disconnect();bode?.destroy()};
   }
-  document.querySelectorAll('[data-spice]').forEach(setup);
+  const base=document.currentScript.src;
+  async function boot(box){
+    const key=box.dataset.spice;
+    if(!Object.hasOwn(question,key))return;
+    const tab=box.querySelector('.rt-tabs');
+    const required=[
+      [key,()=>window.spiceRuns?.[key]],
+      ['circuits',()=>window.circuitLab]
+    ];
+    for(const [name,ok] of required){
+      if(ok())continue;
+      tab.textContent='正在重新读取电路参数与波形…';
+      const script=document.createElement('script');
+      script.src=new URL(name+'.js?retry=1',base).href;
+      await new Promise(done=>{
+        script.onload=script.onerror=done;
+        document.head.append(script);
+      });
+      if(!ok()){
+        const retry=document.createElement('button');
+        retry.type='button';retry.textContent='重新读取实验';
+        retry.onclick=()=>boot(box);
+        tab.replaceChildren('实验数据尚未载入。',retry);
+        return;
+      }
+    }
+    tab.replaceChildren();
+    ({config,simulate,resample}=window.circuitLab);
+    setup(box);
+  }
+  document.querySelectorAll('[data-spice]').forEach(boot);
 })();

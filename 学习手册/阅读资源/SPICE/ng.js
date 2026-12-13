@@ -3,10 +3,15 @@
 const here=document.currentScript.src;
 const cached=new URL('../../../资料归档/SPICE实验/实时仿真/本机引擎.js',here);
 const remote='https://registry.npmjs.org/@o.z/ngspice-wasm/-/ngspice-wasm-0.0.0.tgz';
+const hash=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),x=>x.toString(16).padStart(2,'0')).join('');
+const expected='fdf6c2e257a4c9104b8df0bea35349fa18c13734b8cbbcf960f1c428d0664ca3';
 let moduleURL;
-async function getModule(){
+async function getModule(file,progress,signal){
  let data;
- if(location.protocol==='file:'){
+ if(file){
+   if(file.size!==2490677)throw Error('引擎包大小不符，请选择完整的ngspice-wasm-0.0.0.tgz');
+   data=new Uint8Array(await file.arrayBuffer());
+ }else if(location.protocol==='file:'){
    if(!window.spiceBinary)await new Promise((ok,no)=>{
      const s=document.createElement('script');s.src=cached;s.onload=ok;s.onerror=()=>no(Error('本机缺少引擎包'));document.head.append(s);
    });
@@ -14,32 +19,38 @@ async function getModule(){
  }else{
    const cache=await window.caches?.open('pcb-way-ngspice').catch(()=>null);
    const saved=await cache?.match(remote).catch(()=>null);
-   if(saved)data=new Uint8Array(await saved.arrayBuffer());
+   if(saved){
+     const bytes=new Uint8Array(await saved.arrayBuffer());
+     if(await hash(bytes)===expected)data=bytes;
+     else await cache.delete(remote).catch(()=>null);
+   }
    if(!data){
-   const chunk=120000,total=2490677;
+   const chunk=65536,total=2490677;
    data=new Uint8Array(total);
-   let cursor=0;
+   let cursor=0,done=0,stopped=false;
    async function load(){
-     while(cursor<total){
+     while(!stopped&&cursor<total){
        const start=cursor,end=Math.min(total,start+chunk);
        cursor=end;
-       for(let attempt=0;attempt<3;attempt++){
+       for(let attempt=0;attempt<4;attempt++){
          try{
-           const response=await fetch(remote,{credentials:'omit',headers:{Range:'bytes='+start+'-'+(end-1)},signal:AbortSignal.timeout(45000)});
+           const response=await fetch(remote,{credentials:'omit',headers:{Range:'bytes='+start+'-'+(end-1)},signal:signal&&AbortSignal.any?AbortSignal.any([signal,AbortSignal.timeout(24000)]):AbortSignal.timeout(24000)});
            const slice=new Uint8Array(await response.arrayBuffer());
-           if(response.status===200&&slice.length===total){data=slice;cursor=total;return}
+           if(stopped)return;
+           if(response.status===200&&slice.length===total){data=slice;stopped=true;return}
            if(response.status!==206||slice.length!==end-start)throw Error('引擎分段不完整');
-           data.set(slice,start);break;
-         }catch(error){if(attempt===2)throw error}
+           data.set(slice,start);done+=slice.length;
+           progress?.(Math.floor(100*done/total));
+           break;
+         }catch(error){if(stopped)return;if(signal?.aborted){stopped=true;throw Error('已停止下载。')}if(attempt===3){stopped=true;throw error}}
        }
      }
    }
-   await Promise.all(Array.from({length:8},load));
+   await Promise.all(Array.from({length:4},load));
    }
 
  }
- const hash=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),x=>x.toString(16).padStart(2,'0')).join('');
- if(await hash(data)!=='fdf6c2e257a4c9104b8df0bea35349fa18c13734b8cbbcf960f1c428d0664ca3')throw Error('引擎包校验失败');
+ if(await hash(data)!==expected)throw Error('引擎包校验失败');
  if(location.protocol==='https:'&&window.caches)try{const cache=await caches.open('pcb-way-ngspice');await cache.put(remote,new Response(data))}catch{}
  const raw=new Uint8Array(await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
  const read=(i,n)=>new TextDecoder().decode(raw.subarray(i,i+n)).split('\0')[0];
@@ -71,8 +82,14 @@ function workerMain(){
    }catch(ex){self.postMessage({error:String(ex)+' '+logs.slice(-20).join(' ')})}
  };
 }
-window.solveNg=async deck=>{
- if(!moduleURL)moduleURL=getModule().catch(err=>{moduleURL=null;throw err});
+window.solveNg=async (deck,file,progress,signal)=>{
+ if(file){
+   const fresh=await getModule(file);
+   const previous=moduleURL;
+   moduleURL=Promise.resolve(fresh);
+   previous?.then(old=>URL.revokeObjectURL(old),()=>{});
+ }
+ if(!moduleURL)moduleURL=getModule(null,progress,signal).catch(err=>{moduleURL=null;throw err});
  const url=await moduleURL;
  return new Promise((resolve,reject)=>{
    const w=new Worker(url);
