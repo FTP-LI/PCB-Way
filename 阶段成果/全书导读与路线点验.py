@@ -55,6 +55,17 @@ def check(p,u,i):
  })
  }""")
  assert booktests and all(x[1:]==[2,True] for x in booktests),(name,booktests)
+ entries=p.locator('.evidence-test .ev-notes')
+ assert entries.count()==len(booktests)
+ entry=entries.first
+ entry.locator('.ev-start').press('Enter')
+ fields=entry.locator('textarea')
+ assert fields.count()==4 and entry.locator('.ev-save').is_disabled()
+ fields.first.fill('读图验证α<测试>3.3V')
+ if i in (0,10,21,35,45):
+  with p.expect_download() as event:entry.locator('.ev-save').press('Enter')
+  contents=event.value.path().read_text('utf-8-sig')
+  assert booktests[0][0] in contents and '读图验证α<测试>3.3V' in contents
  for w in (1280,390):
   a1,b1=size(p,w)
   assert a1<=b1+2,(name,w,a1)

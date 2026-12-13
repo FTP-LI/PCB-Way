@@ -75,6 +75,18 @@ with sync_playwright()as pw:
      msg=v.locator('.rt-notice').inner_text()
      assert '实线已切换到ngspice' in msg,msg
      assert 'NaN' not in v.inner_text() and a.get_attribute('data-case').startswith('ng-')
+     obs=v.locator('.sp-observe')
+     obs.locator('summary').focus()
+     obs.locator('summary').press('Enter')
+     assert obs.evaluate("el=>el.open") and not any(w in obs.inner_text() for w in ('NaN','undefined','Infinity'))
+     text=obs.inner_text()
+     points=[]
+     for btn in obs.locator('button').all():
+      btn.focus()
+      btn.press('Enter')
+      assert v.locator('.sp-time input').evaluate('el=>document.activeElement===el')
+      points.append(v.locator('.sp-time input').input_value())
+     assert len(set(points))==2,(k,points)
      a.locator('.sp-repro summary').click()
      for ext in ['cir','csv']:
       with p.expect_download()as event:a.locator('.sp-'+ext).click()
@@ -84,11 +96,13 @@ with sync_playwright()as pw:
      a.locator('.sp-repro summary').click()
      v.locator('button').first.click()
      assert a.locator('.sp-net').text_content()!=initial
+     assert obs.inner_text()!=text,(k,text)
      for width in [1240,390]:
       p.set_viewport_size({'width':width,'height':980})
       p.evaluate('w=>document.documentElement.dataset.theme=w>500?"light":"dark"',width)
       p.wait_for_function("Math.abs(document.querySelector('.sp-plot svg').viewBox.baseVal.width-document.querySelector('.sp-plot').clientWidth)<2")
       assert a.evaluate("e=>e.scrollWidth-e.clientWidth<3 && document.documentElement.scrollWidth-window.innerWidth<3")
+      obs.screenshot(path=str(output/f'observe-{k}-{width}.png'))
       if k in ('phase','regulation','exchange','dq'):
        v.screenshot(path=str(output/f'{k}-{width}.png'))
      p.set_viewport_size({'width':1240,'height':980})

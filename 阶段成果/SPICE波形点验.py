@@ -70,7 +70,7 @@ with sync_playwright() as pw:
     data['page']=unquote(p.url.split('/')[-1])
     a.locator('.sp-doc summary').click()
     if k!='phase':
-     a.locator('img').scroll_into_view_if_needed()
+     a.locator('.sp-doc img').first.scroll_into_view_if_needed()
      p.wait_for_function("document.querySelector('.sp-doc img').naturalWidth>150")
     link=a.locator('.sp-links a').first.get_attribute('href')
     if not web:assert '资料归档' in unquote(link),link

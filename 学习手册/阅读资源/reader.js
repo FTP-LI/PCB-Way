@@ -719,3 +719,44 @@ document.addEventListener('DOMContentLoaded',()=>{
   old.before(drawer);drawer.append(old);
  }
 });
+
+// Reader responses stay in this document unless the reader downloads a copy.
+document.addEventListener('DOMContentLoaded',()=>{
+ document.querySelectorAll('details.evidence-test').forEach((item,index)=>{
+  const node=document.createElement('div');
+  node.className='ev-notes';
+  const id='ev-form-'+(index+1);
+  node.innerHTML='<button class="ev-start" type="button" aria-controls="'+id+'" aria-expanded="false">写下我的判断</button>'+
+   '<div id="'+id+'" hidden><p>先写预期，再展开下方两处观测。答题内容只在本页保留，离开前可下载。</p>'+
+   '<label>信号从哪里出发，经过什么，在哪里读回？<textarea rows="2"></textarea></label>'+
+   '<label>这里为什么这样选？换一种方案会怎样？<textarea rows="2"></textarea></label>'+
+   '<label>哪一项观测能区分两种原因？写下预期结果与单位。<textarea rows="3"></textarea></label>'+
+   '<label>核对后，我还需要确认什么？<textarea rows="2"></textarea></label>'+
+   '<button class="ev-save" type="button" disabled>下载本题记录</button><span role="status"></span></div>';
+  const button=node.firstElementChild,panel=node.lastElementChild;
+  const fields=Array.from(panel.querySelectorAll('textarea'));
+  const save=panel.querySelector('button'),status=panel.querySelector('[role=status]');
+  const title=item.querySelector('summary').textContent.trim();
+  const topic=decodeURIComponent(location.pathname.split('/').pop()).replace(/\.html$/,'');
+  button.onclick=()=>{
+   panel.hidden=!panel.hidden;
+   button.setAttribute('aria-expanded',String(!panel.hidden));
+   button.textContent=panel.hidden?'写下我的判断':'收起作答';
+   if(!panel.hidden)fields[0].focus();
+  };
+  panel.oninput=()=>{
+   const n=fields.filter(t=>t.value.trim()).length;
+   save.disabled=!n;
+   status.textContent=n?'已填写'+n+'项，共4项':'';
+  };
+  save.onclick=()=>{
+   const answer=[topic,title,item.querySelector('.ev-condition').textContent.trim(),
+    ...fields.map(t=>t.parentElement.firstChild.textContent+'\r\n'+(t.value.trim()||'待填写'))];
+   const url=URL.createObjectURL(new Blob(['\ufeff'+answer.join('\r\n\r\n')],{type:'text/plain;charset=utf-8'}));
+   const a=document.createElement('a');
+   a.href=url;a.download=topic+'-工程判断-'+(index+1)+'.txt';node.append(a);a.click();a.remove();
+   setTimeout(()=>URL.revokeObjectURL(url),30000);
+  };
+  item.querySelector(':scope > details').before(node);
+ });
+});

@@ -24,6 +24,7 @@
 供配电与保护,TPD4E02B04DQA,25,e2d3d781fe75b7e5476be9f01e7a34ef257c44a87be80ef851c6b9b49e083298,https://www.ti.com/lit/ds/symlink/tpd4e02b04.pdf,第3页区分保护通道、接地脚和可用于直通布线的NC焊盘。
 供配电与保护,ME6118A33PG,17,a7f450566318afe8ad0a90a04ea17a9e1f866f262ba484f01bbda97f0f66f5b7,https://atta.szlcsc.com/upload/public/pdf/source/20180709/C236722_8C795604A62DB63E4DCCB1C55FB5CFAC.pdf,第2页订购表将A33PG对应到固定3.3V、SOT89-3；系列中还有不同引脚排列。
 供配电与保护,RS3236,22,6495c524c51dbfa97351e760f4271e60e2202a266e1109d4dc393867197a10ab,https://datasheet.lcsc.com/datasheet/pdf/c86399afc3f3fc4869e9316b18e15e05.pdf?productCode=C42459590,线性稳压器。对照C.2第2页与C.8第5页的4脚说明，再查C.8第11页的压差测试条件。
+供配电与保护,RS3236,16,f2d7954aca05c1385865aaaa24be0eacfddd54dbe867f8565b50b3b3df197d69,https://uploadcdn.oneyac.com/attachments/files/brand_pdf/%E6%B6%A6%E7%9F%B3/42/64/RUNIC-RS3236_RevC.2.pdf#page=2,润石C.2。第2页核对4脚，再与C.8第5页比较。
 供配电与保护,AMS1117-3.3,8,189a2651878a87d590b768eaa9b44217a3fdf460352ce6ecaff127221282a3f0,https://datasheet.lcsc.com/datasheet/pdf/e6935943fc6b1bbf350a1a0f3e90dc4a.pdf?productCode=C6186,对照推荐工作条件、典型连接与热特性。
 供配电与保护,SS34,3,fb4970875779696914d235bcf954240569302fb325399838f2861d474cbf9760,https://datasheet.lcsc.com/datasheet/pdf/dfa1ff67dea875d0135103ba9ada713a.pdf,核心板D4、D5。MDD的SS32至SS3200系列手册第1页查SS34列，正向压降须同时核对测试电流。
 供配电与保护,BQ76952,87,5d89ba9a52308a06a4361157e715061cf4f9e7292990248d4d6b66123156e3a9,https://www.ti.com.cn/lit/ds/symlink/bq76952.pdf,对照推荐工作条件、典型连接与热特性。
@@ -138,6 +139,7 @@
 感知、显示与接口,8265D2W,2,4e5646b3f9420219a5f047ab45a53fb519765ce8a90a09d9652f94abe4b66888,https://www.mouser.cn/catalog/specsheets/dual_band_wireless_ac_8265_brief-8335500.pdf,Intel产品简介第2页将8265D2W列为M.2 1216；板上有焊点，实装状态待实物核对。
 感知、显示与接口,TPD1E10B06DPYR,33,62f83175c720f1b81789501a5b895f9ea5817647bf5bd639ee39bfbfebb43db3,https://www.ti.com.cn/lit/ds/symlink/tpd1e10b06.pdf,X1SON-2（DPY）。第5页给出I/O电容的测试条件，第22页核对订货后缀。
 感知、显示与接口,TXB0302DQMR,19,00ee943873546d1e9c2250701dd6a30f0e0525011229a86971d62eaa3beef28e,https://bbs.robomaster.com/article/8471,南工骁鹰的调试串口经过U6。J202的U30标为不装，查第6页对数据上拉电阻的要求。
+感知、显示与接口,TXB0302DQMR,19,40e3c46a0a8934ee8fb23d9734871ffbc843d130a393e4c510739a7cc27f5657,https://www.ti.com/lit/ds/symlink/txb0302.pdf,TI独立下载件。对照J202的U30装配选项及南工骁鹰随包原件。
 感知、显示与接口,TJA1044GTK/3,29,8cde29e8d7ccbc2988ec94ba2a4a262c7f2bb87e24ed6515d13012ac796b16a3,https://www.nxp.com/docs/en/data-sheet/TJA1044.pdf,NXP手册第3、5页区分订购型号和引脚；对照VIO、STB及CANH/CANL。
 感知、显示与接口,SN74LVC1T45,42,40d60e2196eafc3085fa5968fc836015a72e63f087312084700e203f5ca95bef,https://www.ti.com.cn/cn/lit/ds/symlink/sn74lvc1t45.pdf,双电源单比特收发器。读DIR连接后再判断信号方向。
 感知、显示与接口,SN65HVD232DR,43,e98fc0c59168c035d7958111924dae7e21e46ab45bdfd6400aef048299d6d716,https://www.ti.com/lit/ds/symlink/sn65hvd232.pdf,ODrive第1页U1。查收发方向和供电条件，第36页确认SOIC-8订购型号。

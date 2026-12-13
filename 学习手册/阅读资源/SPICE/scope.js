@@ -21,6 +21,100 @@
     if(k==='dq')return '当前Iq误差'+fmt(a[i]-b[i],3)+'A。Kp＝'+fmt(h.kp)+'V/A，Ki＝'+fmt(h.ki)+'V/(A·s)。电压矢量上限'+fmt(h.rail,2)+'V，即时模型限幅'+h.clips+'拍，最大|Id|为'+fmt(Math.max(...c.map(Math.abs)),3)+'A。';
     return question[k](x.values,x.y,i);
   }
+  // Compare a first-order estimate and the actual samples displayed on this trace.
+  function observation(k,d,x){
+    const [a,b,c,e,g]=x.values,[v,u,i,z]=x.y;
+    const idx=t=>Math.max(0,Math.min(d.n,Math.round(t*d.n/d.stop)));
+    const at=(s,t)=>s[idx(t)],F=(x,n=3)=>fmt(x,n);
+    const integral=(s,fn)=>s.reduce((total,t,j)=>total+fn(t,j)*(j===0||j===d.n ? .5 : 1),0)*d.stop/d.n;
+    switch(k){
+    case 'divider':{
+      const tau=(270+b)*a/(1+a),target=24/(1+a);
+      return ['等待多久才接近终值？',.11,.8,
+       '分压器的等效电阻为'+F(a/(1+a))+'kΩ。电容在输入变化后仍保持原来的电压，剩余误差按exp(−t/τ)衰减。若目标为阶跃幅度的1%，从斜坡结束起再留4.605τ约'+F(4.605*tau,1)+'ns。',
+       '0.8µs时，中点与最终'+F(target,5)+'V相差'+F((target-at(u,.8))*1000)+'mV。把附加电容调大，比较误差与抑制窄脉冲之间的取舍。这里没有ADC采样开关，1%只对本次阶跃定义。'];
+    }
+    case 'buck':{
+      const heat=integral(u,t=>t*t*.1)/d.stop;
+      return ['电容能同时解决启动、尖峰和发热吗？',5.75,9,
+       '负载在0.1µs内增加0.2A。把电感电流暂看作常数，串阻变化量约'+F(.2*b)+'mV，边沿的寄生电感项约'+F(2*c)+'mV。若随后1µs全由电容补足，电荷项另降'+F(200/a)+'mV。三项峰值出现时刻不同。',
+       '本窗由电感电流平方积分得到0.1Ω直流电阻平均损耗'+F(heat*1000)+'mW。冷启动另算。假设1ms内从0升到3.3V，仅给电容充电就平均需要'+F(3.3*a)+'mA。网表从3.3V开始，未计算冷启动限流、开关损耗与结温。'];
+    }
+    case 'storage':{
+      return ['先看接线端，还是先看储能电压？',85,200,
+       '85µs时电流升到3.5A，斜率为0.1A/µs。预计接线端比电芯低3.5R＋0.1L＝'+F(3.5*b+.1*c)+'mV（R用mΩ，L用nH）。波形差值'+F(1000*(at(u,85)-at(v,85)))+'mV。',
+       '200µs处斜率为零，差值回到'+F(1000*(at(u,200)-at(v,200)))+'mV。全窗串阻发热量∫I²Rdt约'+F(integral(i,t=>t*t*b)*1e-6,5)+'mJ。先只改L，再只改R，观察平台和边沿分别怎样移动。'];
+    }
+    case 'kelvin':{
+      return ['改取样点能消掉多少假电流？',3,6,
+       '3µs时电流4A、变化率4A/µs。取样铜阻引入'+F(4*a)+'mV，磁耦合等效项引入'+F(4*b)+'mV。用2mΩ换算，波形多报'+F((at(v,3)-at(u,3))/2)+'A。',
+       '6µs平台的电感项消失，残余应为8R÷2＝'+F(4*a)+'A。把共用铜阻设为0，看边沿为何仍有偏差。缩短共享路径与减小取样回路面积解决不同问题。'];
+    }
+    case 'phase':{
+      const err=t=>(at(u,t)-1.65)/.05-at(i,t);
+      return ['采样靠近哪一端更可靠？',1.1,3.4,
+       '6A平台从1到3.5µs。按1.65V零点和50mV/A反算，1.1µs误差为'+F(err(1.1))+'A，3.4µs为'+F(err(3.4))+'A。误差的正负由拾取尖峰与两级滤波共同决定。',
+       '上升沿拾取电压为12L＝'+F(12*a)+'mV。R35与C29单独达到1%剩余误差约需'+F(.4605*b)+'µs。先减小L，再增大C29。若采样窗口不足，电路带宽、触发和转换时间必须一起核算。'];
+    }
+    case 'gate':{
+      const peak=Math.max(...u.map(Math.abs)),loss=integral(u,t=>t*t*a);
+      return ['电流尖峰和栅阻热耗如何分开读？',25,120,
+       '线性模型总电阻为'+F(2+a)+'Ω，临界阻尼电阻2√(L/C)约'+F(2*Math.sqrt(b/5.117))+'Ω。较小栅阻有利于快速充电，也会加重振铃。当前网格的电流绝对峰值为'+F(peak)+'A。',
+       '按∫I²R13dt估计，单次上升过程在当前窗口内耗散'+F(loss)+'nJ。假设下降过程完全对称、每秒2万周期，栅阻约耗散'+F(loss*.04)+'mW。窗口末仍在充电时积分偏低。真实米勒平台要按栅电荷曲线核对。'];
+    }
+    case 'bus':{
+      const im=3.3/(a+.01),rise=.8473*a*b;
+      return ['上拉更强，低电平付出什么代价？',.4,1,
+       '释放后从30%升到70%需要RC×ln(0.7/0.3)，约'+F(rise,1)+'ns。假设教学预算300ns，当前电容允许的最大上拉电阻约'+F(300/(.8473*b))+'kΩ。',
+       '拉低时模型开关导通电阻10Ω，电流约'+F(im)+'mA，上拉电阻发热功率约'+F(im*im*a)+'mW。将阻值调小，检查低电平灌电流。再按真实器件速率、门限和允许电流核定，不能只看上升时间。'];
+    }
+    case 'foc':{
+      const loss=integral(u,(t,j)=>((t+i[j])**2+t*t+i[j]**2)*b)/d.stop;
+      return ['电感改纹波，电阻怎样改变损耗？',20.83,104.17,
+       '按每相串联值计算，电气时间常数(L相＋L线)/(R相＋R线)约'+F((a+c)/(.1+b*.001))+'µs。显示时间只有125µs。比较第一、第三周期时先判断电流是否已接近稳态。',
+       '用Ia＝−Ib−Ic重建第三相，三条线束的∫ΣI²Rdt除以窗口长度得到'+F(loss)+'mW。先只改线束电阻，再改相电感。这里固定占空比，闭环对电压不足的反应请切到FOC电流环。'];
+    }
+    case 'regulation':{
+      const first=idx(150),last=idx(280),bottom=Math.min(...v.slice(first,last)),j=v.indexOf(bottom,first);
+      return ['负载加上去，谁先补电流？',150,j*d.stop/d.n,
+       '负载增量为'+F(a)+'A。假设刚开始1µs内电感电流来不及变化，线性加载的缺口是三角形。估算电容项下降'+F(500*a/b)+'mV，结束时5mΩ串阻项另降'+F(5*a)+'mV。',
+       '加载区最低点在'+F(j*d.stop/d.n)+'µs，相对3.3V下降'+F(1000*(3.3-bottom))+'mV，此时电感电流'+F(u[j])+'A。比较两条延迟曲线。单纯提高积分增益会让持续偏差积累得更快，延迟未变时也可能加深过冲。'];
+    }
+    case 'exchange':{
+      const net=integral(v,(t,j)=>t*i[j])*.001,loss=integral(i,t=>t*t*b)*1e-6,delta=.5*a*(u.at(-1)**2-u[0]**2);
+      return ['充放电之后，能量差去了哪里？',120,380,
+       '以流入为正。对接线端电压与电流逐点相乘并做梯形积分，净输入为'+F(net,5)+'J。由½C(V末²−V初²)独立得到储能变化'+F(delta,5)+'J。',
+       '两者相差'+F(net-delta,5)+'J，串阻积分∫I²Rdt约'+F(loss,5)+'J。游标分别检查放电和回充时的功率符号。剩余差额要考虑显示网格的积分误差。端口在串阻外、线电感内，未包含变换器损耗。'];
+    }
+    case 'dq':{
+      const rail=.8*b/Math.sqrt(3),prop=.0001*c*a;
+      return ['跟不上目标，是延迟还是电压不够？',1.125,3.5,
+       '首个正阶跃按设计电感100µH得到比例项'+F(prop)+'V，共享电压上限为0.8Vbus/√3＝'+F(rail)+'V。'+(prop>rail?'仅比例项已经超出上限。':'比例项未越界，仍要叠加积分项和d轴需求。'),
+       '若全部电压用于q轴，忽略电阻与反电动势，从静止到目标至少需L实际I/V限≈'+F(e*a/rail)+'µs。3.5ms时d轴扰动仍在，q轴实际为'+F(at(u,3.5))+'A。先提高母线观察限幅，再只改反馈延迟比较振铃。'];
+    }
+    }
+  }
+  function mountObservation(ui,key,d,slider,cursor){
+    const test=document.createElement('details');
+    test.className='sp-observe';
+    test.innerHTML='<summary></summary><p></p><p></p><div><button type="button"></button><button type="button"></button></div>';
+    ui.append(test);
+    return x=>{
+      const [title,t0,t1,estimate,compare]=observation(key,d,x);
+      test.firstElementChild.textContent='波形复算　'+title;
+      const [p,q]=test.querySelectorAll('p');
+      p.textContent=estimate;q.textContent=compare;
+      test.querySelectorAll('button').forEach((btn,j)=>{
+        const sample=Math.max(0,Math.min(d.n,Math.round((j?t1:t0)*d.n/d.stop)));
+        btn.textContent='读'+(j?'B':'A')+'点　'+fmt(sample*d.stop/d.n,3)+d.unit;
+        btn.onclick=()=>{
+          slider.value=sample;cursor();
+          slider.focus({preventScroll:true});
+          ui.querySelector('.sp-time').scrollIntoView({block:'center'});
+        };
+      });
+    };
+  }
   function setup(box){
     const root=box.dataset.spice,ex=extensions[root],tabs=box.querySelector('.rt-tabs');
     let stop;
@@ -127,7 +221,9 @@
       });
       cursor();
     }
+    const refreshObservation=mountObservation(ui,key,d,slider,cursor);
     function show(x){
+      refreshObservation(x);
       current=x;compareDelay();bode?.update(x);
       $('.sp-net').textContent=x.deck;
       box.dataset.case=x.id;
