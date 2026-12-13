@@ -140,6 +140,9 @@ XU5 amp pos low vcc 0 vcc 0 INA240A2
 R35 amp pin 100
 C29 pin 0 4.7n</pre>
 <p>这份原厂PSpice模型在桌面ngspice47中使用兼容模式。在独立测试目录的<code>.spiceinit</code>中写入<code>set ngbehavior=psa</code>，运行时去掉<code>-n</code>以读取该设置。先用3.3V供电、12V共模和6mV差分输入核对OUT约1.95V，再接回工程信号。网页“原厂模型对照”保留对应测试条件。</p></details></section>
+<section id="bode"><h2>从阶跃响应到波特图</h2>
+<p>在<a href="../../全书模块与学习目标.html#spice">SPICE波形实验</a>中进入Buck闭环、双向充放电或FOC电流环。先用瞬态原理图对比0拍和1拍。接着在同页的交互波特图下下载扫频包。解压后打开文件名含zoom的.cir，运行并添加<code>V(num)/V(den)</code>。<a href="stability/bode-full.jpg" target="_blank" rel="noopener">查看FOC全频段实机图</a>。</p>
+<p>同一幅LTspice图中，连续线读左侧增益，点线读右侧相位。先在0dB交点查看还差多少度到−180°，再在−180°处查看还差多少dB到0dB。每章都附交越区放大截图。改变网页参数后重新导出扫频网表。瞬态文件用时间轴，扫频文件用频率轴，两者分别核对。</p></section>
 <section id="check"><h2>六、从日志和读数定位问题</h2>
 <details><summary>闭环原理图提示找不到.inc文件</summary><p>将整个对照包解压到同一目录。04区引用的-memory.inc包含时钟、积分和保持电路。若只有一个文件，可直接打开同包的LTspice文本网表，反馈已写入该文件。曲线设置.plt只负责显示。波形纵轴过宽时右键修改上下限，先排除UIC在零时刻的初始化记录。</p></details>
 <details><summary>波形窗全黑，或图形与新参数不符</summary><p>先看横轴是否到达2µs。原理图点击PIN导线，文本版用Plot Settings → Add trace。切换交流与瞬态时请用不同文件名，旧的同名.plt可能沿用线性轴或旧表达式。把网表单独复制到新目录再运行。绘图残影可在波形窗按F5重画。</p></details>

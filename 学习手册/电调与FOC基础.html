@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>电调与FOC基础</title><link rel="stylesheet" href="阅读资源/SPICE/scope.css?feedback=1"><script defer src="阅读资源/SPICE/foc.js?pack=1"></script><script defer src="阅读资源/SPICE/circuits.js?feedback=1"></script><script defer src="阅读资源/SPICE/ng.js?live=1"></script><script defer src="阅读资源/SPICE/scope.js?feedback=1"></script><link rel="stylesheet" href="阅读资源/交互实验.css"><script defer src="阅读资源/交互实验.js"></script><link rel="stylesheet" href="阅读资源/工程精读.css"><link rel="stylesheet" href="阅读资源/reader.css"><link rel="stylesheet" href="阅读资源/导学.css"><script src="阅读资源/reader.js" data-guide></script><link rel="stylesheet" href="阅读资源/器件手册.css"><script defer src="阅读资源/器件手册.js" data-marker="../资料归档/主要器件数据手册/本机归档标记.png"></script><script defer src="本地原件导航.js" data-marker="../资料归档/主要器件数据手册/本机归档标记.png"></script><script defer src="阅读资源/换相与电流投影.js"></script>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>电调与FOC基础</title><link rel="stylesheet" href="阅读资源/SPICE/scope.css?feedback=1"><script defer src="阅读资源/SPICE/foc.js?pack=1"></script><script defer src="阅读资源/SPICE/circuits.js?feedback=1"></script><script defer src="阅读资源/SPICE/ng.js?live=1"></script><link rel="stylesheet" href="阅读资源/SPICE/stability.css"><script defer src="阅读资源/SPICE/stability.js"></script><script defer src="阅读资源/SPICE/scope.js?bode=1"></script><link rel="stylesheet" href="阅读资源/交互实验.css"><script defer src="阅读资源/交互实验.js"></script><link rel="stylesheet" href="阅读资源/工程精读.css"><link rel="stylesheet" href="阅读资源/reader.css"><link rel="stylesheet" href="阅读资源/导学.css"><script src="阅读资源/reader.js" data-guide></script><link rel="stylesheet" href="阅读资源/器件手册.css"><script defer src="阅读资源/器件手册.js" data-marker="../资料归档/主要器件数据手册/本机归档标记.png"></script><script defer src="本地原件导航.js" data-marker="../资料归档/主要器件数据手册/本机归档标记.png"></script><script defer src="阅读资源/换相与电流投影.js"></script>
 <script defer src="阅读资源/板载温度与限流.js"></script>
 <style>
 .temp-figs{display:grid;grid-template-columns:1fr 1.55fr 1fr;gap:1rem;align-items:end}
@@ -212,6 +212,39 @@ float pwm_phase = phase + phase_vel *
 <details><summary>网表怎样把测量值送回控制器</summary><p>原理图的04区引用<code>dq-memory.inc</code>。用文本编辑器打开，找到clkA和clkB。A相把下一状态写入第一组保持电容。两相之间留有间隔，B相再将它送到输出。这样积分器和控制器读到的是同一次采样。保持电容用于表示数字记忆，实板上无需添加这些元件。</p><p>lag＝0使用当前反馈，lag＝1使用上一拍的反馈。点“用ngspice复算”后实线来自网表，虚线仍由网页按另一档延迟独立计算。取消勾选可恢复默认参数对比。网页用理想采样时刻，网表用很短的充电窗口，阶跃附近会有小差值。对照情景的原理图固定在下方，当前调参结果用桌面网表按钮导出。</p></details>
 <p class="loop-result">LTspice实机对照　1～3ms最大Iq从0拍的9.79455A变为1拍的14.87533A。<a href="阅读资源/SPICE/ltspice/dq.zip" download>下载FOC双轴电流闭环原理图与网表</a>。运行截图和测量表在“桌面软件与波形回读”中。</p></div></div><p data-only="basic"><strong>动手观察　</strong>把游标移到第三周期的线电压脉冲前后，再移回104.17µs附近。先只把相电感减半，再提高每相线束电阻。比较同一时刻的Iq、第三周期均值与峰峰值。</p>
 <div class="sp-view">正在准备电路计算…</div>
+<section hidden data-only="extra" class="bode-section" id="stability-dq">
+<h3>FOC电流环的稳定性</h3>
+<p>为什么提高带宽反而让电流在目标两侧来回摆动？先点“对照情景”，看6500rad/s、80µH和1拍。定位两个交点，观察它们相隔多远。</p>
+<details><summary>一　从负反馈推导波特图与稳定裕度</summary>
+<p>在给定值不动时，假想给误差输入叠加一个很小的正弦扰动。沿控制器、被控对象和传感器走一圈，先不计求差处的负号，得到复数比值L。若返回信号已经反相180°，求差会再反相一次。此时幅值恰好相等就能维持振荡。用e＝r−Hy、y＝PCe消去e，得到下式。</p>
+<div class="bd-eq">L＝C·P·H　　 y/r＝PC/(1＋L)　　 e/r＝1/(1＋L)</div>
+<p>当L接近−1，分母变小，微小扰动也可能激起明显的振铃。令L＝a＋jb，横轴按对数频率排列，纵轴分别画20log₁₀√(a²＋b²)和atan2(b,a)的连续相角。单位幅比对应0dB。曲线向右一大格若频率增加十倍，积分器幅值就下降20dB，相位为−90°。</p>
+<p><strong>先读相位裕度PM。</strong>在幅值过0dB的频率f<sub>c</sub>，相位距−180°还差多少？例如−150°再滞后30°就到临界。纯延时τ的幅值为1，相角为−360°·f·τ。对单一串联延时，新增延时预算约为PM/(360°·f<sub>c</sub>)。反馈有并行支路时，需要分别相加后重算。</p>
+<p><strong>再读增益裕度GM。</strong>在相位到−180°的频率f<sub>π</sub>，要把幅值乘以多少才到1？令k·|L|＝1，得到GM＝−20log₁₀|L|，允许的临界倍数为10<sup>GM/20</sup>。这对应等比例改变整个环路增益。只改Kp还会移动PI零点。</p>
+<p>程序只扫到采样频率的一半，包含该端点。对每个跨越区间用二分法定位，负实轴按相差360°等价处理。卡片取绝对裕度最小的交点，下方列出全部检出的交点。无交点时检查频段和极点。多交点、积分环节或储能状态都需要再查闭环根。</p>
+<p><strong>用极点区分几种现象。</strong>令q＝z⁻¹，写L＝N(q)/D(q)。把D＋N乘以足够高次的z消去负幂，求根z＝ρe<sup>jθ</sup>。每拍幅度乘ρ，振铃频率为|θ|/(2πT)。所有根模小于1时，线性扰动衰减。若共轭根越出单位圆，振幅逐拍放大，正实根大于1则是单调偏离。最大模可能来自一个慢实根，不能直接用它估算振铃频率。</p></details>
+<details><summary>二　从原图、控制器到离散传递函数</summary><p><strong>从采样时刻到电压指令。</strong>沿ODrive v3.5的R27、R28和U4的SO1、SO2追到两轴电流。转子固定时，忽略交叉耦合与反电势，单轴满足L·di/dt＋Ri＝v。拉普拉斯变换后P(s)＝1/(Ls＋R)。</p>
+<p>在<code>motor.cpp</code>第297～302行，<code>Motor::update_current_controller_gains()</code>按标称L₀和R₀设Kp＝ω<sub>b</sub>L₀、Ki＝ω<sub>b</sub>R₀。若参数匹配，PI零点抵消绕组极点，连续开环为ω<sub>b</sub>/s，闭环为ω<sub>b</sub>/(s＋ω<sub>b</sub>)。因此ω<sub>b</sub>是设计起点，实测交越需要计入保持、延迟和电感偏差。</p>
+<p>标称100µH、0.10Ω时，6500rad/s给出0.65V/A和650V/(A·s)，PI零点在1000rad/s。实际80µH把对象极点推到1250rad/s，高频电流增益约为标称的1.25倍。按<code>foc.cpp</code>第119～154行，未限幅时积分量在输出后更新。</p><p>数字PI先用已有积分量算输出，再把本次误差存到下一拍。写成u[k]＝Kp·e[k]＋I[k]，I[k＋1]＝I[k]＋Ki·T·e[k]。令q＝exp(−j2πfT)，消去I得下式。d表示额外等待的采样拍数，d＝0仍有保持过程。</p>
+<div class="bd-eq">C<sub>PI</sub>(q)＝Kp＋KiTq/(1−q)＝[Kp＋(KiT−Kp)q]/(1−q)</div>
+<p>在T＝125µs内令端电压不变，解一阶微分方程。电流从i[k]向v[k]/R指数靠拢，距离缩小为原来的a倍。移项并做z变换得到</p>
+<div class="bd-eq">a＝exp(−RT/L)　　 i[k＋1]＝ai[k]＋(1−a)v[k]/R<br>P(z)＝(1−a)q/[R(1−aq)]<br>L(z)＝C<sub>PI</sub>(q)·q<sup>d</sup>·P(z)</div>
+<p><code>dq-memory.inc</code>中oldq和oldd只延迟反馈。对象分子已有q，代表本拍电压作用到下一拍电流。若把它算作额外采样延迟，就会重复计入一拍。限幅后两轴共享电压预算，积分量乘0.99，单轴线性式只描述恢复到线性区之后的局部变化。</p></details>
+<p><strong>三　交互波特图</strong>　下方参数与上方时域实验同步。点图或拖动游标读数。波特图的实线和虚线始终只比较反馈延迟，幅值重合时看下图的相位差。</p>
+<div class="bode-ui"></div>
+<details><summary>四　用交越频率预测振铃，再核对瞬态</summary><p>对照情景下0dB交越约1256.92Hz。1拍多耗360°×1256.92/8000≈56.56°，PM从62.90°降到6.34°。1拍时相位在1349.46Hz到达−180°，GM只剩0.559dB，临界倍数约1.066。按6500×1.066估算，带宽参数到约6930rad/s就接近临界。</p>
+<p><strong>检验预测。</strong>只改为7000rad/s，PM约−1.01°，共轭根约0.489±j0.878，模约1.00493。每拍幅度增约0.49%，预测振铃周期约0.74ms。改为1800rad/s，PM约72.01°。回到6500rad/s，把母线从12V升到24V，频响保持相同，电压限幅却会变。对照情景下1～3ms的LTspice最大Iq由9.79455A升至14.87533A，其中包含限幅的影响。</p><p><strong>独立验证振铃频率。</strong>从下方扫频包打开<code>dq-ring.cir</code>。它运行带采样保持电路的瞬态分析，仍用1拍。把目标降到1A以避开电压限幅，取1ms以后的46个样本，y＝I(Lq)−1A，阶数为3。从阶跃时刻加0.98T开始，每隔T取一次，避开开关更新窗口。</p>
+<p>设阶数为n，用最小二乘把本次偏差拟合成前n次偏差的加权和，得到y[k]＝a₁y[k−1]＋…＋aₙy[k−n]。解zⁿ−a₁zⁿ⁻¹−…−aₙ＝0，挑出虚部为正的根，用相角除以2πT。这个过程只读取LTspice时域数据。6500rad/s时共轭极点模理论值0.96827，瞬态拟合值0.96827。理论频率1326.08Hz，拟合1326.00Hz。再打开<code>dq-grow.cir</code>，仅改为7000rad/s。两次取样窗口内V(scale)都为1。此时理论频率1352.94Hz，拟合1352.87Hz，极点模理论与拟合都约1.00493。这次增幅可在未限幅时观察到。</p></details>
+<details class="bd-lt"><summary>五　LTspice扫频操作与实机截图</summary>
+<p><a href="阅读资源/SPICE/stability/dq-ac.zip" download>下载FOC电流环扫频网表与绘图设置</a>　<a href="阅读资源/SPICE/ltspice/dq.zip" download>下载FOC电流环瞬态原理图</a></p>
+<p>解压后保留同名.cir与.plt。先打开<code>dq-zoom-ac.cir</code>，点Run。它用对照情景的1拍设置放大交越区。再打开<code>dq-ac.cir</code>跑全频段，文件名含zero的为0拍。上方导出按钮按当前参数重新生成全频段网表。</p>
+<p>在扫频分析中，若图窗为空，选Plot Settings中的Add Trace，输入<code>V(num)/V(den)</code>后确认。检查左轴是dB、右轴是度。点击曲线名放置游标，先找实线过0dB处并读虚线相位，再找虚线到−180°处并读实线幅值。LTspice在同一窗叠画幅相，网页则分上下两图显示。</p>
+<figure class="lt-shot"><a href="阅读资源/SPICE/stability/bode-trace.jpg" target="_blank" rel="noopener"><img loading="lazy" src="阅读资源/SPICE/stability/bode-trace.jpg" alt="LTspice实机操作，添加环路增益表达式"></a><figcaption>添加环路增益表达式</figcaption></figure>
+<figure class="lt-shot"><a href="阅读资源/SPICE/stability/dq-bode.jpg" target="_blank" rel="noopener"><img loading="lazy" src="阅读资源/SPICE/stability/dq-bode.jpg" alt="LTspice实机操作，FOC电流环交越区"></a><figcaption>FOC电流环交越区</figcaption></figure>
+<p>全频段每十倍频程200点。若曲线压在一起，可缩放或运行交越区文件。相位跳到正值时先加减360°接续。同一交越附近可用相邻点插值，网页卡片用二分法细化。直接修改Ts会改变延迟，却不会更新已经写入的PI和对象系数。请用页面重新导出。</p>
+<p>网表中Vtest施加单位交流激励，每节传输线的特性阻抗和终端均为1Ω，理想缓冲器隔开各节，因而每节只增加q。Bnum和Bden把各抽头按N、D系数加权。LTspice独立求解这些电路的复数比值。这里验证离散线性模型的频响，限幅和抗积分饱和留给配套.asc的瞬态分析，实板还需确认采样时刻、传感器带宽与实际工作点。</p>
+<p>参考资料　<a href="https://www.mathworks.com/help/control/ref/dynamicsystem.allmargin.html">多交点与稳定裕度</a>　<a href="https://ltspicehelpmanual.azurewebsites.net/tlosslesstransmissionline.htm">LTspice无损传输线</a></p>
+</details></section>
 <details class="sp-answer" data-only="basic"><summary>核算波形与判断原因</summary><p>104.17µs附近三路高侧都在导通，线电压为零，基准Iq仍约2.73A。此时若直接把两个低侧分流读数代入，很可能丢掉真实电流。先比较采样事件与导通区间，再检查采样电角。若只有脉冲期间斜率不符，再从电感、线阻和实测母线电压入手。</p></details>
 <details class="desktop-panel"><summary>桌面软件与波形回读</summary>
  <p>第一次运行时，先看<a href="阅读资源/SPICE/仿真软件实操.html#lt">LTspice放探针</a>或<a href="阅读资源/SPICE/仿真软件实操.html#ng">ngspice运行命令</a>。下方导出的是当前电路。切换模式或调整参数后请重新导出。</p>

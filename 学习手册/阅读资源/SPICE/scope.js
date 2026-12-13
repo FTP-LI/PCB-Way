@@ -66,6 +66,7 @@
     let current,pts,span,left=71,width;
     let pair=null;
     const loop=key!==root, lagIndex=key==='exchange'?5:4;
+    const bode=loop?window.bodeLab?.mount($('.bode-ui'),key,d,set):null;
     const legend=$('.sp-key'),originalLegend=legend.innerHTML;
     if(loop){
       legend.insertAdjacentHTML('beforebegin','<div class="feedback-pair"><label><input type="checkbox" checked>只比较反馈延迟</label><p></p></div>');
@@ -127,7 +128,7 @@
       cursor();
     }
     function show(x){
-      current=x;compareDelay();
+      current=x;compareDelay();bode?.update(x);
       $('.sp-net').textContent=x.deck;
       box.dataset.case=x.id;
       draw();
@@ -219,6 +220,7 @@
     desk.querySelector('.desktop-signals').textContent=signals;
     desk.querySelector('.desktop-task').textContent=tasks[key];
     function clearReadback(invalid=false){
+      if(invalid)bode?.invalid();
       feedback.textContent='';importer.value='';
       ng.disabled=lt.disabled=importer.disabled=invalid;
     }
@@ -273,7 +275,7 @@
     set(archive?d.ref:initial);
     const observer=new ResizeObserver(()=>{if(plot.clientWidth&&width!==Math.max(250,Math.round(plot.clientWidth)))draw()});
     observer.observe(plot);box.dataset.ready=key;
-    return ()=>{revision++;cancelAnimationFrame(raf);observer.disconnect()};
+    return ()=>{revision++;cancelAnimationFrame(raf);observer.disconnect();bode?.destroy()};
   }
   document.querySelectorAll('[data-spice]').forEach(setup);
 })();
