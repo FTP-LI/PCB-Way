@@ -1,0 +1,75 @@
+"""Check the handbook entry, reader guides, and lesson links in both themes."""
+from pathlib import Path
+import sys,re,json
+from urllib.parse import unquote,urljoin,urlsplit,quote
+root=Path.cwd()
+sys.path.insert(0,str(root/'资料归档/机器人硬件番外/验页工具'))
+from playwright.sync_api import sync_playwright
+web='--online' in sys.argv
+url='https://ftp-li.github.io/PCB-Way/' if web else (root/'index.html').as_uri()
+out=root/'资料归档/全书交互/阅读顺序'/('online' if web else 'offline')
+out.mkdir(exist_ok=True,parents=True)
+problems=[];seen=[]
+def getpage(p,u):
+ p.goto(u,wait_until='domcontentloaded',timeout=75000)
+def size(p,w):
+ p.set_viewport_size(dict(width=w,height=860))
+ p.evaluate("""async dark=>{
+ document.documentElement.dataset.theme=dark?'dark':'light';
+ await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+ }""",w==390)
+ return p.evaluate("""()=>[document.documentElement.scrollWidth,window.innerWidth]""")
+def check(p,u,i):
+ getpage(p,u)
+ name=unquote(urlsplit(p.url).path.split('/')[-1])
+ a=p.locator('.lesson-guide')
+ a.wait_for(state='visible')
+ a.locator('summary').click()
+ addr=a.locator('.lesson-exit a').get_attribute('href')
+ assert (root/'学习手册'/unquote(urlsplit(p.url).path).split('/学习手册/')[-1]).parent.joinpath(addr).exists(),addr
+ n=a.locator('.lesson-jumps a').count()
+ assert n==(2 if 'OpenIPC' in name else 3),(n,name)
+ for w in (1280,390):
+  page,view=size(p,w)
+  if page>view+2:problems.append([name,w,page])
+  if i in (0,1,10,28,43):
+   p.evaluate('window.scrollTo({top:0,behavior:"instant"})')
+   p.screenshot(path=out/(str(i)+'-'+str(w)+'.png'))
+ for jump in a.locator('.lesson-jumps a').all():
+  href=unquote(jump.get_attribute('href')[1:])
+  jump.evaluate('e=>e.click()')
+  assert p.evaluate("id=>document.getElementById(id)?.getClientRects().length>0",href),(name,href)
+ seen.append(name)
+with sync_playwright() as pw:
+ b=pw.chromium.launch(executable_path='C:/Program Files/Google/Chrome/Application/chrome.exe',args=['--disable-quic'])
+ p=b.new_page(offline=not web)
+ p.set_default_timeout(45000 if web else 4000)
+ p.on('pageerror',lambda e:problems.append(str(e)[:170]))
+ getpage(p,url)
+ for w in (1280,390):
+  assert size(p,w)==[w,w]
+  p.screenshot(path=out/('home-'+str(w)+'.png'))
+ for j in range(5):
+  getpage(p,url)
+  entry=p.locator('a.start') if not j else p.locator('.home-route li').nth(j-1).locator('a').first
+  with p.expect_navigation(wait_until='domcontentloaded',timeout=75000):entry.click()
+  assert p.locator('h1').count()>=1
+ getpage(p,url)
+ p.locator('a[href$="全书模块与学习目标.html#experiments"]').first.click()
+ p.locator('.sim-category').first.wait_for(state='attached')
+ urls=p.locator('.sim-category a').evaluate_all("es=>Array.from(new Set(es.map(a=>a.href.split('#')[0])))")
+ print('unique targets',len(urls),flush=True)
+ assert len(urls)==48
+ for i,u in enumerate(urls):
+  for attempt in range(3 if web else 1):
+   try:
+    check(p,u,i)
+    if i%8==0:print(i,seen[-1],flush=True)
+    break
+   except Exception as e:
+    print(i,unquote(u).split('/')[-1],str(e)[:140],flush=True)
+    if attempt==(2 if web else 0):problems.append([i,str(e)[:140]])
+ b.close()
+(out/'routes.json').write_text(json.dumps([seen,problems],ensure_ascii=False),encoding='utf8')
+print('Checked',len(seen),'problems',len(problems),problems[:4])
+assert len(set(seen))==48 and not problems

@@ -93,9 +93,15 @@ def chapter(index,k):
 with sync_playwright() as pw:
  browser=pw.chromium.launch(executable_path='C:/Program Files/Google/Chrome/Application/chrome.exe',args=['--disable-quic'])
  p=browser.new_page(offline=not web)
- p.set_default_timeout(45000 if web else 6500)
+ p.set_default_timeout(90000 if web else 6500)
  p.on('pageerror',lambda e:errors.append(str(e)[:180]))
- for i,k in [(1,'regulation'),(2,'exchange'),(7,'dq')]:chapter(i,k)
+ for i,k in [(7,'dq'),(1,'regulation'),(2,'exchange')]:
+  for trial in range(3 if web else 1):
+   try:
+    chapter(i,k);break
+   except Exception as exc:
+    print(k,p.url,str(exc)[:230],flush=True)
+    if not web or trial==2 or errors:raise
  browser.close()
 assert len(records)==3 and not errors
 (dest/'checks.json').write_text(json.dumps(records,indent=1),encoding='utf8')
