@@ -148,6 +148,64 @@ quit
                     raw=hashlib.sha256((dst/'wave.dat').read_bytes()).hexdigest(),
                     low=data[:,1:].min(0).tolist(),high=data[:,1:].max(0).tolist())
 
+# Preserve all seven decimal places. Integer second differences concentrate near
+# zero even on ramps. Use zero runs and unsigned base-128 integers for offline JS.
+def encode(trace):
+    import base64
+    stream=bytearray()
+    def put(n):
+        while n>=128:
+            stream.append(128 | (n & 127))
+            n >>= 7
+        stream.append(n)
+    prev=slope=zeros=0
+    for x in trace:
+        sample=round(x*10000000)
+        diff=sample-prev
+        a=diff-slope
+        prev,slope=sample,diff
+        if not a:
+            zeros+=1
+            continue
+        if zeros:put(0);put(zeros);zeros=0
+        put(2*a if a>0 else -2*a-1)
+    if zeros:put(0);put(zeros)
+    return base64.b64encode(stream).decode('ascii')
+
+decoder="""(d=>{
+  function unpack(encoded){
+    const bytes=atob(encoded),values=[];
+    let i=0,slope=0,value=0;
+    function get(){
+      let total=0,mul=1,b;
+      do{
+        if(i>=bytes.length)throw Error('Incomplete SPICE trace');
+        b=bytes.charCodeAt(i++);
+        total+=(b%128)*mul;
+        mul*=128;
+      }while(b>=128);
+      return total;
+    }
+    while(i<bytes.length){
+      const a=get(),count=a===0?get():1;
+      slope+=a%2?-(a+1)/2:a/2;
+      for(let n=0;n<count;n++)values.push((value+=slope)/10000000);
+    }
+    if(values.length!==d.n+1)throw Error('SPICE trace length mismatch');
+    return values;
+  }
+  for(const run of Object.values(d.runs))run.y=run.y.map(unpack);
+  window.spiceRuns=window.spiceRuns||{};
+  window.spiceRuns[d.key]=d;
+})"""
+
+def export(key,data):
+    data['key']=key
+    for run in data['runs'].values():
+        run['y']=[encode(trace) for trace in run['y']]
+    encoded=json.dumps(data,ensure_ascii=False,separators=(',',':'))
+    (assets/(key+'.js')).write_text(decoder+'('+encoded+');\n',encoding='utf8',newline='\n')
+
 def build(exe,keys):
     ver=subprocess.check_output([exe,'-v']).decode(errors='replace')
     assert 'ngspice-47' in ver, ver[:128]
@@ -166,7 +224,7 @@ def build(exe,keys):
             data['runs'][run['id']]=run
             manifest.append(check)
         (archive/'runs'/key/'results.json').write_text(json.dumps(manifest,indent=2))
-        (assets/(key+'.js')).write_text('window.spiceRuns=window.spiceRuns||{};window.spiceRuns.'+key+'='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf8',newline='\n')
+        export(key,data)
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('--exe',default=next((archive/'tools').rglob('ngspice_con.exe'),shutil.which('ngspice')))

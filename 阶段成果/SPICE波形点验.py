@@ -41,12 +41,12 @@ with sync_playwright() as pw:
  b=pw.chromium.launch(executable_path='C:/Program Files/Google/Chrome/Application/chrome.exe',args=['--disable-quic'])
  context=b.new_context(offline=not web,viewport={'width':1240,'height':960})
  p=context.new_page()
- p.set_default_timeout(14000 if web else 5000)
+ p.set_default_timeout(55000 if web else 5000)
  p.on('pageerror',lambda e:errors.append(str(e)[:160]))
  for j in range(8):
   for t in range(3 if web else 1):
    try:
-    p.goto(url,wait_until='domcontentloaded',timeout=30000)
+    p.goto(url,wait_until='domcontentloaded',timeout=60000)
     p.locator('a[href$="#spice"]').first.click()
     p.locator('.sp-index a').nth(j).click()
     a=p.locator('.sp-lab[data-ready]')
@@ -54,6 +54,18 @@ with sync_playwright() as pw:
     assert p.url.endswith('#'+a.get_attribute('id')),p.url
     k=a.get_attribute('data-spice')
     data=a.evaluate(check)
+    dataset=p.evaluate('k=>window.spiceRuns[k]',k)
+    runs=root/'资料归档/SPICE实验/runs'/k
+    if runs.is_dir():
+     import numpy as np
+     grid=np.linspace(0,dataset['stop']*(1e-9 if dataset['unit']=='ns' else 1e-6),dataset['n']+1)
+     for code,case in dataset['runs'].items():
+      path=runs/code
+      assert case['deck'].encode()==(path/'case.cir').read_bytes()
+      raw=np.loadtxt(path/'wave.dat',skiprows=1)
+      expected=np.array([np.interp(grid,raw[:,0],v) for v in raw[:,1:].T]).round(7)
+      assert np.array_equal(expected,case['y']), (k,code)
+     data['points']=sum(len(v) for run in dataset['runs'].values() for v in run['y'])
     data['page']=unquote(p.url.split('/')[-1])
     a.locator('.sp-doc summary').click()
     if k!='phase':
