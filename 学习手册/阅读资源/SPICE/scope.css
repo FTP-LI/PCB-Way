@@ -40,3 +40,25 @@ html[data-theme] .sp-lab .sp-links{margin:.55rem 0}
 @media print{.sp-actions,.sp-lab input{display:none}.sp-view{break-inside:avoid}}
 .sp-doc img{display:block;width:auto;max-width:100%;height:auto;max-height:24rem;margin:.85rem auto;object-fit:contain;background:white;cursor:zoom-in}
 html[data-theme] .sp-index a strong{color:var(--link)}
+
+/* Live controls */
+html[data-theme] .sp-lab [hidden]{display:none!important}
+.sp-lab .rt-tabs{display:flex;gap:.3rem;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:1rem 0 .5rem}
+html[data-theme] .sp-lab .rt-tabs button{border:0;border-radius:0;border-bottom:3px solid transparent;color:var(--muted);font-size:.95rem;font-weight:600;padding:.45rem .8rem}
+html[data-theme] .sp-lab .rt-tabs button[aria-pressed=true]{background:var(--tint);color:var(--link);border-color:var(--link)}
+html[data-theme] .sp-lab .rt-field label{display:block;line-height:1.5}
+html[data-theme] .sp-lab .rt-field input[type=number]{width:100%;display:block;background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:3px;padding:.42rem .6rem;margin:.35rem 0 0;font:600 1rem/1.4 system-ui;font-variant-numeric:tabular-nums}
+html[data-theme] .sp-lab .rt-field input[aria-invalid=true]{border-color:var(--focus)}
+.sp-lab .rt-field>div{display:flex;justify-content:space-between;color:var(--muted);font-size:.8rem;line-height:1.2}
+html[data-theme] .sp-lab .rt-field input[type=range]{display:block;height:1.6rem}
+html[data-theme] .sp-lab .rt-notice:not(:empty){padding:.5rem .8rem;font-size:.9rem;background:var(--surface);border-left:3px solid var(--focus);margin:.5rem 0}
+html[data-theme] .sp-lab .rt-note{color:var(--muted);font-size:.9rem;line-height:1.7}
+html[data-theme] .sp-lab button:disabled{opacity:.6;cursor:wait}
+html[data-theme] .sp-lab .rt-source{margin:.7rem 0;padding:.6rem 1rem;background:var(--page);border-left:3px solid var(--link)}
+html[data-theme] .sp-lab .rt-source svg{display:block;width:100%;max-width:700px;margin:auto;height:auto}
+.rt-source polyline{fill:none;stroke:var(--link);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.rt-source .rt-axis{stroke:var(--line);stroke-width:1}
+html[data-theme] .sp-lab .rt-source text{font:14px system-ui;fill:var(--ink)}
+@media(max-width:540px){html[data-theme] .sp-lab .rt-tabs button{font-size:.86rem;padding:.4rem .45rem}.sp-lab .rt-tabs{gap:0}.sp-lab .rt-field label{font-size:.85rem}}
+@media(min-width:900px){.sp-lab .sp-controls:has(.rt-field:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}.sp-lab .sp-controls:has(.rt-field:nth-child(5)){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:800px){html[data-theme] .sp-lab,html[data-theme] .sp-lab :is(input,button,summary,.sp-view){scroll-margin-top:54px}}

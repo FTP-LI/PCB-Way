@@ -22,7 +22,7 @@ check="""el=>{
  for (const [id,run] of Object.entries(d.runs)){
    ss.forEach((s,j)=>s.value=id[j]);ss[0].dispatchEvent(new Event('change'));
    if($('.sp-net').textContent!==run.deck)throw Error(id+' deck');
-   if(el.querySelectorAll('svg').length!==d.signals.length)throw Error('missing trace');
+   if(el.querySelectorAll('.sp-plot svg').length!==d.signals.length)throw Error('missing trace');
    paths.add([...el.querySelectorAll('.sp-signal')].map(a=>a.getAttribute('d')).join(' '));
    for(const i of [0,d.cursor,d.n]){
     sl.value=i;sl.dispatchEvent(new Event('input'));
@@ -53,6 +53,7 @@ with sync_playwright() as pw:
     a.wait_for(state='visible')
     assert p.url.endswith('#'+a.get_attribute('id')),p.url
     k=a.get_attribute('data-spice')
+    a.locator('[data-mode="archive"]').click()
     data=a.evaluate(check)
     dataset=p.evaluate('k=>window.spiceRuns[k]',k)
     runs=root/'资料归档/SPICE实验/runs'/k
@@ -90,7 +91,7 @@ with sync_playwright() as pw:
      p.evaluate('w=>document.documentElement.dataset.theme=w>500?"light":"dark"',width)
      a.evaluate("e=>{e.querySelectorAll('details').forEach(d=>d.open=true);e.scrollIntoView()}")
      p.wait_for_function("Math.abs(document.querySelector('.sp-plot svg').viewBox.baseVal.width-document.querySelector('.sp-plot').clientWidth)<2")
-     over=a.evaluate("e=>[e.scrollWidth-e.clientWidth,document.documentElement.scrollWidth-window.innerWidth,e.querySelector('svg').clientWidth]")
+     over=a.evaluate("e=>[e.scrollWidth-e.clientWidth,document.documentElement.scrollWidth-window.innerWidth,e.querySelector('.sp-plot svg').clientWidth]")
      assert over[0]<3 and over[1]<3 and over[2]>199,over
      if j in (0,1,4,7):a.locator('.sp-view').screenshot(path=str(dst/f'{k}-{width}.png'))
      a.evaluate("e=>e.querySelectorAll('details').forEach(d=>d.open=false)")
