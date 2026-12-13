@@ -16,9 +16,9 @@
   const extensions={buck:'regulation',storage:'exchange',foc:'dq'};
   function report(k,x,i){
     const [a,b,c,d]=x.y,h=x.detail;
-    if(k==='regulation')return '加载后最低'+fmt(Math.min(...a.slice(420,784)))+'V，卸载后最高'+fmt(Math.max(...a.slice(784)))+'V。电流指令触限'+h.clips+'次。游标处相对3.3V的偏差为'+fmt((a[i]-3.3)*1000,2)+'mV。';
-    if(k==='exchange')return '此刻端口功率'+fmt(a[i]*c[i],2)+'W，储能变化'+fmt(.5*x.values[0]*(b[i]**2-441),3)+'J。全程'+(h.cut?'触发过回充上限，电流按斜率退回零。':'未触发回充上限。');
-    if(k==='dq')return '当前Iq误差'+fmt(a[i]-b[i],3)+'A。Kp＝'+fmt(h.kp)+'V/A，Ki＝'+fmt(h.ki)+'V/(A·s)。电压矢量上限'+fmt(h.rail,2)+'V，全程限幅'+h.clips+'拍，最大|Id|为'+fmt(Math.max(...c.map(Math.abs)),3)+'A。';
+    if(k==='regulation')return '加载后最低'+fmt(Math.min(...a.slice(420,784)))+'V，卸载后最高'+fmt(Math.max(...a.slice(784)))+'V。即时模型电流指令触限'+h.clips+'次。游标处相对3.3V的偏差为'+fmt((a[i]-3.3)*1000,2)+'mV。';
+    if(k==='exchange')return '此刻端口功率'+fmt(a[i]*c[i],2)+'W，储能变化'+fmt(.5*x.values[0]*(b[i]**2-441),3)+'J。全程'+(h.cut?'电压反馈已压低回充请求。':'回充未进入电压调节段。');
+    if(k==='dq')return '当前Iq误差'+fmt(a[i]-b[i],3)+'A。Kp＝'+fmt(h.kp)+'V/A，Ki＝'+fmt(h.ki)+'V/(A·s)。电压矢量上限'+fmt(h.rail,2)+'V，即时模型限幅'+h.clips+'拍，最大|Id|为'+fmt(Math.max(...c.map(Math.abs)),3)+'A。';
     return question[k](x.values,x.y,i);
   }
   function setup(box){
@@ -45,7 +45,8 @@
     const $=s=>box.querySelector(s);
     const values=ids=>ids.map((i,j)=>d.controls[j][2][i]);
     const initial=archive?values(d.ref):d.controls.map(c=>c[2]);
-    const ref=archive?d.runs[d.ref.join('')]:simulate(d,initial);
+    const baseline=archive?d.runs[d.ref.join('')]:simulate(d,initial);
+    let ref=baseline;
     const label=initial.map((x,j)=>d.controls[j][0]+x+d.controls[j][1]).join('、');
     const ui=$('.sp-view');
     const control=([name,unit,v,,lo,hi,step])=>archive?
@@ -63,6 +64,32 @@
     const [preset,reset,verify]=ui.querySelectorAll('button');
     let revision=0,raf=0,pending=false;
     let current,pts,span,left=71,width;
+    let pair=null;
+    const loop=key!==root, lagIndex=key==='exchange'?5:4;
+    const legend=$('.sp-key'),originalLegend=legend.innerHTML;
+    if(loop){
+      legend.insertAdjacentHTML('beforebegin','<div class="feedback-pair"><label><input type="checkbox" checked>只比较反馈延迟</label><p></p></div>');
+      pair=$('.feedback-pair input');
+      pair.onchange=()=>show(current);
+    }
+    function compareDelay(){
+      ref=baseline;legend.innerHTML=originalLegend;
+      if(!pair)return;
+      const note=$('.feedback-pair p');
+      if(!pair.checked){note.textContent='虚线恢复本实验的默认参数。';return;}
+      const v=current.values.slice(),lag=v[lagIndex];
+      v[lagIndex]=1-lag;
+      ref=simulate(d,v);
+      const [metric,unit,measure]={
+        regulation:['150～280µs最低输出','V',x=>Math.min(...x[0].slice(420,784))],
+        exchange:['25～50ms最小电流','A',x=>Math.min(...x[2].slice(50,100))],
+        dq:['1～3ms最大Iq','A',x=>Math.max(...x[1].slice(96,288))]
+      }[key];
+      const results=[];
+      results[lag]=measure(current.y);results[1-lag]=measure(ref.y);
+      note.textContent=metric+'　0拍 '+fmt(results[0],4)+unit+'　1拍 '+fmt(results[1],4)+unit+'　差值（1拍减0拍）'+fmt(results[1]-results[0],4)+unit;
+      legend.innerHTML='<b>实线　当前'+lag+'拍</b>　虚线　'+(1-lag)+'拍（网页即时计算）。其余参数相同。点击曲线定位游标。';
+    }
     const time=i=>fmt(i*d.stop/d.n,4);
     function cursor(){
       const i=+slider.value,x=left+i/d.n*span;
@@ -70,7 +97,7 @@
       slider.setAttribute('aria-valuetext',time(i)+d.unit);
       for(const [j,p] of pts.entries()){
         const v=current.y[j][i],base=ref.y[j][i];
-        p.read.textContent=fmt(v,5)+p.unit+'　基准 '+fmt(base,5)+p.unit;
+        p.read.textContent=fmt(v,5)+p.unit+(pair?.checked?'　对比 ':'　基准 ')+fmt(base,5)+p.unit;
         p.dot.setAttribute('cx',x);
         p.dot.setAttribute('cy',p.y(v));
         p.bar.setAttribute('x1',x);p.bar.setAttribute('x2',x);
@@ -100,7 +127,7 @@
       cursor();
     }
     function show(x){
-      current=x;
+      current=x;compareDelay();
       $('.sp-net').textContent=x.deck;
       box.dataset.case=x.id;
       draw();
@@ -146,7 +173,7 @@
         const delta=y.map((row,j)=>(key==='exchange'&&j===2?'电流':d.signals[j][0])+'（'+fmt(Math.max(...row.map((v,i)=>Math.abs(v-x.y[j][i]))),6)+d.signals[j][1]+'）');
         show({...x,y,id:'ng-'+x.values.join('_')});
         $('.rt-mode').textContent='ngspice · 当前网表';
-        msg.textContent='实线已切换到ngspice。逐点比较两种算法，最大绝对差分别为'+delta.join('、')+'。'+(key===root?'':'复算采用同一组控制指令。');
+        msg.textContent='实线已切换到ngspice。逐点比较两种算法，最大绝对差分别为'+delta.join('、')+'。'+(key===root?'':'网表内的两相采样保持电路独立更新控制量。');
       }catch(err){
         if(token===revision)msg.textContent='本次未取得ngspice结果，波形来源以右上角为准。可下载网表在本机复算。'+String(err.message).slice(0,85);
       }finally{pending=false;verify.disabled=controls.some(s=>s.getAttribute('aria-invalid')==='true')}
@@ -185,8 +212,8 @@
       gate:'横轴使用ns。测V(gate)第一次越过9V的时刻，减去20ns。对照I(Lloop)是否反向，观察振铃。',
       bus:'读V(sda)上升穿越0.99V和2.31V的两个时刻。V(ma)是电流监视量，数值按mA读。',
       foc:'线电压用V(b,c)，电流取I(Lb)、I(Lc)。把V(iq)的数值按A读，对照两相电流差除以√3。',
-      regulation:'测150µs加载后的最低电压与280µs卸载后的峰值。V(duty)的数值按百分比读。控制器已在网页生成指令。',
-      exchange:'双向实验用充电为正。对比25～215ms与250～460ms的电流方向，注意电压触限与实际电流归零的时差。',
+      regulation:'测150µs加载后的最低电压与280µs卸载后的峰值。V(duty)的数值按百分比读。查看V(hold)怎样跟随反馈更新。',
+      exchange:'双向实验用充电为正。对比25～215ms与250～460ms的电流方向，调低回充上限，再看电压反馈如何收小电流请求。',
       dq:'在1ms目标跳变后量第一拍电流。V(goal)的数值按A读，I(Lq)为q轴电流。V(q)为电压指令，限幅时检查它和反馈的关系。'
     };
     desk.querySelector('.desktop-signals').textContent=signals;
@@ -230,7 +257,7 @@
         }
         if(Math.abs(last-end)>end*1e-6)throw Error('文件终点与本实验不符，请检查分析时长和日志。');
         const actual=resample(d,text);
-        const refRun=archive?ref:simulate(d,current.values);
+        const refRun=archive?baseline:simulate(d,current.values);
         const compare=archive?d.runs[current.id]:refRun;
         const delta=actual.map((ch,j)=>{
           let m=0;ch.forEach((v,i)=>m=Math.max(m,Math.abs(v-compare.y[j][i])));

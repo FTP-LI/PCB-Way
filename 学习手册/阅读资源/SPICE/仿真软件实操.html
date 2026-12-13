@@ -121,7 +121,7 @@ Get-Content -LiteralPath '.\response.dat' -TotalCount 4</pre><button>复制命�
 <p>LTspice导出时用<code>.options plotwinsize=0</code>关闭波形压缩。电感用<code>Rser=0</code>，串联损耗按独立电阻计入。只在开尔文实验采用<code>method=gear</code>，该页有逐项对照。<a href="ltspice/comparison.csv" download>下载11组逐通道结果</a>，含光标差、共同网格最大差、差值有效值与网表SHA256。</p></details>
 <ol><li>选择ngspice时，下载网表并在单独文件夹中保存为<code>case.cir</code>。文件已含控制段，直接执行下方命令。确认日志跑到预期终点，再在原页选取<code>wave.dat</code>。选择LTspice时，先把游标移到要测的时刻，再下载LTspice文本版，打开并运行，从Add Trace选择同页列出的测量表达式。三相实验额外使用单位增益差分监视节点monitor_bc，自动测量它相当于读取V(b,c)。两种网表的分析指令不同。</li>
 <li>保留相同参数和实验模式，核对首行列名、时间单位、初始条件和电流方向。导出的CSV使用图上单位，不能当作ngspice的原始wave.dat导入。导入只在本机浏览器读取文件。</li>
-<li>对Buck闭环、超级电容双向充放电和FOC电流环，要先在网页改控制参数，再导出本次指令。桌面仿真重放的是这一串指令。直接改网表电感时，控制器不会自动算出另一套指令。</li></ol>
+<li>Buck闭环、超级电容双向充放电和FOC电流环均在求解器内根据反馈更新指令。点“对照情景”，勾选“只比较反馈延迟”，再点“用ngspice复算”。从同页下载原理图，完整解压.asc、.inc与.plt。右键图中02区的.param，把lag从1改为0，重新运行。两次都观察第一段响应，再看振荡是否衰减。</li></ol>
 <div class="cmd"><pre>&amp; $ng -n -b -o run.log case.cir
 Get-Content -LiteralPath '.\run.log' -Tail 15</pre><button>复制命令</button></div>
 <h3>按现象选择下一个练习</h3>
@@ -141,6 +141,7 @@ R35 amp pin 100
 C29 pin 0 4.7n</pre>
 <p>这份原厂PSpice模型在桌面ngspice47中使用兼容模式。在独立测试目录的<code>.spiceinit</code>中写入<code>set ngbehavior=psa</code>，运行时去掉<code>-n</code>以读取该设置。先用3.3V供电、12V共模和6mV差分输入核对OUT约1.95V，再接回工程信号。网页“原厂模型对照”保留对应测试条件。</p></details></section>
 <section id="check"><h2>六、从日志和读数定位问题</h2>
+<details><summary>闭环原理图提示找不到.inc文件</summary><p>将整个对照包解压到同一目录。04区引用的-memory.inc包含时钟、积分和保持电路。若只有一个文件，可直接打开同包的LTspice文本网表，反馈已写入该文件。曲线设置.plt只负责显示。波形纵轴过宽时右键修改上下限，先排除UIC在零时刻的初始化记录。</p></details>
 <details><summary>波形窗全黑，或图形与新参数不符</summary><p>先看横轴是否到达2µs。原理图点击PIN导线，文本版用Plot Settings → Add trace。切换交流与瞬态时请用不同文件名，旧的同名.plt可能沿用线性轴或旧表达式。把网表单独复制到新目录再运行。绘图残影可在波形窗按F5重画。</p></details>
 <details><summary>交流图没有增益，或只得到一条扫描线</summary><p>交流源需含<code>AC 1</code>，扫频上限写<code>100Meg</code>。扫电容时只保留瞬态分析，检查C1值为<code>{ctotal}</code>且参数名一致。若日志有三步而画面只有一条，进入Select Steps恢复全选。</p></details>
 <details><summary>日志出现未知指令，或找不到probe读数</summary><p>含.control和wrdata的文件交给ngspice。LTspice使用带.meas的网表，先运行再看SPICE Output Log。起步文件的名称是v400与v2us，工程文件才用probe编号。移动网页游标后重新下载，核对AT后面的秒数。</p></details>

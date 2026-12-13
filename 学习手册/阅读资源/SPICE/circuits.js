@@ -19,10 +19,10 @@ const configs={
 const loops={
  regulation:{label:'Buck闭环',stop:420,unit:'µs',n:1176,cursor:465,
   signals:[['输出端','V','v(out)'],['电感电流','A','i(L1)'],['占空比','%','v(duty)']],
-  controls:[['负载增量','A',.2,.26,.03,.33,.005],['有效电容','µF',30.1,14,10,60,.1],['比例增益','A/V',5,5,1,8,.1],['积分增益','A/(V·s)',34000,34000,5000,65000,500]]},
+  controls:[['负载增量','A',.2,.26,.03,.33,.005],['有效电容','µF',30.1,14,10,60,.1],['比例增益','A/V',5,5,1,8,.1],['积分增益','A/(V·s)',34000,34000,5000,65000,500],["反馈延迟","拍",0,1,0,1,1]]},
  exchange:{label:'双向充放电',stop:500,unit:'ms',n:1000,cursor:640,
-  signals:[['接线端','V','v(port)'],['储能电压','V','v(cell)'],['充电为正','A','i(Lwire)']],
-  controls:[['容量','F',1,1,.5,5,.05],['总串阻','mΩ',20,50,1,90,.5],['放电请求','W',84,140,10,180,1],['回充请求','W',126,60,10,180,1],['回充上限','V',21.5,21.5,20.5,23.5,.01]]},
+  signals:[['接线端','V','v(port)'],['储能电压','V','v(cell)'],['充电为正','A','i(Lwire)'],['变换器平均电压','V','v(sw)']],
+  controls:[['容量','F',1,1,.5,5,.05],['总串阻','mΩ',20,50,1,90,.5],['放电请求','W',84,140,10,180,1],['回充请求','W',126,60,10,180,1],['回充上限','V',21.5,21.5,20.5,23.5,.01],["电流反馈延迟","拍",0,1,0,1,1],["电流环带宽参数","rad/s",400,400,150,850,10]]},
  dq:{label:'FOC电流环',stop:12,unit:'ms',n:1152,cursor:180,
   signals:[['q轴目标','A','v(goal)'],['q轴反馈','A','i(Lq)'],['d轴反馈','A','i(Ld)'],['q轴电压','V','v(q)']],
   controls:[['目标电流','A',6,10,1,12,.1],['母线电压','V',24,12,8,36,.5],['带宽参数','rad/s',1800,6500,400,7500,50],['实际相电感','µH',100,80,60,260,1],['采样延迟','拍',0,1,0,1,1]]}
@@ -37,10 +37,24 @@ function rk(x,t,h,rate){
  const p=rate(t,x),q=rate(t+h/2,add(h/2,p)),r=rate(t+h/2,add(h/2,q)),s=rate(t+h,add(h,r));
  return x.map((v,j)=>v+h*(p[j]+2*q[j]+2*r[j]+s[j])/6);
 }
-// Piecewise constant drives are marked just before and just after each control tick.
-function held(id,node,series,dt,unit){
- const at=(i,a)=>f(i)+unit+' '+f(a);
- return 'V'+id+' '+node+' 0 PWL(0 '+f(series[0])+series.slice(1).map((v,j)=>v===series[j]?'':'\n+ '+at(dt*(j+1-.0002),series[j])+' '+at(dt*(j+1-.0001),v)).join('')+')';
+// Two non-overlapping switches form an edge-triggered memory. A samples next
+// states from the previous B bank, then B publishes them together. No JS drives.
+function sampled(period, registers, eq){
+ const lines=[
+  '.options method=gear reltol=0.000001',
+  '.param Ts='+f(period)+' Ch={Ts*1e-5}',
+  'Va clkA 0 PULSE(0 1 {Ts*.9995} {Ts*1e-5} {Ts*1e-5} {Ts*.0002} {Ts})',
+  'Vb clkB 0 PULSE(0 1 {Ts*.9998} {Ts*1e-5} {Ts*1e-5} {Ts*.00016} {Ts})',
+
+ ];
+ for(const [name,expr,ic=0] of registers){
+   lines.push('Bn'+name+' n'+name+' 0 V='+expr,
+     'Ba'+name+' 0 a'+name+' I=v(clkA)*(v(n'+name+')-v(a'+name+'))',
+     'Ca'+name+' a'+name+' 0 {Ch} IC='+ic,
+     'Bb'+name+' 0 '+name+' I=v(clkB)*(v(a'+name+')-v('+name+'))',
+     'Cb'+name+' '+name+' 0 {Ch} IC='+ic);
+ }
+ return eq+'\n'+lines.join('\n');
 }
 function simulate(d,values){
  const k=d.key,{stop,n,unit}=d,u={'µs':'u',ns:'n',ms:'m'}[unit];
@@ -155,45 +169,76 @@ R${p} y${p} z${p} 0.1
 L${p} z${p} star ${a}u`;
    }).join('\n')+'\nBpark iq 0 V=(i(Lb)-i(Lc))/sqrt(3)';
  }else if(k==='regulation'){
-   const dt=10/7,drives=[],duty=[],load=t=>.2+a*pulse(t,150,151,280,281);
-   let z=0,x=[.2,3.3],drive=3.32,D=0,clips=0;
+   const dt=10/7,load=t=>.2+a*pulse(t,150,151,280,281);
+   let z=0,x=[.2,3.3],drive=3.32,prev=3.3,clips=0;
    for(let i=0;i<=n;i++){
     const t=i*step,[il,vc]=x,v=vc+.005*(il-load(t));
     if(i%4===0){
-     const err=3.3-v,raw=.2+c*err+z,command=limit(raw,0,.6);
-     if(raw===command||(raw-command)*err<0)z+=e*err*dt*1e-6;
+     const err=3.3-(g?prev:v),raw=.2+c*err+z,command=limit(raw,0,.6);
+     prev=v;
+     z+=(e*err+(command-raw)/.00002)*dt*1e-6;
      if(raw!==command)clips++;
-     D=limit((.35+v+.1*il+22*(command-il)/6)/24.35,0,1);
-     drive=D*24.35-.35;drives.push(drive);duty.push(D*100);
+     drive=limit(v+.1*il+22*(command-il)/6,-.35,24);
     }
-    emit(v,il,100*D);
+    emit(v,il,100*(drive+.35)/24.35);
     x=rk(x,t,step,(time,[i,u])=>[(drive-.1*i-u-.005*(i-load(time)))/22,(i-load(time))/b]);
    }
    detail={clips};init=true;
-   body=[held('avg','sw',drives,dt,u),held('duty','duty',duty,dt,u),
-    `L1 sw x 22u IC=0.2
-Rdc x out 0.1
-Iload out 0 PWL(0 0.2 150u 0.2 151u ${f(.2+a)} 280u ${f(.2+a)} 281u 0.2)
+   body=sampled(dt*1e-6,[
+     ['old','v(out)',3.3],
+     ['mem','v(mem)+{Ts}*({ig}*v(err)+(v(cmd)-v(raw))/20u)'],
+     ['hold','min(24,max(-0.35,v(out)+0.1*v(il)+22/6*(v(cmd)-v(il))))',3.32]
+   ],`.param loadstep=${a} cval=${b}u pg=${c} ig=${e} lag=${g}
+Berr err 0 V=3.3-((1-{lag})*v(out)+{lag}*v(old))
+Braw raw 0 V=0.2+{pg}*v(err)+v(mem)
+Bcmd cmd 0 V=min(0.6,max(0,v(raw)))
+Bduty duty 0 V=100*(v(hold)+0.35)/24.35
+Eavg sw 0 hold 0 1
+L1 sw x 22u IC=0.2
+Vsense x xx 0
+Hread il 0 Vsense 1
+Rdc xx out 0.1
+Iload out 0 PWL(0 0.2 150u 0.2 151u {0.2+loadstep} 280u {0.2+loadstep} 281u 0.2)
 Resr out mid 5m
-Cbank mid 0 ${b}u IC=3.3`].join('\n');
+Cbank mid 0 {cval} IC=3.3`);
  }else if(k==='exchange'){
-   const points=[];let i=0,v=21,cut=false;
+   const dt=.001,lag=values[5],w=values[6],kp=.001*w,ki=.15*w,r=b*.001;
+   let x=[0,21],z=0,old=0,drive=21,cut=false;
    for(let j=0;j<=n;j++){
-    const t=step*j;
-    if(t>=250&&v>=g)cut=true;
-    const power=t>=25&&t<215?-c:t>=250&&t<460&&!cut?e:0;
-    const target=limit(power/v,-24,16),next=i+limit(target-i,-.5,.5);
-    emit(v+i*b*.001+(i-(detail.last||0))*.0002,v,i);detail.last=i;
-    points.push(f(t)+'m '+f(i));
-    v+=(i+next)*.00025/a;i=next;
+    const t=step*j,[i,v]=x,port=v+i*r;
+    if(j%2===0){
+     const request=t>=25&&t<215?-c:t>=250&&t<460?e:0;
+     const ceiling=max(0,8*(g-port)),demand=request/max(5,port);
+     if(demand>ceiling)cut=true;
+     const target=limit(demand,-24,min(16,ceiling));
+     const err=target-(lag?old:i);old=i;
+     const raw=port-r*i+kp*err+z;
+     drive=limit(raw,0,30);
+     z+=dt*(ki*err+(drive-raw)/.003);
+    }
+    emit(port,v,i,drive);
+    x=rk(x,t,step,(time,[ii,vv])=>[drive-vv-(r+.1)*ii,ii*.001/a]);
    }
-   detail={cut};init=true;
-   body=`Icmd 0 port PWL(\n+ ${points.join('\n+ ')})
-Lwire port mid 100n IC=0
-Resr mid cell ${b}m
-Cstore cell 0 ${a} IC=21`;
+   detail={cut,kp,ki};init=true;
+   body=sampled(dt,[
+     ['old','v(il)'],
+     ['mem','v(mem)+{Ts}*(0.15*{bw}*v(err)+(v(cmd)-v(raw))/3m)'],
+     ['hold','v(cmd)',21]
+   ],`.param capval=${a} rcap=${b}m pd=${c} pc=${e} vmax=${g} lag=${lag} bw=${w}
+Vrequest req 0 PWL(0 0 24.999m 0 24.9992m {-pd} 214.999m {-pd} 214.9992m 0 249.999m 0 249.9992m {pc} 459.999m {pc} 459.9992m 0)
+Bref ref 0 V=max(-24,min(16,min(v(req)/max(5,v(port)),max(0,8*({vmax}-v(port))))))
+Berr err 0 V=v(ref)-((1-{lag})*v(il)+{lag}*v(old))
+Braw raw 0 V=v(port)-{rcap}*v(il)+0.001*{bw}*v(err)+v(mem)
+Bcmd cmd 0 V=max(0,min(30,v(raw)))
+Eavg sw 0 hold 0 1
+Lwire sw x 1m IC=0
+Vsense x xx 0
+Hread il 0 Vsense 1
+Rpath xx port 0.1
+Resr port cell {rcap}
+Cstore cell 0 {capval} IC=21`);
  }else if(k==='dq'){
-   const dt=.125,cmd=[],ds=[],qs=[],kp=.0001*c,ki=.1*c,rail=.8*b/sqrt(3);
+   const kp=.0001*c,ki=.1*c,rail=.8*b/sqrt(3);
    let id=0,iq=0,zd=0,zq=0,prevD=0,prevQ=0,vd=0,vq=0,goal=0,clips=0;
    const decay=exp(-step*100/e);
    for(let j=0;j<=n;j++){
@@ -206,31 +251,43 @@ Cstore cell 0 ${a} IC=21`;
      if(mag>rail){
        vd*=rail/mag;vq*=rail/mag;zd*=.99;zq*=.99;clips++;
      }else{zd+=ki*ed*.000125;zq+=ki*eq*.000125}
-     ds.push(vd);qs.push(vq);cmd.push(goal);
     }
     emit(goal,iq,id,vq);
-    // External d-axis test disturbance, 0.5 V from 3 to 4 ms.
     const disturb=j>=288&&j<384?.5:0;
     id=id*decay+(vd+disturb)*10*(1-decay);iq=iq*decay+vq*10*(1-decay);
    }
    init=true;detail={clips,rail,kp,ki};
-   body=[held('ref','goal',cmd,dt,u),held('qd','q',qs,dt,u),held('dd','d',ds,dt,u),
-    `Vdist src d PWL(0 0 2.999999m 0 3m .5 3.999999m .5 4m 0)
-Rd src dx 0.1
-Ld dx 0 ${e}u IC=0
-Rq q qx 0.1
-Lq qx 0 ${e}u IC=0`].join('\n');
+   const regs=[],axes=[];
+   for(const p of ['q','d']){
+    regs.push(['old'+p,'v(i'+p+')'],
+      ['z'+p,'(v(mag)>{rail})?0.99*v(z'+p+'):v(z'+p+')+0.1*{bw}*{Ts}*v(err'+p+')'],
+      ['h'+p,'v(raw'+p+')*v(scale)']);
+    axes.push(`Be${p} err${p} 0 V=${p==='q'?'v(goal)':'0'}-((1-{lag})*v(i${p})+{lag}*v(old${p}))
+Br${p} raw${p} 0 V=0.0001*{bw}*v(err${p})+v(z${p})
+E${p} ${p} 0 h${p} 0 1
+R${p} ${p==='d'?'src':'q'} x${p} 0.1
+L${p} x${p} y${p} {lph} IC=0
+Vs${p} y${p} 0 0
+H${p} i${p} 0 Vs${p} 1`);
+   }
+   body=sampled(.000125,regs,`.param amp=${a} busval=${b} bw=${c} lph=${e}u lag=${g}
+.param rail={0.8*busval/sqrt(3)}
+Vref goal 0 PWL(0 0 0.99988m 0 0.9999m {amp} 6.99988m {amp} 6.9999m {-0.5*amp})
+Vdist src d PWL(0 0 2.999999m 0 3m .5 3.999999m .5 4m 0)
+Bmag mag 0 V=sqrt(v(rawd)*v(rawd)+v(rawq)*v(rawq)+1e-20)
+Bscale scale 0 V=min(1,{rail}/v(mag))
+${axes.join('\n')}`);
  }
  if(y.some(row=>row.length!==n+1||!row.every(Number.isFinite)))throw Error('参数超出可解范围');
- const h=f(step/4)+u;
- const deck=`PCB-Way / ${k} / ${loops[k]?'frozen controller waveform replay':'transient'}
+ const h=f(step/(k==="exchange"?12:4))+u;
+ const deck=`PCB-Way / ${k} / ${loops[k]?'sampled feedback':'transient'}
 * inputs ${values.join(' ')}
 ${body}
 .control
 set wr_singlescale
 set wr_vecnames
 set numdgt=12
-tran ${h} ${stop}${u} 0 ${h}${init?' uic':''}
+tran ${f(step/4)}${u} ${stop}${u} 0 ${h}${init?' uic':''}
 wrdata wave.dat ${d.signals.map(s=>s[2]).join(' ')}
 quit
 .endc

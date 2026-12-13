@@ -78,3 +78,12 @@ html[data-theme] .sp-lab .lt-scroll table{display:table;width:100%;font:inherit;
 html[data-theme] .sp-lab .lt-scroll :is(th,td){padding:.45rem .65rem;text-align:right;border-bottom:1px solid var(--line)}
 html[data-theme] .sp-lab .lt-scroll th:first-child{text-align:left}
 html[data-theme] .sp-lab .lt-scroll thead{background:var(--tint)}
+html[data-theme] .sp-lab .feedback-pair{padding:.7rem 1rem;border-left:3px solid var(--link);background:var(--tint);margin:.65rem 0}
+html[data-theme] .sp-lab .feedback-pair label{display:flex;gap:.5rem;align-items:center;font-weight:600;cursor:pointer}
+html[data-theme] .sp-lab .feedback-pair input{width:1.1rem;height:1.1rem;accent-color:var(--link)}
+html[data-theme] .sp-lab .feedback-pair p{margin:.25rem 0 0;font-variant-numeric:tabular-nums}
+html[data-theme] .sp-lab .loop-guide{padding:.25rem 0 .75rem}
+html[data-theme] .sp-lab .loop-guide ol{padding-left:1.5rem}
+html[data-theme] .sp-lab .loop-guide li{margin-bottom:.45rem}
+html[data-theme] .sp-lab .loop-guide p{overflow-wrap:anywhere}
+html[data-theme] .sp-lab .loop-guide .loop-result{padding:.7rem 1rem;border-left:3px solid var(--link);background:var(--tint)}

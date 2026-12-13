@@ -110,8 +110,23 @@ def chapter(j):
   panel=desk.locator('.lt-case[data-case="'+k+'"]')
   assert desk.locator('.lt-case:visible').count()==1 and panel.is_visible()
   panel.locator('summary').click()
-  images(panel,1)
-  with zipfile.ZipFile(io.BytesIO(receive(panel.locator('a[download]').first))) as z:
+  loop=k in ('regulation','exchange','dq')
+  images(panel,2 if loop else 1)
+  if loop:
+   toggle=box.locator('.feedback-pair input')
+   assert toggle.is_checked() and '1拍减0拍' in box.locator('.feedback-pair p').inner_text()
+   toggle.uncheck()
+   assert '基准' in box.locator('.sp-key').inner_text()
+   toggle.check()
+   assert 'clkA' in ng.decode() and 'sampled feedback' in lt.decode()
+   assert 'lag=1' in ng.decode()
+   box.locator('.loop-guide > details').first.locator('summary').click()
+  bundle=receive(panel.locator('a[download]').first)
+  (folder/(k+'.zip')).write_bytes(bundle)
+  with zipfile.ZipFile(io.BytesIO(bundle)) as z:
+   if loop:
+    assert (k+'-memory.inc') in z.read(k+'.asc').decode()
+    assert b'clkB' in z.read(k+'-memory.inc')
    assert z.read(k+'.cir')==lt and z.read('ng.cir')==ng and z.read(k+'.plt').decode('utf-16').startswith('[Transient Analysis]')
   rows=[r for r in list(csv.reader(io.StringIO(receive(panel.locator('a[download]').last).decode('utf-8-sig')))) if r[1]==k]
   assert panel.locator('tbody tr').count()==len(rows)>0
@@ -134,6 +149,8 @@ def chapter(j):
   for w in [390,1240]:
    p.set_viewport_size(dict(width=w,height=940))
    assert box.evaluate("e=>e.scrollWidth-e.clientWidth<2&&document.documentElement.scrollWidth-innerWidth<2")
+  if loop:
+   box.locator('.feedback-pair').screenshot(path=str(dst/(k+'-pair.png')))
   if k=='kelvin':panel.screenshot(path=str(dst/'kelvin-panel.png'))
   records.append([k,hashlib.sha256(ng).hexdigest(),hashlib.sha256(lt).hexdigest(),probes,note])
  report.extend(records)
