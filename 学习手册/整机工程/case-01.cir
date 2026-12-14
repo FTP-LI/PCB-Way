@@ -1,0 +1,8 @@
+* R1 / R2 battery sense. ADC load modeled as 1 Megohm
+Vbat in 0 0
+R1 in node 20k
+R2 node 0 10k
+Rprobe node 0 1Meg
+.dc Vbat 0 9 0.01
+.meas dc readout find v(node) at=8.4
+.end

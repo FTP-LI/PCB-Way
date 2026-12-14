@@ -1,0 +1,7 @@
+* Small signal at driver output; 0.4 V ideal step
+Vamp out 0 PULSE(0 0.4 1n 10p 10p 1u 2u)
+R13 out fcur1 22
+C23 fcur1 0 1n
+.tran 0.05n 200n
+.meas tran readout find v(fcur1) at=23.005n
+.end

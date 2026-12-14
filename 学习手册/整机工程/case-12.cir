@@ -1,0 +1,7 @@
+* Sense divider under forced output sweep
+Vrail rail 0 0
+R16 rail fb 1Meg
+R17 fb 0 180k
+.dc Vrail 0 4 0.001
+.meas dc readout find v(fb) at=3.3
+.end
