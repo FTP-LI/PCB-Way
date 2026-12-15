@@ -39,11 +39,11 @@ const labs={
  const read=series(101,i=>Math.floor(Math.floor(i*h/1000)*s/h)),seq=series(101,i=>Math.floor(i*s/1000)),n=Math.floor(h/10)+1,k=new Set(points(n,j=>Math.floor(j*s/h))).size;
  return [seq,read,"时间/ms · 样本序号（含起点）","传感器转换","主控最近取得","100ms内读取"+n+"次，覆盖"+k+"个不同样本，重复"+(n-k)+"次。",h>s?"读取更快会重读同一转换。改变轮询频率不改变传感器的真实更新率。":"读取不快于转换，两个读数之间可能出现未取走的中间样本。",true]}],
 9:[[['采集周期','ms',10,100,5,30],['消费耗时','ms',5,150,5,20]],[30,55],(c,p)=>{
- let ready=0,n=0,drop=0;const flow=series(601,t=>{if(t&&t%c===0){if(t>=ready){n++;ready=t+p}else drop++}return n});
+ let ready=0,n=0,drop=0;const flow=series(601,t=>{if(t&&t%c===0){if(el("trial")?.selectedIndex?t>ready:t>=ready){n++;ready=t+p}else drop++}return n});
  return [flow,series(601,t=>Math.floor((t+p)/(c+p))),"时间/ms · 累计交付帧数","流水模式","起停模式","流水交付"+n+"帧，未交付"+drop+"帧。起停交付"+Math.floor((600+p)/(c+p))+"帧。","一次原始帧占79056B。三块接收区合计237168B，尚需为队列、堆栈与发送区预留内存。",true]}],
 10:[[['计划周期','ms',1,8,.5,2],['第二条回复到达','ms',.5,10,.1,1.5],['回复ID',['1（重复）','2（另一轮）'],1],['实际起点间隔','ms',1,12,.1,3]],[2,1.5,0,3.1],(t,d,j,dt)=>{
  const a=points(101,i=>{const time=t*i/100;return [time,Number(time>=.4)+Number(time>=d)]}),b=a.map(([x,y])=>[x,y===2&&!j?1:y]),n=b[100][1];
- return [a,b,"窗口内时间/ms · 数量","消息数","不同关节数","收到"+a[100][1]+"条，缺"+(2-n)+"个节点。"+(dt>1.5*t?"超过":"未超过")+fmt(1.5*t,1)+"ms告警门槛。","右轮未在窗口出现和调度延迟可以独立发生。两条曲线重叠表示观察到的消息没有重复ID。",true]}],
+ return [a,b,"窗口内时间/ms · 数量","消息数","不同关节数","收到"+a[100][1]+"条，缺"+(2-n)+"个节点。"+(dt>1.5*t?"超过":"未超过")+fmt(1.5*t,2)+"ms告警门槛。","右轮未在窗口出现和调度延迟可以独立发生。两条曲线重叠表示观察到的消息没有重复ID。",true]}],
 11:[[['第一轮正向计数','次',0,1700,10,900],['共同里程误差','%',-10,10,.5,3]],[40,3],(n,err)=>{
  const mean=(n+3100)/4,ok=n>=50&&mean>100;return [series(101,x=>x*(1+err/100)),series(101,x=>x),"外部距离/cm · 里程/cm","内部估算","理想配对","均值"+fmt(mean,1)+"，"+(ok?"第一轮增益"+fmt(mean/n,4):"单轮不足50计数，校准条件未满足")+"。1m处相差"+fmt(err,1)+"cm。","独立改变比例误差，观察校准系数保持不变。共同尺度和单轮相对响应需要不同的观测量。"]}],
 12:[[['负载电流','A',.2,1,.05,.5],['升压效率','%',75,98,1,90],['电感','µH',1,4,.1,2.2],['网表电池条件',['3.0V','3.7V','4.2V'],1]],[.8,85,2.2,0],(load,eff,l)=>{
@@ -63,7 +63,7 @@ function compare(values,A){
  case 6:{const gain=[5,10,20,40][a];return '仅比较15A这一参考量。增益为'+gain+'倍时输出偏移'+fmt(15*.002*gain,3)+'V，距离1.4V单侧限幅还有'+fmt(1.4-15*.002*gain,3)+'V。电压余量不能说明温升合格。'}
  case 7:return '若帧长保持'+a+'KiB，采集周期'+c+'ms，持续传输至少需要'+fmt(a*8.192/c)+'Mbit/s的净吞吐。给定吞吐与所需值相差'+fmt(b-a*8.192/c)+'Mbit/s。代码使用fb->len，不能按固定长度推断实测带宽。';
  case 8:return '代码默认等待1500ms后才开始配置磁力计。按'+a+'Hz计，单次转换间隔约'+fmt(1000/a)+'ms，平均每次转换对应'+fmt(b/a)+'次主控读取。图从配置结束后开始计时。';
- case 9:{const n=Math.ceil(3*b/50);return '与60Hz编译选项对照。若每帧消费'+b+'ms，按本模型每'+n+'个采集周期才可交付一次，长期约'+fmt(60/n,1)+'帧/秒。上图仍按所选'+a+'ms周期计算。';}
+ case 9:{const n=el("trial")?.selectedIndex?Math.floor(3*b/50)+1:Math.ceil(3*b/50);return '与60Hz编译选项对照。若每帧消费'+b+'ms，按本模型每'+n+'个采集周期才可交付一次，长期约'+fmt(60/n,1)+'帧/秒。上图仍按所选'+a+'ms周期计算。';}
  case 10:return '当前设定'+fmt(1000/a,1)+'Hz。作者默认400Hz，对应3.75ms告警门槛。相同的'+fmt(d,1)+'ms调度间隔在作者配置下'+(d>3.75?'超过':'未超过')+'门槛。';
  case 11:return '按源码两倍频换算，第一轮累计'+a+'次代表理想轮缘路程'+fmt(a*80*Math.PI/1092,2)+'mm。作者的10轮统计比较速度离散度，当前路程与共同里程误差不能替代那组统计。';
  case 12:{const vin=[2.754520,3.516964,4.044179][d],o=3.277760,mid=vin<o?a*o/(vin*b/100):a,di=vin<o?vin*(1-vin/o)/(c*2.4):o*(1-o/vin)/(c*2.4);return '作者三板网表在电池'+[3,3.7,4.2][d]+'V工况给出U3输入'+fmt(vin,6)+'V，输出3.277760V。只借用这对工作点电压，按上方自选负载与电感估峰值为'+fmt(mid+di/2,3)+'A。滑块不会重跑网表。'}
@@ -78,10 +78,31 @@ const [spec,example,model]=labs[id],controls=spec.map(([name,unit,min,max,step,i
  label.append(field);el("params").append(label);field.oninput=draw;field.onchange=draw;
  return {field,out,initial:choice?min:initial,unit:choice?"":unit}
 });
+function showTrial([a,b,c,d]){
+ const choose=el('trial');
+ if(!choose)return;
+ const j=choose.selectedIndex;
+ let msg='';
+ if(id===8){
+  const [count,valid,x,y,z]=[[22,1,-50,100,-20],[20,1,0,100,-20],[22,1,0,0,0],[22,0,0,0,0],[22,0,0,0,0],[19,1,0,100,-256]][j];
+  msg='单次驱动回放 · 请求接收'+count+'B，data_available＝'+valid+'。'+(valid?'板坐标为（'+[x,y,z].join('，')+'）。':'没有可用新样本。')+['六字节齐全，仍要查转换时间。','本次缺少Y的两个字节，清零起步使板坐标X读成0。','惯性样本有效，外部数据区没有更新。','没有就绪位，即使长度正确也不能发布。','提交成功不能保证传输成功。','只收到Z的高字节FF，低字节仍为00，拼成−256。'][j];
+ }else if(id===9){
+  const frames=(late)=>1+Math.floor((600-a)/(a*(late?Math.floor(b/a)+1:Math.ceil(b/a))));
+  const n=frames(j),alt=frames(1-j);
+  msg='600ms回放 · 流水交付'+n+'帧，错过'+(Math.floor(600/a)-n)+'帧。反转同刻顺序会交付'+alt+'帧。'+(n===alt?'本组参数下未改变交付数。请试采集与消费各30ms。':'两次运行只有事件先后不同。')+'当前参数已与主机记录逐项核对。';
+ }else if(id===10){
+  const [dt,mask,missing,warn]=[[[1499,6,0,0],[1500,6,0,0],[1501,6,0,1],[1500,2,1,0],[1500,10,1,0]],[[2249,6,0,0],[2250,6,0,0],[2251,6,0,1],[2250,2,1,0],[2250,10,1,0]],[[2999,6,0,0],[3000,6,0,0],[3001,6,0,1],[3000,2,1,0],[3000,10,1,0]],[[3749,6,0,0],[3750,6,0,0],[3751,6,0,1],[3750,2,1,0],[3750,10,1,0]],[[4499,6,0,0],[4500,6,0,0],[4501,6,0,1],[4500,2,1,0],[4500,10,1,0]],[[5249,6,0,0],[5250,6,0,0],[5251,6,0,1],[5250,2,1,0],[5250,10,1,0]],[[5999,6,0,0],[6000,6,0,0],[6001,6,0,1],[6000,2,1,0],[6000,10,1,0]],[[6749,6,0,0],[6750,6,0,1],[6751,6,0,1],[6750,2,1,1],[6750,10,1,1]],[[7499,6,0,0],[7500,6,0,0],[7501,6,0,1],[7500,2,1,0],[7500,10,1,0]],[[8249,6,0,0],[8250,6,0,0],[8251,6,0,1],[8250,2,1,0],[8250,10,1,0]],[[8999,6,0,0],[9000,6,0,0],[9001,6,0,1],[9000,2,1,0],[9000,10,1,0]],[[9749,6,0,0],[9750,6,0,0],[9751,6,0,1],[9750,2,1,0],[9750,10,1,0]],[[10499,6,0,0],[10500,6,0,0],[10501,6,0,1],[10500,2,1,0],[10500,10,1,0]],[[11249,6,0,0],[11250,6,0,0],[11251,6,0,1],[11250,2,1,0],[11250,10,1,0]],[[11999,6,0,0],[12000,6,0,0],[12001,6,0,1],[12000,2,1,0],[12000,10,1,0]]][Math.round((a-1)*2)][j];
+  msg='独立回放 · 取上方计划周期'+a+'ms，注入间隔'+dt+'μs。位图'+mask+'，缺'+missing+'个节点，'+(warn?'进入':'未进入')+'警告分支。'+(dt===1500*a&&warn?'数学上恰好相等，程序转成秒后产生舍入差。':'此处固定回包组合，单独检验源码判据。');
+ }else if(id===12){
+  const [v,pct,duty,retain]=[[[2754520,0,0.0,50],[2754520,0,0.0,0],[2754520,0,0.5,50],[3900000,70,0.5,50]],[[3516964,25,0.5,50],[3516964,25,0.0,0],[3516964,25,0.5,50],[3900000,70,0.5,50]],[[4044179,87,0.5,50],[4044179,87,0.0,0],[4044179,87,0.5,50],[3900000,70,0.5,50]]][d][j];
+  msg=(j===3?'固件占位值':'假设还原电压，注入原控制任务')+' · '+(v/1e6).toFixed(6)+'V，显示'+pct+'%，本次占空比'+(100*duty)+'%，存储命令'+retain+'%。'+(!retain?'命令已过期。':!duty?'欠压只抑制本次输出。':j===3?'固定读数不随网表变化。':'命令仍有效。');
+ }
+ el('observe').textContent=msg;
+}
 function draw(){
  const values=controls.map(({field,out,unit})=>{out.textContent=field.value+unit;return Number(field.value)});
  const [A,B,axis,one,two,summary,reason,stairs,dots]=model(...values);
- el('cross').textContent=compare(values,A);el('read').textContent=summary;el("reason").textContent=reason;el("axis").textContent=axis+"。实色线或圆点为"+one+"，橙色虚线为"+two+"。";
+ showTrial(values);el('cross').textContent=compare(values,A);el('read').textContent=summary;el("reason").textContent=reason;el("axis").textContent=axis+"。实色线或圆点为"+one+"，橙色虚线为"+two+"。";
  const both=A.concat(B),xs=both.map(p=>p[0]),ys=both.map(p=>p[1]),xmin=id===12?Math.min(...xs):Math.min(0,...xs),xmax=Math.max(...xs),ymin=Math.min(0,...ys),ymax=Math.max(.01,...ys)*1.08;
  const x=v=>74+(v-xmin)/(xmax-xmin)*495,y=v=>196-(v-ymin)/(ymax-ymin)*171;
  const svg=document.querySelector(".graph svg"),font=svg.clientWidth<450?21:15;
@@ -104,7 +125,8 @@ if(id===10)el('period').onclick=()=>set([2.5,1.5,1,3.8]);function peakCheck(){
  el("over").textContent="从502ms开始分组，保留点在"+fmt(ms,0)+"ms达到峰值"+fmt(peak,4)+"°/s。超调＝("+fmt(peak,4)+"−51.5662)÷50.0334＝"+fmt(pct,5)+"%，与作者结果相差"+fmt(Math.abs(pct-4.70323),5)+"个百分点。";
 }
 if(id===2){el("stride").onchange=el("phase").onchange=peakCheck;peakCheck()}
-el("reset").onclick=()=>{set();if(id===2){el("stride").selectedIndex=el("phase").selectedIndex=0;peakCheck()}};el("contrast").onclick=()=>set(example);set();
+if(el('trial'))el('trial').onchange=draw;
+el("reset").onclick=()=>{if(el('trial'))el('trial').selectedIndex=0;set();if(id===2){el("stride").selectedIndex=el("phase").selectedIndex=0;peakCheck()}};el("contrast").onclick=()=>set(example);set();
 const quiz=document.querySelector('.quiz');
 quiz.onsubmit=ev=>{
  ev.preventDefault();const diff=Math.abs(el('number').valueAsNumber-Number(quiz.dataset.answer));
